@@ -1,0 +1,16 @@
+// Power BI DAX measures for the Senior Living model
+// Tables: facilities, residents, incidents, 'Date'
+Current Residents = CALCULATE(COUNTROWS(residents), ISBLANK(residents[discharge_date]))
+Occupancy % = DIVIDE([Current Residents], SUM(facilities[licensed_beds]))
+Total Incidents = COUNTROWS(incidents)
+High Severity Incidents = CALCULATE([Total Incidents], incidents[severity] = "High")
+Incidents per 100 Residents = DIVIDE([Total Incidents], [Current Residents]) * 100
+Incidents MoM % = VAR prev = CALCULATE([Total Incidents], DATEADD('Date'[Date], -1, MONTH))
+                  RETURN DIVIDE([Total Incidents] - prev, prev)
+Incidents YTD = TOTALYTD([Total Incidents], 'Date'[Date])
+Avg Length of Stay = AVERAGEX(FILTER(residents, NOT ISBLANK(residents[discharge_date])),
+                      DATEDIFF(residents[admit_date], residents[discharge_date], DAY))
+// Power Query (M) cleaning step example:
+// let Source = Sql.Database("server","db"), r = Source{[Schema="dbo",Item="residents"]}[Data],
+//     Typed = Table.TransformColumnTypes(r,{{"admit_date",type date},{"age",Int64.Type}}),
+//     Clean = Table.SelectRows(Typed, each [age] >= 0 and [age] <= 120) in Clean

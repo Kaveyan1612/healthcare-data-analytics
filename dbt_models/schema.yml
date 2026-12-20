@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: stg_residents
+    columns:
+      - name: resident_id
+        tests: [unique, not_null]
+      - name: facility_id
+        tests: [not_null, {relationships: {to: source('senior_living','facilities'), field: facility_id}}]
