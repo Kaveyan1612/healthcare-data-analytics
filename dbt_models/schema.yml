@@ -1,8 +1,35 @@
 version: 2
+
+sources:
+  - name: senior_living_ops
+    tables:
+      - name: dim_facilities
+      - name: dim_residents
+      - name: fact_clinical_incidents
+      - name: fact_monthly_operations
+
 models:
   - name: stg_residents
+    description: "Cleaned resident stays with active/discharged status and calculated LOS days."
     columns:
       - name: resident_id
         tests: [unique, not_null]
       - name: facility_id
-        tests: [not_null, {relationships: {to: source('senior_living','facilities'), field: facility_id}}]
+        tests:
+          - not_null
+          - relationships:
+              to: source('senior_living_ops', 'dim_facilities')
+              field: facility_id
+      - name: stay_status
+        tests:
+          - accepted_values:
+              values: ['Active', 'Discharged']
+  - name: fct_facility_monthly
+    description: "Monthly executive KPI mart joining occupancy, RevPOR, staffing, denials, and incident rates."
+    columns:
+      - name: facility_id
+        tests: [not_null]
+      - name: year_month
+        tests: [not_null]
+      - name: occupancy_pct
+        tests: [not_null]

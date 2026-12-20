@@ -1,0 +1,145 @@
+facility_id,facility_name,state,region,year_month,available_bed_days,occupied_bed_days,occupancy_pct,gross_revenue_usd,revpor_usd,nursing_hours_per_resident_day,claim_denial_rate_pct,total_incidents,high_sev_incidents,hospital_transfers,incident_rate_per_1k_days
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-01,4340,3141,72.37,816697.94,260.01,4.48,3.24,10,2,4,3.18
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-02,3920,3059,78.04,795056.15,259.91,3.45,2.18,9,1,2,2.94
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-03,4340,3596,82.86,931617.4,259.07,3.56,4.36,10,1,4,2.78
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-04,4200,3556,84.67,919679.57,258.63,3.86,6.92,6,1,3,1.69
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-05,4340,3724,85.81,959090.55,257.54,4.47,5.26,9,1,1,2.42
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-06,4200,3732,88.86,960400.61,257.34,4.56,5.28,11,2,2,2.95
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-07,4340,3919,90.3,1000074.59,255.19,4.13,7.58,9,1,0,2.3
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-08,4340,4015,92.51,1033303.87,257.36,4.32,7.59,10,2,3,2.49
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-09,4200,3915,93.21,1005565.43,256.85,4.04,6.62,9,1,3,2.3
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-10,4340,4135,95.28,1059355.14,256.19,4.22,7.36,12,3,4,2.9
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-11,4200,4026,95.86,1029974.67,255.83,4.39,5.14,15,4,2,3.73
+101,Sunrise Harbor Senior Living,CA,Pacific,2025-12,4340,4061,93.57,1036375.44,255.2,3.74,4.39,10,1,2,2.46
+102,Cascade Pines Assisted Living,WA,Pacific,2025-01,3410,1962,57.54,537111.39,273.76,3.66,4.62,15,1,4,7.65
+102,Cascade Pines Assisted Living,WA,Pacific,2025-02,3080,1943,63.08,535860.9,275.79,3.74,2.93,11,2,5,5.66
+102,Cascade Pines Assisted Living,WA,Pacific,2025-03,3410,2388,70.03,663180.38,277.71,4.67,7.6,8,2,2,3.35
+102,Cascade Pines Assisted Living,WA,Pacific,2025-04,3300,2481,75.18,690201.34,278.19,4.68,7.7,4,1,0,1.61
+102,Cascade Pines Assisted Living,WA,Pacific,2025-05,3410,2773,81.32,774765.87,279.4,3.58,3.02,7,1,4,2.52
+102,Cascade Pines Assisted Living,WA,Pacific,2025-06,3300,2778,84.18,763329.9,274.78,4.33,2.2,5,0,1,1.8
+102,Cascade Pines Assisted Living,WA,Pacific,2025-07,3410,2926,85.81,796191.77,272.11,3.54,5.56,6,1,3,2.05
+102,Cascade Pines Assisted Living,WA,Pacific,2025-08,3410,2936,86.1,794349.87,270.56,3.73,2.98,6,0,1,2.04
+102,Cascade Pines Assisted Living,WA,Pacific,2025-09,3300,2886,87.45,779526.52,270.11,4.13,5.92,11,0,0,3.81
+102,Cascade Pines Assisted Living,WA,Pacific,2025-10,3410,3054,89.56,823076.65,269.51,4.36,2.98,8,4,3,2.62
+102,Cascade Pines Assisted Living,WA,Pacific,2025-11,3300,3021,91.55,812605.17,268.99,4.46,7.75,12,4,3,3.97
+102,Cascade Pines Assisted Living,WA,Pacific,2025-12,3410,3114,91.32,838514.0,269.27,4.22,3.15,10,2,3,3.21
+103,Lone Star Memory & Care,TX,South,2025-01,4030,2670,66.25,673502.03,252.25,4.35,4.12,8,0,3,3.0
+103,Lone Star Memory & Care,TX,South,2025-02,3640,2655,72.94,673188.47,253.55,3.47,3.14,5,3,1,1.88
+103,Lone Star Memory & Care,TX,South,2025-03,4030,3077,76.35,781471.73,253.97,4.55,7.76,7,2,3,2.27
+103,Lone Star Memory & Care,TX,South,2025-04,3900,3045,78.08,770493.35,253.04,3.84,4.22,7,2,1,2.3
+103,Lone Star Memory & Care,TX,South,2025-05,4030,3223,79.98,809506.51,251.17,3.46,4.32,7,3,1,2.17
+103,Lone Star Memory & Care,TX,South,2025-06,3900,3193,81.87,807076.85,252.76,4.48,5.72,7,0,1,2.19
+103,Lone Star Memory & Care,TX,South,2025-07,4030,3461,85.88,872107.96,251.98,4.34,7.03,5,1,0,1.44
+103,Lone Star Memory & Care,TX,South,2025-08,4030,3512,87.15,890095.5,253.44,3.72,6.97,10,1,2,2.85
+103,Lone Star Memory & Care,TX,South,2025-09,3900,3365,86.28,854364.6,253.9,3.55,2.42,7,1,1,2.08
+103,Lone Star Memory & Care,TX,South,2025-10,4030,3539,87.82,900039.45,254.32,3.92,6.62,8,1,1,2.26
+103,Lone Star Memory & Care,TX,South,2025-11,3900,3513,90.08,898351.14,255.72,3.76,6.82,7,3,4,1.99
+103,Lone Star Memory & Care,TX,South,2025-12,4030,3573,88.66,912852.57,255.49,3.41,5.91,15,1,2,4.2
+104,Biscayne Bay Senior Community,FL,Southeast,2025-01,4650,2850,61.29,752544.55,264.05,3.7,5.29,13,3,2,4.56
+104,Biscayne Bay Senior Community,FL,Southeast,2025-02,4200,2874,68.43,760373.61,264.57,3.8,2.8,4,2,2,1.39
+104,Biscayne Bay Senior Community,FL,Southeast,2025-03,4650,3311,71.2,874256.46,264.05,4.13,2.95,11,1,2,3.32
+104,Biscayne Bay Senior Community,FL,Southeast,2025-04,4500,3279,72.87,873016.44,266.24,4.56,2.51,9,2,0,2.74
+104,Biscayne Bay Senior Community,FL,Southeast,2025-05,4650,3454,74.28,920923.58,266.63,4.41,3.09,6,1,1,1.74
+104,Biscayne Bay Senior Community,FL,Southeast,2025-06,4500,3551,78.91,937139.09,263.91,4.26,5.0,10,2,5,2.82
+104,Biscayne Bay Senior Community,FL,Southeast,2025-07,4650,3763,80.92,996401.86,264.79,3.77,4.38,16,3,4,4.25
+104,Biscayne Bay Senior Community,FL,Southeast,2025-08,4650,3785,81.4,1013494.08,267.77,4.14,6.2,13,0,1,3.43
+104,Biscayne Bay Senior Community,FL,Southeast,2025-09,4500,3893,86.51,1046576.38,268.84,4.25,4.3,13,4,3,3.34
+104,Biscayne Bay Senior Community,FL,Southeast,2025-10,4650,4267,91.76,1156742.18,271.09,3.81,3.68,14,1,0,3.28
+104,Biscayne Bay Senior Community,FL,Southeast,2025-11,4500,4215,93.67,1147070.67,272.14,4.02,4.16,11,3,3,2.61
+104,Biscayne Bay Senior Community,FL,Southeast,2025-12,4650,4354,93.63,1187369.37,272.71,3.73,2.51,18,5,1,4.13
+105,Hudson Valley Manor,NY,Northeast,2025-01,3720,2055,55.24,548233.1,266.78,3.63,5.67,9,0,1,4.38
+105,Hudson Valley Manor,NY,Northeast,2025-02,3360,1983,59.02,533831.84,269.2,3.49,2.59,4,0,0,2.02
+105,Hudson Valley Manor,NY,Northeast,2025-03,3720,2203,59.22,584402.95,265.28,4.67,3.63,2,1,0,0.91
+105,Hudson Valley Manor,NY,Northeast,2025-04,3600,2338,64.94,623575.29,266.71,3.5,6.47,4,0,0,1.71
+105,Hudson Valley Manor,NY,Northeast,2025-05,3720,2528,67.96,674117.95,266.66,4.28,3.98,4,2,2,1.58
+105,Hudson Valley Manor,NY,Northeast,2025-06,3600,2604,72.33,692687.97,266.01,3.75,5.35,4,1,0,1.54
+105,Hudson Valley Manor,NY,Northeast,2025-07,3720,2936,78.92,769894.51,262.23,4.27,5.38,11,2,1,3.75
+105,Hudson Valley Manor,NY,Northeast,2025-08,3720,2967,79.76,769139.68,259.23,3.89,7.71,6,4,1,2.02
+105,Hudson Valley Manor,NY,Northeast,2025-09,3600,2875,79.86,743143.68,258.48,4.17,4.67,0,0,0,0.0
+105,Hudson Valley Manor,NY,Northeast,2025-10,3720,3163,85.03,821152.08,259.61,4.05,6.69,9,0,1,2.85
+105,Hudson Valley Manor,NY,Northeast,2025-11,3600,3272,90.89,856560.3,261.78,3.48,6.68,10,2,1,3.06
+105,Hudson Valley Manor,NY,Northeast,2025-12,3720,3352,90.11,879167.82,262.28,4.45,2.2,9,1,1,2.68
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-01,3100,1714,55.29,466258.17,272.03,3.62,7.67,7,1,2,4.08
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-02,2800,1703,60.82,456956.32,268.32,4.27,2.51,3,1,1,1.76
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-03,3100,2089,67.39,561603.06,268.84,4.53,4.93,11,1,1,5.27
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-04,3000,2115,70.5,577962.35,273.27,3.58,5.87,0,0,0,0.0
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-05,3100,2187,70.55,597140.25,273.04,3.59,2.52,3,0,0,1.37
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-06,3000,2189,72.97,597407.37,272.91,3.66,3.49,3,1,2,1.37
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-07,3100,2397,77.32,649992.55,271.17,4.33,7.26,6,1,2,2.5
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-08,3100,2479,79.97,674405.63,272.05,4.21,4.74,6,0,0,2.42
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-09,3000,2493,83.1,681657.93,273.43,4.14,4.69,6,0,0,2.41
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-10,3100,2634,84.97,716312.86,271.95,3.45,7.54,8,0,1,3.04
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-11,3000,2625,87.5,708590.65,269.94,4.02,2.52,4,2,2,1.52
+106,Sonoran Vista Senior Care,AZ,Southwest,2025-12,3100,2659,85.77,721562.42,271.37,3.95,7.19,4,0,0,1.5
+107,Redwood Meadows Senior Living,CA,Pacific,2025-01,3875,2276,58.74,584129.94,256.65,3.7,6.65,5,0,1,2.2
+107,Redwood Meadows Senior Living,CA,Pacific,2025-02,3500,2185,62.43,555654.33,254.3,4.68,3.16,6,0,0,2.75
+107,Redwood Meadows Senior Living,CA,Pacific,2025-03,3875,2629,67.85,666705.64,253.6,3.97,4.32,8,1,1,3.04
+107,Redwood Meadows Senior Living,CA,Pacific,2025-04,3750,2772,73.92,710156.48,256.19,4.39,4.72,5,2,2,1.8
+107,Redwood Meadows Senior Living,CA,Pacific,2025-05,3875,3028,78.14,782617.37,258.46,3.84,5.39,3,0,1,0.99
+107,Redwood Meadows Senior Living,CA,Pacific,2025-06,3750,3086,82.29,810188.36,262.54,4.09,5.64,3,0,0,0.97
+107,Redwood Meadows Senior Living,CA,Pacific,2025-07,3875,3333,86.01,879858.77,263.98,4.24,4.5,6,1,1,1.8
+107,Redwood Meadows Senior Living,CA,Pacific,2025-08,3875,3427,88.44,905487.97,264.22,3.71,5.73,6,0,0,1.75
+107,Redwood Meadows Senior Living,CA,Pacific,2025-09,3750,3421,91.23,902208.71,263.73,3.67,5.7,8,2,4,2.34
+107,Redwood Meadows Senior Living,CA,Pacific,2025-10,3875,3604,93.01,949193.77,263.37,4.14,7.32,9,2,4,2.5
+107,Redwood Meadows Senior Living,CA,Pacific,2025-11,3750,3553,94.75,938866.84,264.25,4.3,3.26,12,2,4,3.38
+107,Redwood Meadows Senior Living,CA,Pacific,2025-12,3875,3582,92.44,947797.32,264.6,4.18,5.69,3,0,1,0.84
+108,Puget Sound Care Center,WA,Pacific,2025-01,2945,1752,59.49,466978.04,266.54,3.9,3.86,5,2,1,2.85
+108,Puget Sound Care Center,WA,Pacific,2025-02,2660,1735,65.23,455623.53,262.61,3.44,5.02,4,0,0,2.31
+108,Puget Sound Care Center,WA,Pacific,2025-03,2945,2045,69.44,529609.6,258.98,4.34,5.4,6,1,0,2.93
+108,Puget Sound Care Center,WA,Pacific,2025-04,2850,2054,72.07,532368.27,259.19,3.84,3.43,5,0,1,2.43
+108,Puget Sound Care Center,WA,Pacific,2025-05,2945,2249,76.37,578943.74,257.42,3.59,3.0,5,1,3,2.22
+108,Puget Sound Care Center,WA,Pacific,2025-06,2850,2279,79.96,586394.5,257.3,4.16,4.11,5,1,0,2.19
+108,Puget Sound Care Center,WA,Pacific,2025-07,2945,2441,82.89,625475.38,256.24,3.43,4.09,6,2,2,2.46
+108,Puget Sound Care Center,WA,Pacific,2025-08,2945,2476,84.07,625799.5,252.75,4.45,3.65,2,0,0,0.81
+108,Puget Sound Care Center,WA,Pacific,2025-09,2850,2441,85.65,612174.55,250.79,3.77,5.75,10,1,1,4.1
+108,Puget Sound Care Center,WA,Pacific,2025-10,2945,2484,84.35,624267.47,251.32,4.44,3.72,8,1,0,3.22
+108,Puget Sound Care Center,WA,Pacific,2025-11,2850,2406,84.42,605093.78,251.49,3.41,2.38,9,3,5,3.74
+108,Puget Sound Care Center,WA,Pacific,2025-12,2945,2454,83.33,617514.82,251.64,3.58,7.62,7,0,0,2.85
+109,Hill Country Senior Residence,TX,South,2025-01,3565,2098,58.85,501950.95,239.25,4.0,3.85,1,1,0,0.48
+109,Hill Country Senior Residence,TX,South,2025-02,3220,2029,63.01,485754.09,239.41,4.11,6.45,4,0,0,1.97
+109,Hill Country Senior Residence,TX,South,2025-03,3565,2352,65.97,565057.96,240.25,4.05,3.8,4,0,0,1.7
+109,Hill Country Senior Residence,TX,South,2025-04,3450,2360,68.41,567799.39,240.59,3.98,4.67,7,2,1,2.97
+109,Hill Country Senior Residence,TX,South,2025-05,3565,2520,70.69,605764.98,240.38,3.8,7.46,4,1,1,1.59
+109,Hill Country Senior Residence,TX,South,2025-06,3450,2513,72.84,603766.1,240.26,3.95,3.25,7,1,2,2.79
+109,Hill Country Senior Residence,TX,South,2025-07,3565,2695,75.6,648646.59,240.69,4.56,4.53,6,1,3,2.23
+109,Hill Country Senior Residence,TX,South,2025-08,3565,2763,77.5,664520.81,240.51,4.69,3.56,7,4,4,2.53
+109,Hill Country Senior Residence,TX,South,2025-09,3450,2775,80.43,669357.34,241.21,3.83,2.23,7,1,1,2.52
+109,Hill Country Senior Residence,TX,South,2025-10,3565,3005,84.29,728120.78,242.3,3.72,3.89,8,3,1,2.66
+109,Hill Country Senior Residence,TX,South,2025-11,3450,3020,87.54,735431.44,243.52,3.69,3.24,11,2,1,3.64
+109,Hill Country Senior Residence,TX,South,2025-12,3565,3109,87.21,757869.82,243.77,4.17,4.3,8,2,4,2.57
+110,Palm Coast Assisted Living,FL,Southeast,2025-01,4185,2574,61.51,705049.98,273.91,3.75,4.53,10,3,2,3.89
+110,Palm Coast Assisted Living,FL,Southeast,2025-02,3780,2621,69.34,719056.04,274.34,3.64,4.75,5,1,2,1.91
+110,Palm Coast Assisted Living,FL,Southeast,2025-03,4185,3181,76.01,861973.46,270.98,3.5,7.13,6,1,1,1.89
+110,Palm Coast Assisted Living,FL,Southeast,2025-04,4050,3198,78.96,849912.13,265.76,4.14,4.14,2,1,2,0.63
+110,Palm Coast Assisted Living,FL,Southeast,2025-05,4185,3451,82.46,925817.94,268.28,4.14,4.27,9,1,2,2.61
+110,Palm Coast Assisted Living,FL,Southeast,2025-06,4050,3595,88.77,976706.56,271.68,3.82,2.38,6,2,0,1.67
+110,Palm Coast Assisted Living,FL,Southeast,2025-07,4185,3882,92.76,1039402.84,267.75,3.88,4.76,8,2,2,2.06
+110,Palm Coast Assisted Living,FL,Southeast,2025-08,4185,3872,92.52,1029076.37,265.77,3.41,4.2,10,3,2,2.58
+110,Palm Coast Assisted Living,FL,Southeast,2025-09,4050,3780,93.33,1006330.95,266.23,3.54,5.12,6,0,0,1.59
+110,Palm Coast Assisted Living,FL,Southeast,2025-10,4185,3948,94.34,1053679.15,266.89,4.0,5.94,8,2,1,2.03
+110,Palm Coast Assisted Living,FL,Southeast,2025-11,4050,3847,94.99,1032599.14,268.42,3.95,3.44,7,2,1,1.82
+110,Palm Coast Assisted Living,FL,Southeast,2025-12,4185,3886,92.86,1038272.53,267.18,3.5,3.89,9,3,3,2.32
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-01,2790,1289,46.2,327759.31,254.27,3.78,5.09,7,1,0,5.43
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-02,2520,1264,50.16,329556.09,260.72,4.5,6.89,4,1,1,3.16
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-03,2790,1547,55.45,398554.3,257.63,4.39,5.59,4,2,1,2.59
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-04,2700,1687,62.48,422771.45,250.61,3.85,3.71,4,1,1,2.37
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-05,2790,1914,68.6,478846.79,250.18,4.25,3.51,5,0,2,2.61
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-06,2700,1996,73.93,506801.65,253.91,4.66,6.4,3,1,0,1.5
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-07,2790,2037,73.01,533251.79,261.78,4.54,7.47,6,0,0,2.95
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-08,2790,2141,76.74,559289.99,261.23,3.78,3.36,6,1,1,2.8
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-09,2700,2139,79.22,556211.64,260.03,4.32,6.58,7,1,2,3.27
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-10,2790,2221,79.61,577513.33,260.02,4.43,3.84,9,1,1,4.05
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-11,2700,2185,80.93,567249.25,259.61,3.56,5.35,8,1,1,3.66
+111,Finger Lakes Senior Gardens,NY,Northeast,2025-12,2790,2250,80.65,584516.77,259.79,4.18,3.49,7,1,1,3.11
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-01,2635,1572,59.66,424334.74,269.93,4.19,6.85,9,3,1,5.73
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-02,2380,1472,61.85,401640.37,272.85,4.63,3.57,3,2,0,2.04
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-03,2635,1661,63.04,454782.04,273.8,4.15,3.73,1,0,1,0.6
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-04,2550,1619,63.49,433143.45,267.54,4.15,3.64,5,2,1,3.09
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-05,2635,1885,71.54,501297.81,265.94,3.93,2.2,4,0,1,2.12
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-06,2550,1971,77.29,526441.56,267.09,4.39,6.87,3,0,1,1.52
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-07,2635,2143,81.33,570687.76,266.3,4.31,3.08,9,2,3,4.2
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-08,2635,2257,85.65,602677.84,267.03,3.69,5.48,4,2,1,1.77
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-09,2550,2277,89.29,605994.43,266.14,4.05,2.83,9,1,5,3.95
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-10,2635,2294,87.06,608957.8,265.46,4.34,6.22,2,2,1,0.87
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-11,2550,2213,86.78,587626.37,265.53,3.68,5.38,3,1,1,1.36
+112,Sedona Ridge Memory Care,AZ,Southwest,2025-12,2635,2246,85.24,597519.27,266.04,4.46,5.76,4,1,1,1.78

@@ -1,16 +1,61 @@
-// Power BI DAX measures for the Senior Living model
-// Tables: facilities, residents, incidents, 'Date'
-Current Residents = CALCULATE(COUNTROWS(residents), ISBLANK(residents[discharge_date]))
-Occupancy % = DIVIDE([Current Residents], SUM(facilities[licensed_beds]))
-Total Incidents = COUNTROWS(incidents)
-High Severity Incidents = CALCULATE([Total Incidents], incidents[severity] = "High")
-Incidents per 100 Residents = DIVIDE([Total Incidents], [Current Residents]) * 100
-Incidents MoM % = VAR prev = CALCULATE([Total Incidents], DATEADD('Date'[Date], -1, MONTH))
-                  RETURN DIVIDE([Total Incidents] - prev, prev)
-Incidents YTD = TOTALYTD([Total Incidents], 'Date'[Date])
-Avg Length of Stay = AVERAGEX(FILTER(residents, NOT ISBLANK(residents[discharge_date])),
-                      DATEDIFF(residents[admit_date], residents[discharge_date], DAY))
-// Power Query (M) cleaning step example:
-// let Source = Sql.Database("server","db"), r = Source{[Schema="dbo",Item="residents"]}[Data],
-//     Typed = Table.TransformColumnTypes(r,{{"admit_date",type date},{"age",Int64.Type}}),
-//     Clean = Table.SelectRows(Typed, each [age] >= 0 and [age] <= 120) in Clean
+// ============================================================================
+// Power BI Semantic Model — DAX KPI Measures Library
+// Star Schema: dim_facilities (1:*), dim_residents (1:*), 'DimDate' (1:*)
+//              -> fact_monthly_operations, fact_clinical_incidents
+// ============================================================================
+
+Active Census =
+CALCULATE(
+    COUNTROWS(dim_residents),
+    ISBLANK(dim_residents[discharge_date])
+)
+
+Licensed Beds = SUM(dim_facilities[licensed_beds])
+
+Point-in-Time Occupancy % =
+DIVIDE([Active Census], [Licensed Beds], 0)
+
+Occupied Bed Days = SUM(fact_monthly_operations[occupied_bed_days])
+
+Available Bed Days = SUM(fact_monthly_operations[available_bed_days])
+
+Bed-Day Occupancy % =
+DIVIDE([Occupied Bed Days], [Available Bed Days], 0)
+
+Gross Revenue ($ USD) = SUM(fact_monthly_operations[gross_revenue_usd])
+
+RevPOR ($ / Occupied Bed-Day) =
+DIVIDE([Gross Revenue ($ USD)], [Occupied Bed Days], 0)
+
+Total Clinical Incidents = COUNTROWS(fact_clinical_incidents)
+
+High-Severity Incidents =
+CALCULATE(
+    [Total Clinical Incidents],
+    fact_clinical_incidents[severity] = "High"
+)
+
+Incident Rate (per 1,000 Bed-Days) =
+DIVIDE([Total Clinical Incidents], [Occupied Bed Days], 0) * 1000
+
+Hospital Transfer Rate % =
+DIVIDE(
+    SUM(fact_clinical_incidents[hospital_transfer_flag]),
+    [Total Clinical Incidents],
+    0
+)
+
+Incidents YTD =
+TOTALYTD([Total Clinical Incidents], 'DimDate'[Date])
+
+Incidents MoM % =
+VAR PrevMonth =
+    CALCULATE([Total Clinical Incidents], DATEADD('DimDate'[Date], -1, MONTH))
+RETURN
+    DIVIDE([Total Clinical Incidents] - PrevMonth, PrevMonth, 0)
+
+Average Discharged LOS (Days) =
+AVERAGEX(
+    FILTER(dim_residents, NOT ISBLANK(dim_residents[discharge_date])),
+    DATEDIFF(dim_residents[admit_date], dim_residents[discharge_date], DAY)
+)

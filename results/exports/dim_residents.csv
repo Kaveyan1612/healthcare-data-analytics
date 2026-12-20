@@ -1,0 +1,1692 @@
+resident_id,facility_id,age,gender,care_level,primary_payer,acuity_score,daily_rate_usd,admit_date,discharge_date,discharge_reason
+10001,101,75,F,Assisted Living,Private Pay,2.08,224.78,2024-04-14,,
+10002,101,69,F,Assisted Living,Private Pay,1.99,241.11,2024-01-28,,
+10003,101,80,F,Memory Care,Medicaid,2.69,323.01,2024-01-07,,
+10004,101,71,F,Memory Care,Private Pay,2.68,333.27,2024-04-14,,
+10005,101,78,F,Assisted Living,Private Pay,3.37,254.59,2025-04-15,,
+10006,101,84,F,Skilled Nursing,Private Pay,2.96,440.77,2025-01-05,,
+10007,101,74,F,Memory Care,Private Pay,4.68,346.33,2024-08-26,,
+10008,101,93,M,Assisted Living,Private Pay,2.51,235.08,2024-08-02,,
+10009,101,69,F,Memory Care,Medicare,4.09,298.38,2024-09-07,,
+10010,101,96,F,Assisted Living,Private Pay,3.5,243.42,2024-11-28,,
+10011,101,77,M,Independent Living,Private Pay,2.64,155.53,2025-08-03,,
+10012,101,95,F,Independent Living,Medicare,4.49,167.84,2024-09-28,,
+10013,101,75,M,Assisted Living,Medicare,3.89,237.68,2025-08-20,,
+10014,101,71,F,Assisted Living,LTC Insurance,3.03,222.61,2024-02-18,,
+10015,101,88,M,Independent Living,Private Pay,2.72,155.44,2025-01-25,,
+10016,101,94,M,Assisted Living,LTC Insurance,4.59,248.92,2024-04-27,,
+10017,101,76,F,Memory Care,Private Pay,3.47,315.02,2024-09-26,,
+10018,101,87,F,Assisted Living,Private Pay,2.27,247.08,2025-09-15,,
+10019,101,84,M,Independent Living,Medicaid,4.63,182.37,2024-01-01,,
+10020,101,78,F,Assisted Living,Private Pay,4.36,255.68,2024-11-10,,
+10021,101,97,F,Independent Living,Medicaid,1.48,176.4,2024-03-11,,
+10022,101,84,M,Independent Living,Medicare,1.79,169.99,2025-09-13,,
+10023,101,91,M,Skilled Nursing,LTC Insurance,4.53,406.65,2024-11-15,,
+10024,101,81,F,Skilled Nursing,Medicare,5.14,426.63,2024-09-10,,
+10025,101,84,F,Independent Living,Private Pay,2.03,160.35,2024-03-13,,
+10026,101,94,M,Independent Living,LTC Insurance,2.39,169.57,2024-10-12,,
+10027,101,96,M,Independent Living,Private Pay,4.38,171.51,2024-09-05,,
+10028,101,70,M,Memory Care,Private Pay,4.27,309.17,2025-02-24,,
+10029,101,87,M,Memory Care,Private Pay,5.44,294.1,2025-02-16,,
+10030,101,73,F,Memory Care,Private Pay,2.58,314.72,2025-03-08,,
+10031,101,96,F,Assisted Living,Private Pay,1.47,254.63,2025-07-17,,
+10032,101,93,F,Independent Living,LTC Insurance,1.25,156.37,2024-08-30,,
+10033,101,94,F,Assisted Living,Medicare,2.64,221.17,2025-01-23,,
+10034,101,92,M,Skilled Nursing,Private Pay,4.73,413.36,2025-07-23,,
+10035,101,97,M,Independent Living,Private Pay,1.41,176.52,2024-03-03,,
+10036,101,83,F,Independent Living,Medicare,4.51,170.1,2024-02-28,,
+10037,101,69,F,Memory Care,Private Pay,4.33,302.15,2024-05-02,,
+10038,101,69,M,Assisted Living,Private Pay,2.71,244.61,2025-06-19,,
+10039,101,89,M,Skilled Nursing,Private Pay,3.03,411.8,2024-05-14,,
+10040,101,96,F,Assisted Living,LTC Insurance,1.46,239.01,2025-07-30,,
+10041,101,75,F,Independent Living,Private Pay,1.68,164.39,2024-03-11,,
+10042,101,93,F,Assisted Living,Private Pay,3.16,232.06,2025-10-31,,
+10043,101,96,M,Memory Care,Medicare,4.29,343.6,2024-05-17,,
+10044,101,84,M,Independent Living,Private Pay,1.76,162.28,2024-08-03,,
+10045,101,75,F,Independent Living,Medicare,3.02,161.32,2024-02-22,,
+10046,101,68,M,Assisted Living,Medicaid,1.21,252.98,2025-10-14,,
+10047,101,89,F,Independent Living,Private Pay,2.74,153.75,2024-03-18,,
+10048,101,85,M,Assisted Living,Medicaid,3.19,237.74,2024-02-12,,
+10049,101,94,F,Assisted Living,LTC Insurance,1.34,234.53,2024-09-12,,
+10050,101,94,F,Assisted Living,Medicare,2.66,246.26,2024-06-07,,
+10051,101,92,M,Memory Care,LTC Insurance,2.54,312.58,2024-07-02,,
+10052,101,88,F,Memory Care,Private Pay,5.01,336.05,2024-09-30,,
+10053,101,94,M,Memory Care,Private Pay,2.04,316.02,2024-07-23,,
+10054,101,94,M,Assisted Living,Medicaid,2.02,219.61,2024-07-16,,
+10055,101,97,M,Assisted Living,Medicaid,3.98,234.23,2025-06-05,,
+10056,101,77,F,Memory Care,Medicaid,5.28,295.09,2024-09-24,,
+10057,101,68,M,Assisted Living,LTC Insurance,1.59,237.95,2024-11-17,,
+10058,101,79,M,Assisted Living,Medicare,4.44,227.04,2024-02-15,,
+10059,101,84,M,Independent Living,LTC Insurance,3.67,182.93,2024-07-20,,
+10060,101,96,M,Assisted Living,LTC Insurance,2.39,232.57,2024-05-07,,
+10061,101,77,F,Assisted Living,Medicare,2.65,231.75,2024-05-10,,
+10062,101,88,M,Assisted Living,LTC Insurance,3.89,226.32,2025-08-05,,
+10063,101,76,M,Assisted Living,Medicaid,2.23,237.74,2025-08-16,,
+10064,101,73,F,Assisted Living,Private Pay,3.04,253.99,2024-06-22,,
+10065,101,86,M,Assisted Living,Medicare,2.41,255.09,2024-08-28,,
+10066,101,67,F,Independent Living,Private Pay,1.37,184.3,2025-09-17,,
+10067,101,85,M,Assisted Living,LTC Insurance,1.9,249.64,2025-05-21,,
+10068,101,67,M,Assisted Living,Medicare,4.41,256.97,2024-04-19,,
+10069,101,89,F,Independent Living,Medicaid,3.06,155.02,2024-09-12,,
+10070,101,88,M,Assisted Living,Medicaid,3.11,243.51,2024-11-20,,
+10071,101,83,F,Assisted Living,Medicaid,2.74,259.04,2025-04-01,,
+10072,101,75,M,Memory Care,Medicare,4.61,337.77,2024-10-10,,
+10073,101,69,M,Assisted Living,Private Pay,3.77,229.02,2024-12-09,,
+10074,101,71,F,Skilled Nursing,Private Pay,2.73,445.98,2024-08-07,,
+10075,101,81,M,Assisted Living,Private Pay,2.7,227.79,2025-03-06,,
+10076,101,89,M,Skilled Nursing,Medicare,1.97,460.88,2025-08-12,,
+10077,101,76,F,Assisted Living,LTC Insurance,3.91,256.66,2025-03-05,,
+10078,101,82,F,Assisted Living,Private Pay,1.3,233.56,2025-02-18,,
+10079,101,86,F,Memory Care,LTC Insurance,3.82,341.72,2025-08-29,,
+10080,101,94,M,Independent Living,Private Pay,2.86,155.03,2025-01-23,,
+10081,101,91,M,Independent Living,Private Pay,4.37,162.17,2025-03-07,,
+10082,101,90,F,Memory Care,Medicare,3.84,347.19,2024-12-24,,
+10083,101,87,F,Memory Care,Medicaid,2.04,290.13,2024-09-10,,
+10084,101,74,F,Memory Care,Medicare,2.35,327.73,2025-07-31,,
+10085,101,78,F,Assisted Living,Private Pay,1.8,245.66,2024-04-27,,
+10086,101,67,M,Skilled Nursing,Private Pay,5.24,436.55,2025-01-19,,
+10087,101,85,M,Skilled Nursing,Private Pay,4.39,440.65,2024-04-14,,
+10088,101,70,M,Memory Care,Medicare,4.77,321.63,2024-02-12,,
+10089,101,69,M,Assisted Living,Medicare,3.02,233.79,2025-03-06,,
+10090,101,87,M,Independent Living,LTC Insurance,4.41,167.86,2024-06-05,,
+10091,101,87,M,Independent Living,Medicare,2.17,178.79,2025-07-05,,
+10092,101,85,M,Assisted Living,Medicaid,2.17,256.58,2024-03-29,,
+10093,101,81,F,Skilled Nursing,Private Pay,3.95,443.92,2024-12-10,,
+10094,101,82,M,Assisted Living,Private Pay,1.96,254.17,2024-12-14,,
+10095,101,75,F,Skilled Nursing,Medicaid,3.9,431.83,2024-07-14,,
+10096,101,84,M,Assisted Living,Private Pay,3.93,249.39,2025-10-23,,
+10097,101,76,M,Assisted Living,Private Pay,2.0,249.44,2024-11-09,,
+10098,101,80,M,Assisted Living,Medicare,4.79,243.12,2024-12-26,,
+10099,101,70,F,Assisted Living,Private Pay,3.8,232.64,2025-07-02,,
+10100,101,75,M,Independent Living,Medicaid,3.81,184.07,2025-06-21,,
+10101,101,76,F,Skilled Nursing,Medicaid,2.72,404.92,2024-01-15,,
+10102,101,84,M,Assisted Living,LTC Insurance,2.25,260.7,2025-10-15,,
+10103,101,76,F,Independent Living,Private Pay,2.89,167.26,2024-07-07,,
+10104,101,70,F,Assisted Living,Medicaid,4.16,236.44,2024-03-16,,
+10105,101,97,M,Independent Living,Medicaid,2.29,184.61,2024-05-01,,
+10106,101,74,M,Assisted Living,Medicaid,3.99,235.53,2025-03-29,,
+10107,101,76,F,Memory Care,LTC Insurance,3.95,291.85,2024-04-11,,
+10108,101,69,F,Assisted Living,Private Pay,1.77,226.31,2024-03-17,,
+10109,101,86,M,Independent Living,Private Pay,2.89,154.47,2024-10-22,,
+10110,101,88,F,Memory Care,Private Pay,2.74,303.88,2025-10-02,,
+10111,101,87,F,Assisted Living,Medicare,1.74,230.41,2024-05-25,,
+10112,101,86,M,Independent Living,Medicaid,3.9,171.29,2024-10-22,,
+10113,101,89,M,Independent Living,Medicare,2.65,161.98,2025-07-06,,
+10114,101,95,F,Assisted Living,Medicare,2.76,232.94,2024-09-13,,
+10115,101,93,M,Independent Living,LTC Insurance,4.3,171.86,2024-01-22,,
+10116,101,72,F,Assisted Living,Medicaid,2.89,247.64,2024-10-11,,
+10117,101,93,M,Skilled Nursing,Private Pay,3.67,397.88,2024-12-22,,
+10118,101,94,M,Assisted Living,Medicare,1.78,236.93,2025-05-22,,
+10119,101,91,M,Memory Care,Private Pay,3.88,315.09,2024-11-18,,
+10120,101,79,M,Assisted Living,LTC Insurance,4.31,255.38,2024-01-02,,
+10121,101,78,F,Assisted Living,Private Pay,3.44,240.81,2025-03-28,,
+10122,101,96,F,Independent Living,Medicare,2.24,181.06,2025-05-11,,
+10123,101,92,F,Independent Living,Medicare,2.06,158.42,2025-07-18,,
+10124,101,93,F,Assisted Living,Private Pay,4.49,239.15,2024-04-30,,
+10125,101,83,M,Assisted Living,Medicaid,3.74,237.1,2025-05-09,,
+10126,101,79,F,Assisted Living,Medicare,1.89,245.31,2024-05-19,,
+10127,101,80,F,Assisted Living,Medicaid,2.42,253.72,2024-09-30,,
+10128,101,85,M,Assisted Living,Private Pay,3.29,248.02,2024-06-01,,
+10129,101,84,F,Assisted Living,Private Pay,3.95,235.39,2024-11-25,,
+10130,101,79,M,Skilled Nursing,Private Pay,2.74,452.49,2024-02-14,2024-08-18,Family Relocation
+10131,101,93,M,Assisted Living,Medicare,3.55,225.34,2024-02-07,2024-05-05,Deceased
+10132,101,81,F,Memory Care,Medicaid,2.26,341.93,2024-01-16,2024-04-22,Higher Level of Care
+10133,101,75,M,Independent Living,Medicaid,2.42,175.17,2024-03-23,2024-10-01,Transfer to Acute Hospital
+10134,101,82,F,Assisted Living,LTC Insurance,4.34,220.15,2024-03-11,2024-08-02,Deceased
+10135,101,87,F,Assisted Living,Private Pay,3.73,223.04,2024-06-19,2024-12-13,Rehab Completed
+10136,101,71,M,Assisted Living,Private Pay,2.08,236.95,2024-07-03,2024-10-22,Rehab Completed
+10137,101,96,M,Assisted Living,Private Pay,3.3,228.92,2024-09-17,2025-06-03,Family Relocation
+10138,101,72,M,Skilled Nursing,Medicare,2.17,466.03,2024-11-02,2025-07-01,Transfer to Acute Hospital
+10139,101,82,M,Independent Living,Private Pay,1.58,165.41,2025-01-02,2025-06-26,Rehab Completed
+10140,101,88,M,Assisted Living,Medicare,4.0,262.02,2025-05-23,2025-11-09,Family Relocation
+10141,101,75,M,Independent Living,Private Pay,3.64,176.05,2024-05-20,2024-08-01,Rehab Completed
+10142,101,71,M,Independent Living,Private Pay,1.52,162.7,2025-03-01,2025-06-22,Rehab Completed
+10143,101,93,M,Assisted Living,LTC Insurance,1.79,259.36,2025-05-08,2025-10-30,Higher Level of Care
+10144,101,97,F,Skilled Nursing,Private Pay,2.71,444.57,2025-02-10,2025-09-09,Higher Level of Care
+10145,101,78,M,Assisted Living,Private Pay,3.62,248.57,2025-01-25,2025-08-27,Family Relocation
+10146,101,84,F,Independent Living,LTC Insurance,2.38,172.58,2024-03-05,2024-11-21,Family Relocation
+10147,101,76,M,Independent Living,LTC Insurance,4.79,157.09,2024-08-28,2024-11-29,Transfer to Acute Hospital
+10148,101,95,M,Assisted Living,Medicaid,2.69,222.97,2025-05-16,2025-12-22,Rehab Completed
+10149,101,74,F,Independent Living,Private Pay,4.28,156.56,2025-01-11,2025-08-06,Transfer to Acute Hospital
+10150,101,93,F,Skilled Nursing,LTC Insurance,3.54,443.49,2024-01-22,2024-03-11,Rehab Completed
+10151,101,93,F,Memory Care,Private Pay,4.65,300.5,2024-08-09,2024-12-30,Higher Level of Care
+10152,101,71,F,Assisted Living,LTC Insurance,3.14,254.2,2024-04-22,2024-05-29,Rehab Completed
+10153,101,75,M,Assisted Living,Private Pay,1.39,251.67,2025-06-22,2025-09-12,Transfer to Acute Hospital
+10154,101,83,F,Assisted Living,Private Pay,2.0,246.01,2025-06-17,2025-12-12,Family Relocation
+10155,101,79,F,Independent Living,Medicare,2.73,156.83,2025-03-30,2025-05-30,Transfer to Acute Hospital
+10156,101,87,M,Independent Living,Private Pay,3.31,175.78,2025-01-25,2025-07-18,Transfer to Acute Hospital
+10157,101,94,M,Independent Living,Medicaid,3.56,180.97,2024-08-08,2025-04-09,Higher Level of Care
+10158,101,80,M,Assisted Living,Private Pay,3.83,232.51,2024-11-16,2025-04-19,Deceased
+10159,101,69,M,Independent Living,Medicaid,2.75,176.79,2025-01-16,2025-04-16,Rehab Completed
+10160,101,94,F,Memory Care,Private Pay,4.3,332.49,2024-02-22,2024-08-11,Rehab Completed
+10161,101,88,F,Assisted Living,Private Pay,2.94,256.38,2024-12-24,2025-07-24,Higher Level of Care
+10162,101,91,M,Memory Care,Medicaid,4.85,324.44,2024-01-27,2024-07-05,Rehab Completed
+10163,101,72,F,Skilled Nursing,Private Pay,5.03,435.79,2025-02-14,2025-04-14,Higher Level of Care
+10164,101,79,F,Independent Living,Medicare,2.71,164.14,2025-01-13,2025-07-15,Higher Level of Care
+10165,101,91,M,Skilled Nursing,Private Pay,4.12,444.38,2024-10-05,2025-06-12,Transfer to Acute Hospital
+10166,101,83,F,Assisted Living,Private Pay,1.61,237.75,2024-10-17,2025-07-17,Family Relocation
+10167,101,68,F,Independent Living,LTC Insurance,1.23,162.9,2024-08-04,2024-11-06,Rehab Completed
+10168,101,72,M,Independent Living,Medicaid,1.67,170.15,2024-08-23,2025-05-30,Higher Level of Care
+10169,101,68,M,Independent Living,Medicaid,2.77,167.86,2024-03-20,2024-09-20,Transfer to Acute Hospital
+10170,101,70,F,Memory Care,Private Pay,3.36,345.21,2024-06-24,2025-03-10,Rehab Completed
+10171,101,83,F,Assisted Living,Medicare,1.48,257.42,2024-12-13,2025-04-29,Higher Level of Care
+10172,101,83,M,Assisted Living,Private Pay,1.9,253.21,2024-12-25,2025-04-03,Rehab Completed
+10173,101,91,M,Independent Living,Medicare,3.93,155.81,2025-05-20,2025-12-12,Higher Level of Care
+10174,101,87,M,Memory Care,LTC Insurance,4.19,325.08,2024-11-19,2025-02-28,Rehab Completed
+10175,101,85,M,Assisted Living,Medicaid,1.4,241.2,2024-11-13,2025-07-31,Rehab Completed
+10176,101,94,F,Memory Care,Private Pay,5.42,293.62,2025-06-03,2025-12-16,Family Relocation
+10177,101,87,M,Assisted Living,Medicaid,1.88,245.56,2025-05-28,2025-09-06,Transfer to Acute Hospital
+10178,101,87,F,Skilled Nursing,Private Pay,2.52,410.37,2025-03-24,2025-11-27,Transfer to Acute Hospital
+10179,102,79,F,Assisted Living,LTC Insurance,2.67,233.66,2025-09-04,,
+10180,102,69,M,Memory Care,Medicare,3.09,321.16,2025-01-30,,
+10181,102,97,F,Assisted Living,Medicaid,4.46,257.54,2024-12-07,,
+10182,102,78,M,Assisted Living,Private Pay,2.32,247.84,2025-11-09,,
+10183,102,69,F,Independent Living,Medicaid,2.31,165.26,2024-12-02,,
+10184,102,90,M,Memory Care,Medicaid,5.49,342.04,2024-04-05,,
+10185,102,76,F,Assisted Living,Private Pay,1.85,228.11,2025-05-12,,
+10186,102,69,F,Independent Living,Private Pay,2.26,178.16,2025-06-03,,
+10187,102,86,F,Memory Care,Medicaid,2.37,310.49,2024-06-15,,
+10188,102,92,M,Memory Care,Medicaid,5.15,330.78,2024-02-14,,
+10189,102,81,F,Assisted Living,Medicaid,3.4,252.14,2025-04-04,,
+10190,102,92,M,Assisted Living,Private Pay,4.02,258.91,2024-07-17,,
+10191,102,81,M,Memory Care,Medicare,3.56,304.9,2025-01-26,,
+10192,102,92,M,Skilled Nursing,Medicaid,4.08,460.27,2024-02-23,,
+10193,102,70,M,Skilled Nursing,Medicare,4.46,431.77,2024-05-07,,
+10194,102,81,F,Independent Living,Private Pay,4.46,158.07,2025-03-23,,
+10195,102,81,F,Skilled Nursing,Private Pay,5.08,464.85,2025-02-28,,
+10196,102,79,M,Assisted Living,Private Pay,4.78,235.29,2024-01-29,,
+10197,102,87,M,Skilled Nursing,Medicaid,3.11,402.25,2024-02-09,,
+10198,102,93,F,Skilled Nursing,Medicare,2.4,446.9,2025-04-04,,
+10199,102,73,M,Skilled Nursing,Private Pay,4.91,434.39,2025-09-15,,
+10200,102,76,M,Independent Living,Private Pay,1.64,160.93,2025-10-16,,
+10201,102,82,F,Independent Living,Medicaid,3.35,153.97,2025-06-11,,
+10202,102,67,F,Memory Care,Private Pay,4.11,302.47,2025-03-02,,
+10203,102,78,F,Memory Care,Private Pay,2.14,319.28,2025-06-03,,
+10204,102,87,M,Assisted Living,Medicare,2.59,235.22,2024-01-17,,
+10205,102,90,M,Memory Care,Private Pay,4.27,294.41,2025-08-18,,
+10206,102,77,M,Independent Living,Private Pay,4.13,158.94,2025-04-20,,
+10207,102,69,M,Assisted Living,Medicaid,3.78,260.68,2024-02-07,,
+10208,102,95,M,Independent Living,Medicaid,1.35,182.71,2025-06-11,,
+10209,102,75,M,Skilled Nursing,Medicare,2.03,442.22,2024-10-19,,
+10210,102,87,M,Memory Care,Private Pay,3.09,295.63,2025-01-11,,
+10211,102,95,M,Skilled Nursing,Medicaid,5.34,417.66,2024-07-10,,
+10212,102,92,F,Memory Care,Private Pay,3.77,335.49,2025-03-10,,
+10213,102,72,M,Assisted Living,LTC Insurance,3.16,232.89,2024-03-22,,
+10214,102,86,M,Memory Care,Private Pay,4.48,298.12,2025-03-30,,
+10215,102,96,F,Assisted Living,Medicaid,2.47,263.12,2024-10-08,,
+10216,102,78,F,Independent Living,Medicare,3.05,176.96,2024-06-12,,
+10217,102,92,M,Independent Living,Medicare,2.78,157.41,2024-08-29,,
+10218,102,68,M,Assisted Living,LTC Insurance,3.38,248.87,2025-01-14,,
+10219,102,71,M,Assisted Living,Private Pay,3.11,236.32,2025-10-27,,
+10220,102,90,F,Assisted Living,Private Pay,1.87,241.67,2025-07-29,,
+10221,102,81,F,Assisted Living,Private Pay,1.97,245.87,2025-05-17,,
+10222,102,81,M,Independent Living,Medicaid,1.82,175.81,2024-03-30,,
+10223,102,84,F,Memory Care,Medicaid,3.85,340.8,2024-06-10,,
+10224,102,70,M,Memory Care,Medicare,5.45,334.95,2024-08-30,,
+10225,102,78,F,Independent Living,Medicare,2.88,184.27,2024-05-12,,
+10226,102,89,F,Independent Living,Private Pay,3.79,169.93,2025-02-23,,
+10227,102,69,F,Independent Living,Private Pay,2.82,174.77,2024-12-18,,
+10228,102,87,M,Skilled Nursing,Medicaid,4.02,451.87,2024-05-12,,
+10229,102,93,F,Assisted Living,Medicaid,1.65,225.38,2024-06-17,,
+10230,102,78,F,Assisted Living,Medicaid,4.61,241.72,2024-10-17,,
+10231,102,84,F,Assisted Living,Medicare,2.19,246.46,2025-09-21,,
+10232,102,97,M,Assisted Living,Private Pay,3.29,226.19,2025-10-01,,
+10233,102,93,M,Memory Care,Medicare,5.01,293.08,2025-10-18,,
+10234,102,80,M,Memory Care,Medicaid,4.13,290.08,2025-10-04,,
+10235,102,74,M,Assisted Living,Private Pay,4.1,249.13,2024-10-31,,
+10236,102,81,F,Independent Living,Private Pay,2.7,168.01,2024-12-14,,
+10237,102,90,F,Assisted Living,Medicaid,4.76,233.97,2025-02-12,,
+10238,102,70,M,Memory Care,Medicare,3.05,315.78,2024-09-30,,
+10239,102,76,F,Assisted Living,Private Pay,4.6,257.13,2025-03-04,,
+10240,102,93,F,Skilled Nursing,LTC Insurance,3.08,436.7,2024-11-16,,
+10241,102,83,F,Memory Care,Medicare,3.58,340.08,2025-05-24,,
+10242,102,81,F,Independent Living,Private Pay,4.68,160.19,2024-12-27,,
+10243,102,95,F,Independent Living,Medicare,4.23,174.53,2024-10-19,,
+10244,102,95,M,Memory Care,Private Pay,2.85,309.84,2025-02-16,,
+10245,102,84,M,Independent Living,Private Pay,1.9,170.79,2024-03-16,,
+10246,102,75,F,Assisted Living,Medicaid,4.17,246.38,2025-09-17,,
+10247,102,78,F,Independent Living,Private Pay,4.06,164.08,2025-01-09,,
+10248,102,83,M,Independent Living,Medicare,1.34,154.67,2024-12-07,,
+10249,102,95,M,Assisted Living,Private Pay,3.06,233.19,2025-09-19,,
+10250,102,90,M,Independent Living,LTC Insurance,4.23,172.06,2025-06-03,,
+10251,102,93,M,Memory Care,Private Pay,1.96,307.81,2024-04-22,,
+10252,102,90,M,Assisted Living,Medicaid,4.34,246.65,2025-09-03,,
+10253,102,91,M,Assisted Living,Medicare,3.28,228.71,2024-02-22,,
+10254,102,86,F,Independent Living,Medicare,3.99,165.37,2024-09-05,,
+10255,102,73,M,Assisted Living,Medicaid,1.27,232.56,2024-06-04,,
+10256,102,91,F,Memory Care,Private Pay,4.1,316.08,2024-03-04,,
+10257,102,88,M,Assisted Living,Medicare,2.92,235.38,2024-06-26,,
+10258,102,78,M,Skilled Nursing,Private Pay,4.33,459.84,2025-10-20,,
+10259,102,74,M,Assisted Living,Private Pay,2.2,231.88,2024-10-31,,
+10260,102,82,M,Memory Care,Medicare,3.04,308.84,2024-10-07,,
+10261,102,79,F,Independent Living,Medicare,4.42,165.82,2024-12-19,,
+10262,102,89,M,Assisted Living,Private Pay,1.48,259.81,2025-11-02,,
+10263,102,93,F,Memory Care,Private Pay,3.84,343.26,2024-10-05,,
+10264,102,74,F,Independent Living,Medicaid,2.07,174.45,2025-06-27,,
+10265,102,80,F,Assisted Living,Private Pay,2.39,239.64,2024-05-20,,
+10266,102,72,M,Skilled Nursing,LTC Insurance,3.36,465.22,2025-05-02,,
+10267,102,76,F,Memory Care,Medicaid,3.06,326.34,2024-04-01,,
+10268,102,96,F,Assisted Living,Medicaid,1.33,259.69,2025-03-03,,
+10269,102,93,F,Skilled Nursing,Private Pay,3.33,430.13,2024-10-23,,
+10270,102,70,M,Independent Living,Medicare,4.54,163.95,2025-04-10,,
+10271,102,83,M,Skilled Nursing,Private Pay,3.58,405.99,2024-04-25,,
+10272,102,75,M,Independent Living,Private Pay,3.79,153.89,2024-12-11,,
+10273,102,72,M,Assisted Living,Medicaid,3.4,247.07,2025-02-19,,
+10274,102,88,M,Assisted Living,Private Pay,1.54,262.38,2025-05-03,,
+10275,102,79,M,Skilled Nursing,Private Pay,2.75,450.75,2024-12-03,,
+10276,102,75,F,Assisted Living,Medicare,3.55,249.48,2024-03-04,,
+10277,102,88,F,Assisted Living,Private Pay,3.01,258.52,2024-11-14,2025-02-06,Transfer to Acute Hospital
+10278,102,71,F,Independent Living,Private Pay,2.84,184.45,2025-01-17,2025-09-10,Deceased
+10279,102,86,F,Memory Care,Medicare,5.04,293.12,2025-04-02,2025-10-28,Deceased
+10280,102,83,F,Independent Living,Medicare,1.93,170.27,2024-06-17,2024-12-25,Transfer to Acute Hospital
+10281,102,95,F,Memory Care,Medicare,3.74,335.93,2025-04-09,2025-07-09,Transfer to Acute Hospital
+10282,102,76,M,Assisted Living,Medicare,3.8,236.23,2024-01-04,2024-05-18,Rehab Completed
+10283,102,68,F,Assisted Living,Private Pay,4.56,221.63,2025-04-28,2025-06-07,Transfer to Acute Hospital
+10284,102,87,F,Memory Care,LTC Insurance,5.37,310.36,2025-01-26,2025-10-06,Transfer to Acute Hospital
+10285,102,72,M,Memory Care,Private Pay,5.47,311.45,2024-05-10,2024-09-25,Higher Level of Care
+10286,102,80,F,Assisted Living,Medicaid,3.11,255.31,2024-09-10,2025-05-27,Rehab Completed
+10287,102,70,F,Skilled Nursing,Medicaid,2.02,443.28,2024-01-17,2024-06-12,Rehab Completed
+10288,102,94,F,Assisted Living,Medicare,1.38,251.62,2025-02-15,2025-10-21,Transfer to Acute Hospital
+10289,102,74,F,Independent Living,LTC Insurance,4.14,176.38,2024-11-22,2025-05-29,Rehab Completed
+10290,102,80,M,Skilled Nursing,Medicare,2.98,395.46,2024-06-28,2025-02-25,Transfer to Acute Hospital
+10291,102,92,M,Skilled Nursing,Medicare,3.79,446.17,2025-02-22,2025-06-02,Transfer to Acute Hospital
+10292,102,94,F,Assisted Living,Private Pay,3.75,254.53,2024-02-29,2024-10-21,Transfer to Acute Hospital
+10293,102,77,F,Assisted Living,Private Pay,3.53,259.73,2025-01-14,2025-03-26,Family Relocation
+10294,102,86,M,Independent Living,Private Pay,3.37,180.84,2024-07-11,2024-11-23,Rehab Completed
+10295,102,73,F,Assisted Living,LTC Insurance,4.57,261.51,2024-04-30,2025-01-24,Family Relocation
+10296,102,77,M,Assisted Living,Private Pay,3.99,235.55,2025-06-30,2025-12-21,Rehab Completed
+10297,102,90,F,Assisted Living,Medicaid,2.89,256.04,2024-07-27,2025-02-25,Transfer to Acute Hospital
+10298,102,84,F,Memory Care,Private Pay,5.27,322.41,2025-03-03,2025-08-25,Rehab Completed
+10299,102,82,M,Assisted Living,Medicaid,3.18,260.68,2024-12-11,2025-05-15,Deceased
+10300,102,78,F,Assisted Living,Medicaid,1.81,250.71,2025-05-15,2025-09-10,Deceased
+10301,102,69,F,Assisted Living,Medicaid,4.6,248.39,2024-01-07,2024-08-29,Higher Level of Care
+10302,102,73,M,Independent Living,Private Pay,3.02,165.15,2025-05-09,2025-12-30,Rehab Completed
+10303,102,75,F,Independent Living,Medicare,3.13,162.44,2025-05-29,2025-12-25,Rehab Completed
+10304,102,86,M,Assisted Living,Private Pay,3.1,254.95,2024-09-30,2025-05-15,Transfer to Acute Hospital
+10305,102,89,M,Assisted Living,Private Pay,2.01,249.09,2024-03-23,2024-05-02,Transfer to Acute Hospital
+10306,102,67,F,Assisted Living,Private Pay,3.73,222.24,2025-03-20,2025-09-29,Deceased
+10307,102,74,M,Skilled Nursing,LTC Insurance,2.66,459.88,2025-05-01,2025-10-10,Deceased
+10308,102,68,M,Skilled Nursing,Medicare,2.55,458.46,2024-01-17,2024-05-26,Rehab Completed
+10309,102,85,F,Skilled Nursing,Private Pay,2.77,457.21,2025-02-02,2025-08-14,Higher Level of Care
+10310,102,69,F,Memory Care,Medicare,3.7,345.69,2024-02-24,2024-05-08,Rehab Completed
+10311,102,97,M,Assisted Living,Medicaid,3.34,261.81,2024-11-30,2025-01-08,Higher Level of Care
+10312,102,97,F,Assisted Living,Private Pay,2.55,226.84,2025-01-24,2025-04-01,Rehab Completed
+10313,102,71,F,Memory Care,Private Pay,3.27,334.47,2024-06-06,2025-01-15,Transfer to Acute Hospital
+10314,103,78,F,Independent Living,Private Pay,3.94,156.65,2024-03-30,,
+10315,103,83,F,Assisted Living,Medicare,2.67,219.72,2024-12-28,,
+10316,103,94,F,Assisted Living,Medicaid,2.59,231.58,2025-02-01,,
+10317,103,74,F,Memory Care,Medicare,3.96,298.29,2025-01-24,,
+10318,103,82,M,Independent Living,Private Pay,1.73,158.69,2024-10-09,,
+10319,103,78,M,Assisted Living,Medicaid,2.11,229.56,2025-10-02,,
+10320,103,70,M,Assisted Living,Private Pay,1.69,218.85,2025-02-09,,
+10321,103,94,F,Memory Care,Private Pay,3.09,308.02,2025-10-28,,
+10322,103,89,M,Assisted Living,Medicare,1.92,232.58,2025-02-11,,
+10323,103,82,M,Assisted Living,Medicare,4.68,253.47,2024-11-29,,
+10324,103,78,F,Assisted Living,Medicaid,1.61,243.73,2025-08-29,,
+10325,103,97,M,Memory Care,Medicare,4.52,343.84,2024-08-02,,
+10326,103,69,M,Memory Care,Medicaid,4.85,335.16,2025-02-22,,
+10327,103,75,F,Independent Living,Private Pay,3.57,175.87,2025-01-21,,
+10328,103,85,F,Assisted Living,Medicare,2.64,241.17,2025-03-04,,
+10329,103,95,F,Memory Care,Private Pay,4.82,323.28,2024-03-28,,
+10330,103,78,M,Memory Care,Medicare,2.5,324.39,2025-07-30,,
+10331,103,92,F,Skilled Nursing,Private Pay,3.45,391.44,2024-09-21,,
+10332,103,85,M,Assisted Living,Medicare,3.68,228.42,2025-01-18,,
+10333,103,89,M,Assisted Living,Medicare,3.0,233.95,2024-01-26,,
+10334,103,97,M,Independent Living,Private Pay,1.51,179.51,2024-05-25,,
+10335,103,73,M,Assisted Living,Private Pay,3.08,234.1,2024-04-09,,
+10336,103,69,F,Memory Care,Private Pay,2.98,336.02,2024-04-27,,
+10337,103,88,F,Memory Care,Medicare,4.78,343.07,2024-09-06,,
+10338,103,80,F,Assisted Living,Private Pay,4.65,228.9,2025-02-18,,
+10339,103,79,M,Independent Living,Medicare,1.31,172.7,2024-07-21,,
+10340,103,89,F,Assisted Living,Private Pay,1.97,230.98,2024-03-05,,
+10341,103,78,M,Memory Care,Medicare,3.07,315.25,2024-09-25,,
+10342,103,86,M,Assisted Living,Medicare,2.6,236.08,2024-04-26,,
+10343,103,72,F,Assisted Living,Private Pay,4.13,250.07,2024-10-31,,
+10344,103,74,M,Memory Care,Private Pay,3.0,299.08,2024-05-24,,
+10345,103,79,F,Assisted Living,Private Pay,2.72,240.28,2025-07-04,,
+10346,103,71,F,Assisted Living,Medicare,1.87,256.14,2025-09-26,,
+10347,103,82,M,Memory Care,LTC Insurance,2.39,336.32,2025-07-29,,
+10348,103,89,F,Assisted Living,Medicare,4.22,240.37,2024-03-25,,
+10349,103,68,M,Memory Care,Private Pay,2.89,319.97,2024-06-21,,
+10350,103,82,M,Assisted Living,Medicaid,3.18,223.6,2024-04-26,,
+10351,103,78,F,Memory Care,Medicaid,3.85,332.87,2025-03-27,,
+10352,103,93,M,Skilled Nursing,Private Pay,4.25,410.35,2024-02-03,,
+10353,103,69,F,Assisted Living,Medicaid,2.78,262.93,2024-08-30,,
+10354,103,78,F,Memory Care,Medicare,5.0,324.24,2025-03-14,,
+10355,103,93,M,Assisted Living,Medicaid,1.94,221.2,2024-12-25,,
+10356,103,89,F,Assisted Living,Private Pay,2.25,244.12,2025-06-10,,
+10357,103,80,F,Independent Living,Medicaid,4.51,184.56,2025-11-02,,
+10358,103,71,M,Memory Care,Private Pay,4.46,337.1,2025-02-06,,
+10359,103,87,F,Independent Living,Medicare,2.69,167.62,2025-10-10,,
+10360,103,89,M,Assisted Living,Medicaid,4.57,235.03,2025-05-14,,
+10361,103,94,M,Assisted Living,Medicaid,3.84,251.19,2025-04-14,,
+10362,103,79,M,Memory Care,Medicaid,2.68,313.61,2024-08-04,,
+10363,103,77,M,Assisted Living,Medicaid,3.17,224.38,2025-05-11,,
+10364,103,68,F,Skilled Nursing,Medicaid,2.26,453.15,2025-04-15,,
+10365,103,81,F,Independent Living,Medicaid,2.84,184.54,2025-03-14,,
+10366,103,95,F,Skilled Nursing,LTC Insurance,4.24,403.29,2024-10-07,,
+10367,103,78,M,Memory Care,Private Pay,4.29,326.52,2024-02-23,,
+10368,103,91,F,Assisted Living,Medicaid,2.04,247.82,2024-04-07,,
+10369,103,85,F,Independent Living,Private Pay,2.01,174.77,2024-01-10,,
+10370,103,94,F,Memory Care,Medicaid,3.42,296.09,2024-03-13,,
+10371,103,70,F,Assisted Living,Medicaid,1.57,234.96,2024-11-02,,
+10372,103,94,F,Assisted Living,Medicaid,1.68,262.88,2024-05-26,,
+10373,103,87,F,Assisted Living,Private Pay,1.79,234.23,2024-08-06,,
+10374,103,81,F,Skilled Nursing,Medicare,5.0,397.52,2024-04-12,,
+10375,103,79,F,Memory Care,Medicare,3.17,313.59,2024-05-23,,
+10376,103,84,F,Assisted Living,Private Pay,3.36,250.75,2024-10-18,,
+10377,103,76,M,Memory Care,Medicare,2.64,324.05,2024-07-12,,
+10378,103,95,F,Assisted Living,Private Pay,4.06,229.24,2025-01-30,,
+10379,103,69,M,Assisted Living,Medicare,3.1,262.2,2025-01-04,,
+10380,103,85,M,Independent Living,Medicaid,2.72,170.58,2024-06-25,,
+10381,103,67,F,Skilled Nursing,Medicaid,4.01,391.7,2024-08-08,,
+10382,103,79,M,Skilled Nursing,LTC Insurance,3.72,440.76,2025-05-28,,
+10383,103,87,F,Assisted Living,Private Pay,3.13,246.06,2024-10-11,,
+10384,103,73,M,Assisted Living,Medicare,4.71,225.49,2024-11-30,,
+10385,103,87,F,Assisted Living,Medicaid,3.65,221.5,2025-03-23,,
+10386,103,80,M,Independent Living,Private Pay,1.62,172.65,2024-02-26,,
+10387,103,72,F,Memory Care,Medicare,2.33,330.0,2024-01-12,,
+10388,103,83,M,Assisted Living,Private Pay,4.02,250.73,2024-06-19,,
+10389,103,75,M,Independent Living,Medicaid,3.84,157.15,2024-01-31,,
+10390,103,69,F,Memory Care,Private Pay,2.85,345.73,2025-10-04,,
+10391,103,68,F,Assisted Living,Medicare,3.0,243.86,2025-01-11,,
+10392,103,85,F,Assisted Living,Private Pay,3.63,223.7,2025-06-05,,
+10393,103,74,F,Independent Living,Medicaid,1.37,164.86,2024-06-02,,
+10394,103,84,M,Skilled Nursing,Medicaid,4.79,447.58,2025-11-02,,
+10395,103,96,M,Independent Living,Private Pay,3.79,161.95,2024-03-20,,
+10396,103,68,M,Independent Living,Medicare,1.85,178.67,2024-02-17,,
+10397,103,76,M,Independent Living,Medicare,3.98,163.19,2024-03-29,,
+10398,103,85,M,Independent Living,Private Pay,4.02,176.64,2024-09-05,,
+10399,103,91,F,Assisted Living,LTC Insurance,3.99,251.25,2025-07-13,,
+10400,103,67,M,Independent Living,LTC Insurance,2.04,164.31,2024-01-10,,
+10401,103,94,F,Independent Living,Medicare,3.86,163.09,2024-07-29,,
+10402,103,71,M,Assisted Living,LTC Insurance,3.76,222.7,2024-08-25,,
+10403,103,90,M,Memory Care,Private Pay,2.21,293.93,2024-05-16,,
+10404,103,80,M,Independent Living,Medicare,3.58,157.55,2024-10-25,,
+10405,103,79,M,Memory Care,LTC Insurance,4.42,331.61,2024-11-21,,
+10406,103,73,F,Assisted Living,Private Pay,1.69,252.94,2024-04-21,,
+10407,103,77,M,Independent Living,Private Pay,2.66,170.25,2024-07-31,,
+10408,103,70,F,Assisted Living,Private Pay,1.53,254.61,2024-11-07,,
+10409,103,71,M,Independent Living,Medicaid,1.53,161.23,2024-12-30,,
+10410,103,75,M,Assisted Living,Medicare,4.15,226.31,2025-02-18,,
+10411,103,70,F,Assisted Living,Medicare,2.86,254.44,2024-05-23,,
+10412,103,74,F,Independent Living,Medicaid,1.67,179.27,2025-01-16,,
+10413,103,93,M,Assisted Living,Private Pay,1.47,263.07,2024-07-21,,
+10414,103,94,M,Memory Care,Private Pay,4.89,307.83,2024-02-13,,
+10415,103,80,M,Independent Living,LTC Insurance,4.16,165.83,2024-01-31,,
+10416,103,73,F,Memory Care,Private Pay,5.17,304.5,2025-04-01,,
+10417,103,74,M,Independent Living,Medicare,3.53,169.09,2025-07-17,,
+10418,103,71,F,Independent Living,Private Pay,2.71,173.6,2025-06-22,,
+10419,103,92,M,Assisted Living,Medicaid,1.27,235.63,2025-01-02,,
+10420,103,96,F,Assisted Living,Medicare,3.24,232.91,2024-10-03,,
+10421,103,67,M,Independent Living,Medicare,4.42,177.86,2024-02-29,,
+10422,103,74,F,Assisted Living,Medicaid,4.71,223.02,2025-11-03,,
+10423,103,96,M,Assisted Living,Medicaid,3.85,252.66,2024-08-12,,
+10424,103,94,M,Assisted Living,Medicaid,1.83,229.11,2024-11-21,,
+10425,103,89,F,Skilled Nursing,Private Pay,3.17,435.9,2024-05-25,,
+10426,103,82,F,Memory Care,Medicaid,3.85,298.64,2024-02-08,2024-04-18,Rehab Completed
+10427,103,77,M,Independent Living,Medicare,4.5,159.77,2024-05-13,2024-11-27,Deceased
+10428,103,89,M,Independent Living,Private Pay,4.5,177.73,2025-06-22,2025-12-28,Transfer to Acute Hospital
+10429,103,77,M,Assisted Living,Private Pay,1.69,225.58,2025-03-23,2025-12-20,Rehab Completed
+10430,103,72,M,Independent Living,Medicare,2.56,176.46,2024-10-28,2025-01-25,Family Relocation
+10431,103,85,F,Memory Care,Medicaid,2.02,323.78,2024-08-14,2024-10-30,Rehab Completed
+10432,103,72,F,Independent Living,LTC Insurance,3.49,183.64,2024-12-09,2025-08-18,Rehab Completed
+10433,103,92,M,Memory Care,Private Pay,2.29,288.38,2025-01-30,2025-10-05,Deceased
+10434,103,84,F,Assisted Living,Private Pay,2.55,255.56,2024-08-18,2024-12-03,Rehab Completed
+10435,103,97,F,Assisted Living,Private Pay,1.58,233.81,2025-01-19,2025-05-05,Transfer to Acute Hospital
+10436,103,95,M,Assisted Living,LTC Insurance,2.94,219.93,2024-06-17,2025-02-18,Rehab Completed
+10437,103,89,F,Independent Living,Private Pay,3.19,182.47,2025-07-07,2025-12-13,Rehab Completed
+10438,103,93,M,Independent Living,Medicare,2.97,155.16,2024-01-04,2024-09-02,Rehab Completed
+10439,103,72,M,Independent Living,Private Pay,3.5,184.08,2025-04-29,2025-07-21,Higher Level of Care
+10440,103,69,F,Assisted Living,Medicare,3.51,235.85,2025-01-14,2025-08-21,Rehab Completed
+10441,103,74,M,Assisted Living,Medicare,4.21,243.74,2024-06-03,2024-08-15,Family Relocation
+10442,103,84,M,Skilled Nursing,Medicare,2.12,421.49,2025-06-19,2025-12-13,Family Relocation
+10443,103,76,F,Assisted Living,Private Pay,1.48,258.86,2024-02-05,2024-11-12,Deceased
+10444,103,72,F,Independent Living,Medicaid,4.62,158.69,2024-08-04,2024-12-04,Rehab Completed
+10445,103,93,M,Skilled Nursing,Private Pay,4.16,457.16,2024-09-21,2025-03-27,Rehab Completed
+10446,103,83,F,Assisted Living,Medicaid,2.85,257.55,2025-06-19,2025-12-27,Transfer to Acute Hospital
+10447,103,97,M,Assisted Living,Medicare,4.58,259.85,2024-04-13,2024-09-30,Higher Level of Care
+10448,103,85,M,Assisted Living,Medicare,3.39,220.22,2024-10-09,2025-05-27,Family Relocation
+10449,103,77,M,Independent Living,LTC Insurance,3.69,155.0,2025-05-01,2025-10-09,Rehab Completed
+10450,103,94,M,Assisted Living,Medicaid,3.71,222.94,2024-08-21,2024-11-21,Deceased
+10451,103,90,M,Memory Care,Private Pay,3.4,326.32,2024-07-11,2025-03-18,Deceased
+10452,103,94,M,Memory Care,Medicaid,3.25,291.61,2024-06-11,2024-08-07,Family Relocation
+10453,103,95,F,Independent Living,Medicaid,3.25,158.9,2024-07-24,2024-09-15,Rehab Completed
+10454,103,75,M,Skilled Nursing,Medicaid,3.23,427.64,2025-02-10,2025-05-08,Rehab Completed
+10455,103,94,F,Assisted Living,Private Pay,2.91,243.17,2024-12-18,2025-04-04,Higher Level of Care
+10456,103,72,M,Assisted Living,Private Pay,4.27,253.37,2024-08-07,2024-12-22,Family Relocation
+10457,103,94,F,Memory Care,Medicare,4.71,333.51,2024-01-10,2024-10-02,Family Relocation
+10458,103,97,M,Independent Living,Medicare,2.3,183.77,2024-10-08,2025-06-05,Higher Level of Care
+10459,103,88,M,Assisted Living,Medicare,3.07,246.39,2024-04-14,2024-05-11,Deceased
+10460,103,76,M,Assisted Living,Medicare,2.27,223.38,2024-03-06,2024-09-18,Family Relocation
+10461,103,95,M,Assisted Living,Medicaid,3.55,226.96,2025-06-13,2025-11-07,Higher Level of Care
+10462,103,90,F,Memory Care,Medicare,1.99,317.6,2024-10-29,2025-04-03,Transfer to Acute Hospital
+10463,103,93,F,Assisted Living,LTC Insurance,1.88,250.99,2024-08-15,2025-05-09,Transfer to Acute Hospital
+10464,103,72,F,Memory Care,Medicaid,2.96,316.03,2024-09-21,2025-01-16,Family Relocation
+10465,103,76,F,Assisted Living,Medicaid,2.71,258.15,2025-01-15,2025-06-21,Rehab Completed
+10466,103,85,M,Assisted Living,Medicaid,3.29,246.26,2025-04-28,2025-08-29,Rehab Completed
+10467,103,94,M,Assisted Living,Private Pay,4.28,224.68,2024-07-24,2025-02-08,Deceased
+10468,103,72,M,Independent Living,Medicaid,4.0,168.74,2024-06-30,2024-12-31,Rehab Completed
+10469,104,85,F,Independent Living,Medicaid,3.95,168.8,2024-03-31,,
+10470,104,79,F,Assisted Living,Medicare,2.74,239.87,2024-01-05,,
+10471,104,97,F,Assisted Living,Medicaid,1.25,232.94,2025-06-27,,
+10472,104,90,M,Independent Living,Private Pay,2.1,175.19,2024-12-18,,
+10473,104,85,M,Independent Living,Private Pay,2.3,155.5,2024-02-16,,
+10474,104,83,M,Skilled Nursing,Private Pay,4.05,417.56,2024-05-17,,
+10475,104,91,F,Skilled Nursing,Medicare,2.58,466.26,2025-02-17,,
+10476,104,71,F,Independent Living,Medicaid,1.96,154.14,2025-05-31,,
+10477,104,92,F,Independent Living,Medicaid,1.33,180.93,2024-09-18,,
+10478,104,70,M,Assisted Living,Private Pay,3.55,219.43,2024-04-28,,
+10479,104,75,F,Assisted Living,Private Pay,2.91,225.39,2025-10-07,,
+10480,104,88,M,Assisted Living,Medicare,3.07,246.36,2024-05-20,,
+10481,104,90,M,Memory Care,Private Pay,4.12,304.95,2024-04-18,,
+10482,104,75,M,Independent Living,Private Pay,4.19,183.96,2025-01-01,,
+10483,104,82,M,Assisted Living,Private Pay,4.48,249.28,2025-05-07,,
+10484,104,69,F,Independent Living,Private Pay,4.46,179.63,2025-05-20,,
+10485,104,69,F,Skilled Nursing,Medicaid,4.5,398.68,2024-09-19,,
+10486,104,75,F,Assisted Living,LTC Insurance,2.87,223.01,2024-06-27,,
+10487,104,88,F,Memory Care,Private Pay,3.03,331.8,2024-04-07,,
+10488,104,87,M,Independent Living,Private Pay,1.81,164.66,2025-03-24,,
+10489,104,93,M,Skilled Nursing,Private Pay,3.13,399.68,2025-02-13,,
+10490,104,94,F,Assisted Living,Private Pay,2.92,237.38,2024-06-19,,
+10491,104,97,M,Independent Living,Medicaid,4.24,156.7,2025-08-27,,
+10492,104,72,F,Memory Care,Medicare,4.1,334.19,2025-09-18,,
+10493,104,90,F,Memory Care,Medicaid,5.4,296.0,2025-05-14,,
+10494,104,69,F,Skilled Nursing,Private Pay,2.84,415.68,2025-06-21,,
+10495,104,77,F,Skilled Nursing,Medicare,3.77,445.52,2025-09-25,,
+10496,104,82,F,Assisted Living,Medicaid,2.44,248.75,2025-01-29,,
+10497,104,86,M,Memory Care,Medicare,2.1,326.2,2024-06-09,,
+10498,104,69,M,Memory Care,Medicaid,4.61,307.19,2024-12-04,,
+10499,104,87,M,Independent Living,Private Pay,2.56,179.07,2024-03-21,,
+10500,104,69,M,Assisted Living,Medicare,4.28,238.51,2024-05-01,,
+10501,104,79,F,Memory Care,Private Pay,3.38,321.12,2024-01-01,,
+10502,104,87,M,Memory Care,LTC Insurance,3.0,318.24,2024-07-30,,
+10503,104,68,M,Skilled Nursing,Private Pay,4.84,457.98,2024-12-05,,
+10504,104,81,F,Memory Care,Private Pay,2.31,333.02,2024-08-15,,
+10505,104,97,F,Assisted Living,Medicaid,4.08,243.0,2025-01-17,,
+10506,104,71,F,Independent Living,Private Pay,4.16,176.73,2025-02-23,,
+10507,104,70,F,Assisted Living,Private Pay,4.55,236.09,2025-04-13,,
+10508,104,80,F,Memory Care,Private Pay,2.07,325.6,2025-08-25,,
+10509,104,88,F,Memory Care,Private Pay,4.02,318.0,2025-05-25,,
+10510,104,96,F,Assisted Living,Private Pay,2.76,244.68,2025-06-04,,
+10511,104,93,M,Memory Care,Private Pay,2.36,311.12,2025-09-06,,
+10512,104,86,M,Assisted Living,Private Pay,4.5,252.59,2024-10-07,,
+10513,104,81,M,Skilled Nursing,LTC Insurance,4.8,401.63,2025-09-08,,
+10514,104,77,F,Memory Care,Medicare,4.46,343.4,2025-10-09,,
+10515,104,76,F,Independent Living,Medicare,3.67,182.33,2024-05-15,,
+10516,104,77,M,Assisted Living,Medicare,3.76,252.52,2025-07-29,,
+10517,104,89,M,Assisted Living,LTC Insurance,2.7,251.94,2025-06-30,,
+10518,104,67,F,Skilled Nursing,Private Pay,3.78,392.62,2024-05-28,,
+10519,104,91,F,Memory Care,Private Pay,4.73,346.23,2024-09-13,,
+10520,104,76,M,Memory Care,Medicare,2.63,320.18,2025-01-02,,
+10521,104,90,M,Independent Living,Medicaid,3.22,160.48,2025-10-24,,
+10522,104,92,M,Independent Living,Medicaid,3.71,175.17,2024-02-18,,
+10523,104,88,M,Assisted Living,LTC Insurance,2.33,243.2,2024-01-14,,
+10524,104,94,M,Independent Living,Medicaid,4.33,179.47,2025-10-10,,
+10525,104,86,M,Memory Care,Medicare,2.61,331.0,2024-07-17,,
+10526,104,69,F,Assisted Living,LTC Insurance,1.87,226.31,2025-06-10,,
+10527,104,84,F,Assisted Living,Private Pay,2.15,225.74,2024-09-18,,
+10528,104,71,F,Assisted Living,Medicaid,1.34,260.01,2025-09-03,,
+10529,104,93,M,Memory Care,Medicare,4.28,317.19,2025-08-09,,
+10530,104,83,F,Independent Living,Medicaid,1.99,159.21,2024-03-10,,
+10531,104,69,M,Assisted Living,Medicare,2.46,257.99,2025-11-10,,
+10532,104,97,F,Assisted Living,Private Pay,3.91,242.24,2025-07-28,,
+10533,104,74,F,Independent Living,Private Pay,4.46,172.69,2025-09-28,,
+10534,104,77,M,Skilled Nursing,Medicare,3.27,454.14,2024-04-26,,
+10535,104,67,M,Assisted Living,Medicaid,4.48,255.26,2025-01-18,,
+10536,104,87,F,Assisted Living,Private Pay,1.89,241.5,2024-04-08,,
+10537,104,84,F,Skilled Nursing,Medicaid,1.93,395.82,2025-10-06,,
+10538,104,70,F,Memory Care,Private Pay,2.64,337.11,2025-03-21,,
+10539,104,81,F,Memory Care,Private Pay,4.48,290.53,2024-03-16,,
+10540,104,69,M,Independent Living,Private Pay,3.27,160.59,2024-09-21,,
+10541,104,80,F,Assisted Living,Medicare,2.34,235.94,2024-05-01,,
+10542,104,91,M,Assisted Living,Medicare,3.89,220.58,2024-03-15,,
+10543,104,92,M,Skilled Nursing,Private Pay,4.37,439.0,2024-10-15,,
+10544,104,67,M,Assisted Living,Medicaid,2.91,242.37,2024-05-19,,
+10545,104,76,M,Memory Care,Medicaid,5.36,296.79,2025-10-25,,
+10546,104,94,M,Skilled Nursing,Private Pay,3.9,400.43,2024-01-06,,
+10547,104,76,F,Assisted Living,LTC Insurance,1.96,251.65,2024-12-18,,
+10548,104,83,M,Assisted Living,Medicare,1.71,226.77,2025-09-23,,
+10549,104,92,M,Independent Living,Private Pay,3.24,155.16,2025-07-16,,
+10550,104,88,M,Assisted Living,Private Pay,1.44,222.93,2025-08-17,,
+10551,104,88,F,Skilled Nursing,Private Pay,4.26,398.58,2025-09-26,,
+10552,104,81,F,Skilled Nursing,Private Pay,3.08,443.22,2025-08-21,,
+10553,104,77,F,Assisted Living,Private Pay,4.65,226.08,2024-11-16,,
+10554,104,87,M,Memory Care,Medicaid,3.47,337.78,2024-05-17,,
+10555,104,78,F,Skilled Nursing,Medicare,4.69,429.46,2024-04-21,,
+10556,104,75,F,Assisted Living,Private Pay,4.29,224.8,2025-07-05,,
+10557,104,69,F,Assisted Living,LTC Insurance,3.82,258.38,2025-06-03,,
+10558,104,91,M,Memory Care,Medicare,4.02,341.68,2025-07-18,,
+10559,104,82,F,Assisted Living,LTC Insurance,3.55,225.19,2025-02-05,,
+10560,104,94,F,Skilled Nursing,Medicare,2.95,427.68,2025-06-06,,
+10561,104,88,F,Assisted Living,Medicare,2.06,261.59,2025-09-20,,
+10562,104,72,F,Memory Care,Private Pay,2.54,344.18,2025-11-06,,
+10563,104,78,F,Memory Care,Medicare,2.05,333.15,2024-08-25,,
+10564,104,88,M,Assisted Living,Private Pay,1.94,259.08,2025-01-04,,
+10565,104,68,M,Assisted Living,Private Pay,1.34,247.51,2024-04-15,,
+10566,104,84,M,Memory Care,Private Pay,3.95,310.49,2025-01-22,,
+10567,104,69,M,Assisted Living,LTC Insurance,3.06,235.35,2024-08-16,,
+10568,104,82,F,Assisted Living,Medicaid,4.05,258.16,2024-01-07,,
+10569,104,83,F,Assisted Living,Private Pay,3.52,227.99,2024-07-10,,
+10570,104,70,F,Assisted Living,Medicaid,3.58,237.06,2024-12-04,,
+10571,104,73,F,Assisted Living,Medicare,3.33,247.45,2025-02-24,,
+10572,104,85,F,Assisted Living,Private Pay,1.78,246.66,2024-02-10,,
+10573,104,72,F,Independent Living,Private Pay,3.06,166.16,2025-07-31,,
+10574,104,93,M,Skilled Nursing,Medicaid,2.92,397.44,2025-04-04,,
+10575,104,93,F,Memory Care,Private Pay,3.38,296.71,2025-08-19,,
+10576,104,72,F,Assisted Living,Medicare,3.81,233.85,2025-04-09,,
+10577,104,70,M,Independent Living,Private Pay,1.26,169.84,2025-05-31,,
+10578,104,72,F,Memory Care,Medicare,3.61,324.51,2024-02-09,,
+10579,104,95,M,Independent Living,Medicare,3.37,179.39,2025-10-26,,
+10580,104,68,M,Assisted Living,Private Pay,3.71,237.7,2025-05-08,,
+10581,104,96,M,Assisted Living,Medicaid,3.94,249.66,2024-04-10,,
+10582,104,74,M,Independent Living,Medicare,4.48,156.08,2025-09-04,,
+10583,104,90,F,Assisted Living,Private Pay,4.04,244.36,2024-04-30,,
+10584,104,92,M,Assisted Living,Private Pay,2.34,234.73,2024-06-07,,
+10585,104,94,M,Memory Care,Private Pay,3.83,321.56,2025-09-18,,
+10586,104,73,F,Skilled Nursing,Private Pay,3.39,453.15,2025-05-09,,
+10587,104,75,F,Assisted Living,Medicare,4.76,244.34,2025-02-11,,
+10588,104,90,F,Memory Care,Medicare,2.73,334.43,2024-06-14,,
+10589,104,77,F,Independent Living,Private Pay,4.08,172.7,2024-02-23,,
+10590,104,92,M,Assisted Living,Medicare,1.53,225.04,2025-09-06,,
+10591,104,78,M,Independent Living,Private Pay,1.49,154.63,2025-01-28,,
+10592,104,89,M,Assisted Living,Medicare,4.67,221.12,2024-06-28,,
+10593,104,88,F,Assisted Living,Private Pay,4.55,241.69,2024-07-18,,
+10594,104,89,M,Memory Care,Medicare,2.73,298.28,2024-02-06,,
+10595,104,72,M,Independent Living,Private Pay,1.51,162.1,2025-02-13,,
+10596,104,73,F,Memory Care,Private Pay,3.76,331.7,2024-03-11,,
+10597,104,84,F,Assisted Living,Medicaid,4.49,234.09,2024-10-10,,
+10598,104,96,M,Assisted Living,Private Pay,2.65,218.76,2024-06-28,,
+10599,104,83,M,Assisted Living,Medicare,2.26,260.83,2025-06-09,,
+10600,104,85,M,Skilled Nursing,Medicaid,2.8,425.93,2025-01-21,,
+10601,104,97,F,Memory Care,Medicaid,4.69,328.45,2025-08-23,,
+10602,104,79,M,Assisted Living,Private Pay,3.48,262.94,2024-08-23,,
+10603,104,84,M,Assisted Living,Private Pay,1.24,255.71,2024-09-11,,
+10604,104,93,M,Independent Living,Medicare,2.43,170.84,2024-07-01,,
+10605,104,85,M,Assisted Living,Private Pay,2.17,260.84,2024-07-13,,
+10606,104,74,F,Memory Care,Private Pay,5.04,300.48,2024-07-26,,
+10607,104,91,M,Memory Care,Private Pay,2.28,342.5,2025-11-10,,
+10608,104,84,M,Assisted Living,Medicaid,4.65,256.41,2025-01-15,,
+10609,104,95,F,Assisted Living,LTC Insurance,3.27,230.82,2024-07-06,2025-04-17,Transfer to Acute Hospital
+10610,104,82,F,Independent Living,Medicaid,4.58,154.47,2024-12-21,2025-08-03,Transfer to Acute Hospital
+10611,104,89,M,Memory Care,Medicare,1.93,328.0,2025-01-23,2025-04-08,Transfer to Acute Hospital
+10612,104,75,M,Independent Living,Private Pay,2.9,172.67,2025-01-09,2025-05-07,Transfer to Acute Hospital
+10613,104,94,F,Memory Care,Private Pay,3.34,314.85,2024-05-14,2024-10-02,Family Relocation
+10614,104,73,M,Assisted Living,Medicaid,1.73,261.38,2024-06-02,2025-02-23,Rehab Completed
+10615,104,87,F,Independent Living,LTC Insurance,3.06,176.04,2025-05-13,2025-11-06,Family Relocation
+10616,104,68,M,Assisted Living,Medicare,1.98,229.9,2024-04-08,2024-12-18,Rehab Completed
+10617,104,75,F,Assisted Living,LTC Insurance,2.44,236.94,2024-12-25,2025-04-29,Family Relocation
+10618,104,77,M,Skilled Nursing,Private Pay,4.32,429.5,2025-04-02,2025-06-05,Family Relocation
+10619,104,72,M,Assisted Living,Private Pay,3.51,260.01,2025-03-07,2025-10-24,Rehab Completed
+10620,104,76,M,Independent Living,Private Pay,3.76,172.43,2025-02-08,2025-07-20,Higher Level of Care
+10621,104,81,F,Memory Care,Medicare,3.39,299.13,2024-01-24,2024-04-21,Family Relocation
+10622,104,70,F,Independent Living,Private Pay,1.43,181.0,2024-02-25,2024-04-02,Transfer to Acute Hospital
+10623,104,69,M,Independent Living,Medicare,3.56,181.21,2024-11-12,2025-04-02,Family Relocation
+10624,104,93,M,Assisted Living,Private Pay,1.81,220.12,2024-12-31,2025-07-09,Transfer to Acute Hospital
+10625,104,97,M,Assisted Living,Private Pay,3.71,226.45,2025-04-12,2025-12-14,Family Relocation
+10626,104,74,F,Skilled Nursing,Medicare,4.8,425.86,2025-01-09,2025-09-01,Rehab Completed
+10627,104,94,M,Independent Living,Medicaid,1.69,162.44,2025-07-01,2025-07-29,Deceased
+10628,104,92,M,Assisted Living,Medicaid,2.25,228.87,2024-01-08,2024-08-10,Transfer to Acute Hospital
+10629,104,90,F,Assisted Living,Private Pay,3.53,255.54,2024-08-13,2025-01-18,Transfer to Acute Hospital
+10630,104,86,F,Assisted Living,Medicaid,4.11,249.12,2024-10-18,2025-03-28,Rehab Completed
+10631,104,87,F,Independent Living,Private Pay,2.84,167.64,2025-05-18,2025-09-15,Rehab Completed
+10632,104,70,F,Skilled Nursing,Private Pay,2.92,400.58,2025-03-24,2025-04-21,Rehab Completed
+10633,104,76,F,Assisted Living,Private Pay,4.03,240.8,2025-01-15,2025-10-03,Transfer to Acute Hospital
+10634,104,69,F,Independent Living,Medicaid,3.16,159.14,2024-09-13,2025-04-20,Rehab Completed
+10635,104,74,F,Assisted Living,LTC Insurance,3.86,220.05,2025-04-16,2025-06-27,Family Relocation
+10636,104,76,M,Assisted Living,Medicare,4.57,225.63,2024-02-13,2024-11-29,Rehab Completed
+10637,104,94,M,Independent Living,LTC Insurance,3.6,183.96,2024-08-29,2025-05-02,Rehab Completed
+10638,104,74,F,Assisted Living,Private Pay,1.23,220.43,2025-05-01,2025-08-12,Higher Level of Care
+10639,104,86,F,Independent Living,Private Pay,2.42,183.85,2024-03-02,2024-04-25,Family Relocation
+10640,104,84,M,Independent Living,Private Pay,4.04,177.17,2025-03-25,2025-07-25,Family Relocation
+10641,104,68,M,Memory Care,Private Pay,3.65,314.07,2024-10-28,2025-07-29,Family Relocation
+10642,104,94,M,Assisted Living,Medicare,4.19,259.38,2024-06-13,2024-08-11,Rehab Completed
+10643,104,81,M,Memory Care,Medicare,1.9,325.88,2025-01-23,2025-05-21,Family Relocation
+10644,104,90,F,Memory Care,Private Pay,2.13,345.27,2025-01-31,2025-06-01,Family Relocation
+10645,104,87,F,Assisted Living,Private Pay,2.36,222.85,2024-03-09,2024-04-24,Rehab Completed
+10646,104,70,M,Independent Living,Medicare,1.31,173.57,2025-02-01,2025-11-02,Family Relocation
+10647,104,89,F,Independent Living,Private Pay,1.46,182.61,2024-08-01,2025-05-03,Transfer to Acute Hospital
+10648,104,95,F,Assisted Living,Medicaid,2.7,235.03,2024-02-29,2024-08-07,Rehab Completed
+10649,104,73,F,Memory Care,Private Pay,5.36,294.02,2024-08-24,2025-04-02,Rehab Completed
+10650,104,84,M,Assisted Living,LTC Insurance,3.9,237.09,2024-04-18,2024-11-11,Family Relocation
+10651,104,72,M,Skilled Nursing,Private Pay,3.88,430.87,2024-06-10,2025-02-15,Deceased
+10652,104,87,M,Memory Care,Private Pay,3.45,331.05,2024-09-03,2025-01-14,Higher Level of Care
+10653,104,97,M,Assisted Living,Private Pay,2.63,250.98,2024-10-18,2024-11-19,Rehab Completed
+10654,104,73,F,Independent Living,LTC Insurance,4.28,154.13,2024-10-09,2025-07-21,Family Relocation
+10655,104,71,F,Independent Living,Medicare,1.7,164.96,2024-09-12,2025-02-02,Higher Level of Care
+10656,104,73,F,Assisted Living,Medicare,3.84,250.86,2025-05-09,2025-08-29,Higher Level of Care
+10657,104,90,M,Assisted Living,Private Pay,4.11,235.59,2024-02-27,2024-09-09,Higher Level of Care
+10658,104,94,F,Assisted Living,Medicaid,3.97,251.93,2024-01-12,2024-08-18,Rehab Completed
+10659,104,77,F,Assisted Living,Medicare,3.01,228.41,2024-02-21,2024-10-03,Higher Level of Care
+10660,104,79,F,Independent Living,Private Pay,1.73,163.99,2025-05-02,2025-06-20,Transfer to Acute Hospital
+10661,104,89,F,Assisted Living,Private Pay,1.67,224.57,2024-07-21,2025-04-20,Family Relocation
+10662,105,83,M,Assisted Living,LTC Insurance,2.09,221.75,2025-03-16,,
+10663,105,70,F,Memory Care,Medicare,4.32,313.25,2024-12-22,,
+10664,105,67,M,Assisted Living,Medicare,3.97,226.11,2024-12-24,,
+10665,105,96,F,Assisted Living,Private Pay,4.15,227.47,2025-01-17,,
+10666,105,70,F,Memory Care,Medicaid,4.56,302.62,2025-09-27,,
+10667,105,67,M,Memory Care,Medicaid,3.14,335.67,2024-11-08,,
+10668,105,90,M,Assisted Living,Private Pay,3.14,227.65,2025-06-19,,
+10669,105,71,F,Assisted Living,Medicare,3.7,248.39,2025-01-20,,
+10670,105,73,M,Assisted Living,Private Pay,4.04,246.14,2024-02-24,,
+10671,105,79,M,Memory Care,Private Pay,4.28,327.35,2025-11-06,,
+10672,105,94,F,Memory Care,Private Pay,5.08,311.07,2025-01-24,,
+10673,105,86,M,Skilled Nursing,Medicare,3.81,405.48,2025-05-27,,
+10674,105,68,M,Assisted Living,Medicaid,2.09,242.19,2024-12-07,,
+10675,105,78,F,Assisted Living,Private Pay,3.66,234.42,2024-11-05,,
+10676,105,75,F,Skilled Nursing,LTC Insurance,4.82,440.54,2025-01-31,,
+10677,105,74,F,Skilled Nursing,LTC Insurance,2.45,462.19,2025-11-03,,
+10678,105,97,M,Independent Living,Private Pay,3.64,180.81,2024-08-20,,
+10679,105,76,F,Assisted Living,Private Pay,4.48,233.25,2025-07-09,,
+10680,105,84,M,Independent Living,Private Pay,3.66,159.79,2024-05-21,,
+10681,105,96,F,Memory Care,LTC Insurance,2.39,346.95,2024-05-28,,
+10682,105,97,F,Assisted Living,Medicare,3.79,226.77,2024-05-29,,
+10683,105,80,M,Memory Care,LTC Insurance,5.36,306.17,2025-10-14,,
+10684,105,71,M,Independent Living,Private Pay,1.87,177.35,2025-09-18,,
+10685,105,86,F,Assisted Living,Medicare,2.04,249.24,2025-01-02,,
+10686,105,83,M,Memory Care,Medicare,4.95,315.91,2025-10-27,,
+10687,105,82,M,Independent Living,Private Pay,1.7,159.51,2024-02-03,,
+10688,105,75,F,Memory Care,Private Pay,5.32,301.41,2024-07-26,,
+10689,105,81,M,Independent Living,LTC Insurance,4.32,168.81,2024-11-28,,
+10690,105,91,M,Skilled Nursing,Private Pay,2.05,449.28,2025-01-24,,
+10691,105,85,F,Assisted Living,LTC Insurance,3.34,242.0,2024-02-09,,
+10692,105,68,M,Assisted Living,Medicaid,4.36,229.52,2025-07-04,,
+10693,105,79,F,Skilled Nursing,Private Pay,3.76,440.93,2024-02-20,,
+10694,105,76,M,Assisted Living,Private Pay,3.99,231.32,2024-06-19,,
+10695,105,89,M,Assisted Living,LTC Insurance,3.06,224.9,2025-10-23,,
+10696,105,72,F,Independent Living,Medicare,4.0,182.85,2025-07-13,,
+10697,105,67,M,Assisted Living,Private Pay,1.84,244.91,2024-07-25,,
+10698,105,87,F,Independent Living,Private Pay,4.47,178.42,2024-05-06,,
+10699,105,78,F,Independent Living,Private Pay,1.51,175.62,2025-06-07,,
+10700,105,91,F,Assisted Living,Private Pay,1.82,233.52,2025-11-06,,
+10701,105,91,M,Independent Living,Private Pay,3.76,166.6,2024-11-12,,
+10702,105,95,M,Assisted Living,Private Pay,1.67,227.61,2025-09-29,,
+10703,105,82,F,Independent Living,Medicare,3.16,153.63,2025-05-20,,
+10704,105,81,F,Independent Living,Medicare,2.68,155.94,2025-09-06,,
+10705,105,86,F,Assisted Living,Medicare,3.46,255.17,2024-07-31,,
+10706,105,78,M,Independent Living,Private Pay,1.33,180.22,2025-08-14,,
+10707,105,70,F,Assisted Living,Private Pay,2.7,226.51,2024-10-18,,
+10708,105,78,M,Skilled Nursing,Medicaid,5.25,398.03,2024-11-02,,
+10709,105,69,M,Assisted Living,Private Pay,3.93,256.2,2024-03-07,,
+10710,105,94,F,Assisted Living,Private Pay,2.19,242.08,2025-06-21,,
+10711,105,70,F,Memory Care,Medicare,3.96,345.98,2025-06-25,,
+10712,105,96,M,Assisted Living,Medicare,4.04,250.11,2025-03-13,,
+10713,105,86,M,Assisted Living,Medicare,2.47,224.34,2025-07-30,,
+10714,105,82,M,Assisted Living,Medicare,4.11,258.01,2024-08-26,,
+10715,105,67,M,Skilled Nursing,Private Pay,3.57,454.18,2024-07-31,,
+10716,105,84,F,Assisted Living,Private Pay,4.1,228.03,2025-10-17,,
+10717,105,69,F,Memory Care,Private Pay,3.01,318.14,2024-11-27,,
+10718,105,79,F,Independent Living,Private Pay,3.81,172.76,2024-01-30,,
+10719,105,96,F,Independent Living,Medicaid,3.62,182.17,2024-02-06,,
+10720,105,95,M,Assisted Living,Medicare,4.31,258.55,2025-04-18,,
+10721,105,83,F,Skilled Nursing,Private Pay,2.98,448.45,2024-11-19,,
+10722,105,92,F,Independent Living,Medicare,4.5,178.4,2024-03-08,,
+10723,105,79,M,Assisted Living,Private Pay,3.46,256.16,2025-08-07,,
+10724,105,92,F,Independent Living,Private Pay,3.91,175.56,2024-11-18,,
+10725,105,95,F,Assisted Living,Private Pay,2.06,238.73,2024-11-05,,
+10726,105,78,M,Assisted Living,Private Pay,4.03,253.28,2024-04-04,,
+10727,105,95,M,Assisted Living,Medicaid,3.0,227.04,2025-05-10,,
+10728,105,94,F,Memory Care,Private Pay,2.25,346.16,2025-06-12,,
+10729,105,79,M,Independent Living,Private Pay,3.77,169.83,2024-01-05,,
+10730,105,86,F,Skilled Nursing,Medicare,5.04,417.2,2024-02-17,,
+10731,105,76,F,Assisted Living,Medicare,1.28,252.42,2025-10-16,,
+10732,105,75,M,Assisted Living,Private Pay,3.12,253.05,2024-04-30,,
+10733,105,67,F,Independent Living,Private Pay,4.65,170.99,2024-04-14,,
+10734,105,75,F,Assisted Living,Medicare,1.71,250.0,2024-10-17,,
+10735,105,95,F,Independent Living,Private Pay,2.42,167.36,2024-05-13,,
+10736,105,70,F,Assisted Living,Medicare,2.58,222.4,2025-02-05,,
+10737,105,87,M,Memory Care,LTC Insurance,4.91,329.49,2025-09-23,,
+10738,105,89,M,Assisted Living,Medicaid,3.93,254.69,2024-03-21,,
+10739,105,92,M,Assisted Living,Private Pay,4.51,239.46,2025-04-11,,
+10740,105,81,M,Memory Care,Medicaid,3.59,344.1,2024-05-27,,
+10741,105,89,M,Skilled Nursing,Private Pay,5.2,416.96,2024-11-28,,
+10742,105,70,M,Assisted Living,Private Pay,2.47,239.14,2024-06-23,,
+10743,105,71,M,Memory Care,Medicare,3.73,312.19,2024-04-19,,
+10744,105,76,F,Assisted Living,Private Pay,3.12,236.45,2025-02-27,,
+10745,105,82,M,Assisted Living,Medicare,2.58,233.76,2025-08-28,,
+10746,105,92,F,Memory Care,Private Pay,3.13,329.18,2024-06-26,,
+10747,105,93,M,Memory Care,Medicaid,3.65,323.18,2025-04-19,,
+10748,105,72,F,Assisted Living,Medicaid,2.31,236.67,2025-09-04,,
+10749,105,93,F,Memory Care,Medicare,3.26,317.41,2025-11-07,,
+10750,105,95,F,Independent Living,Medicaid,3.29,177.12,2024-01-01,,
+10751,105,76,F,Memory Care,Private Pay,3.3,322.34,2024-07-19,,
+10752,105,85,M,Memory Care,Private Pay,4.76,328.33,2025-03-21,,
+10753,105,86,M,Skilled Nursing,Medicare,5.45,422.85,2024-05-10,,
+10754,105,97,F,Independent Living,LTC Insurance,1.39,175.5,2025-01-02,,
+10755,105,74,M,Memory Care,Medicaid,3.45,323.06,2025-10-02,,
+10756,105,80,F,Memory Care,Private Pay,3.86,327.32,2025-05-01,,
+10757,105,96,F,Independent Living,Private Pay,2.5,166.53,2024-10-22,,
+10758,105,67,M,Independent Living,Private Pay,1.72,181.19,2025-11-04,,
+10759,105,71,M,Skilled Nursing,Private Pay,4.21,423.79,2025-04-11,,
+10760,105,80,F,Assisted Living,Private Pay,3.19,238.64,2024-12-29,,
+10761,105,85,M,Independent Living,Medicare,2.99,176.36,2025-05-28,,
+10762,105,78,M,Assisted Living,Medicare,1.32,220.24,2025-05-09,,
+10763,105,89,M,Independent Living,Medicare,1.49,176.34,2025-06-23,,
+10764,105,95,F,Assisted Living,Private Pay,3.4,229.5,2025-10-07,,
+10765,105,85,F,Memory Care,Medicare,3.02,291.41,2024-12-17,,
+10766,105,82,M,Assisted Living,Medicare,3.27,233.35,2024-12-27,,
+10767,105,96,M,Assisted Living,Private Pay,3.35,232.13,2025-07-31,,
+10768,105,72,F,Independent Living,Medicare,3.26,174.03,2024-10-25,2024-12-01,Transfer to Acute Hospital
+10769,105,75,F,Assisted Living,Medicaid,2.11,246.05,2024-10-08,2025-03-12,Higher Level of Care
+10770,105,88,F,Skilled Nursing,Medicaid,3.51,455.07,2024-09-24,2025-02-15,Rehab Completed
+10771,105,71,M,Assisted Living,Private Pay,3.34,255.24,2025-05-22,2025-12-18,Rehab Completed
+10772,105,85,M,Memory Care,Private Pay,4.54,308.62,2024-09-27,2024-12-19,Rehab Completed
+10773,105,97,M,Assisted Living,Medicare,3.91,242.33,2025-01-23,2025-09-03,Rehab Completed
+10774,105,81,M,Independent Living,LTC Insurance,2.58,163.35,2025-06-26,2025-08-10,Deceased
+10775,105,96,M,Skilled Nursing,Private Pay,4.25,412.35,2024-10-03,2025-03-12,Rehab Completed
+10776,105,74,F,Assisted Living,Medicare,3.84,244.84,2024-07-18,2025-05-04,Family Relocation
+10777,105,67,M,Assisted Living,Private Pay,4.19,219.08,2024-04-10,2024-06-26,Transfer to Acute Hospital
+10778,105,86,F,Assisted Living,Private Pay,1.53,260.45,2024-08-10,2024-11-04,Rehab Completed
+10779,105,87,F,Assisted Living,Medicaid,3.24,261.73,2024-04-23,2024-08-19,Rehab Completed
+10780,105,75,M,Assisted Living,LTC Insurance,3.97,249.46,2024-11-27,2025-05-01,Higher Level of Care
+10781,105,77,F,Memory Care,Private Pay,5.49,303.51,2024-09-28,2025-01-21,Rehab Completed
+10782,105,82,M,Assisted Living,Private Pay,1.59,242.69,2025-03-17,2025-07-30,Family Relocation
+10783,105,69,F,Memory Care,Private Pay,2.15,331.15,2025-04-01,2025-05-04,Rehab Completed
+10784,105,75,M,Skilled Nursing,Medicare,2.45,416.92,2025-02-04,2025-03-01,Family Relocation
+10785,105,90,M,Assisted Living,Private Pay,4.01,253.62,2025-07-07,2025-11-23,Transfer to Acute Hospital
+10786,105,78,M,Independent Living,Medicare,2.4,162.94,2024-02-26,2024-05-06,Transfer to Acute Hospital
+10787,105,91,M,Independent Living,Private Pay,2.24,159.82,2024-02-10,2024-09-17,Rehab Completed
+10788,105,78,F,Skilled Nursing,Medicare,3.65,461.24,2025-03-24,2025-07-23,Rehab Completed
+10789,105,82,M,Memory Care,Medicare,3.3,334.99,2024-11-11,2025-08-17,Deceased
+10790,105,77,M,Skilled Nursing,Private Pay,2.1,453.46,2024-02-13,2024-10-01,Rehab Completed
+10791,105,84,F,Skilled Nursing,Medicaid,2.44,436.83,2024-03-14,2024-04-25,Transfer to Acute Hospital
+10792,105,68,F,Assisted Living,LTC Insurance,2.07,247.52,2024-01-15,2024-05-06,Deceased
+10793,105,85,F,Assisted Living,Private Pay,1.43,255.05,2024-04-26,2025-01-29,Higher Level of Care
+10794,105,77,F,Independent Living,Private Pay,4.12,184.24,2025-02-15,2025-08-24,Deceased
+10795,105,73,M,Assisted Living,LTC Insurance,3.95,245.03,2024-12-09,2025-02-03,Rehab Completed
+10796,105,72,M,Independent Living,Private Pay,2.78,182.47,2024-02-11,2024-05-13,Higher Level of Care
+10797,105,82,M,Memory Care,Private Pay,2.19,288.73,2024-04-01,2024-09-17,Family Relocation
+10798,105,87,F,Memory Care,Private Pay,2.88,314.83,2024-09-01,2024-12-23,Family Relocation
+10799,105,69,F,Memory Care,Medicare,4.16,334.39,2024-12-22,2025-08-17,Transfer to Acute Hospital
+10800,105,70,F,Independent Living,Medicare,3.43,180.5,2025-07-06,2025-12-23,Transfer to Acute Hospital
+10801,105,92,F,Assisted Living,Private Pay,1.74,256.22,2025-04-30,2025-12-25,Rehab Completed
+10802,105,73,F,Independent Living,Private Pay,2.76,163.93,2025-04-09,2025-05-25,Higher Level of Care
+10803,105,83,M,Independent Living,Private Pay,1.62,181.51,2025-03-31,2025-10-07,Rehab Completed
+10804,105,74,M,Independent Living,Private Pay,1.55,176.58,2024-07-23,2025-02-24,Rehab Completed
+10805,105,73,F,Independent Living,Private Pay,4.54,167.71,2025-01-31,2025-09-03,Transfer to Acute Hospital
+10806,105,73,M,Assisted Living,LTC Insurance,2.41,219.98,2024-03-02,2024-08-16,Rehab Completed
+10807,105,77,F,Assisted Living,Private Pay,1.99,231.73,2024-06-09,2024-09-28,Deceased
+10808,106,82,M,Independent Living,Medicaid,4.3,160.24,2025-04-29,,
+10809,106,90,F,Assisted Living,Medicaid,4.34,229.62,2025-03-20,,
+10810,106,71,F,Skilled Nursing,Medicare,5.19,462.28,2025-03-03,,
+10811,106,91,M,Independent Living,Medicare,3.02,166.8,2025-02-07,,
+10812,106,70,F,Memory Care,Medicare,3.53,302.47,2025-07-25,,
+10813,106,73,F,Memory Care,Private Pay,2.38,305.72,2025-10-25,,
+10814,106,72,F,Independent Living,Medicare,3.73,180.35,2025-08-20,,
+10815,106,71,M,Skilled Nursing,Medicare,5.05,422.95,2025-01-14,,
+10816,106,87,F,Memory Care,Private Pay,2.15,340.92,2024-12-06,,
+10817,106,89,F,Assisted Living,Medicaid,4.61,242.77,2024-07-31,,
+10818,106,96,F,Assisted Living,Private Pay,1.4,260.76,2025-01-07,,
+10819,106,86,F,Independent Living,Private Pay,1.35,164.94,2025-10-25,,
+10820,106,71,M,Assisted Living,Medicaid,4.73,229.2,2024-04-26,,
+10821,106,94,M,Memory Care,Medicaid,5.35,300.66,2024-08-18,,
+10822,106,88,M,Assisted Living,Private Pay,2.72,220.98,2025-01-16,,
+10823,106,93,M,Assisted Living,Medicare,1.64,250.24,2025-06-29,,
+10824,106,88,F,Assisted Living,Private Pay,4.6,254.66,2024-03-08,,
+10825,106,69,F,Skilled Nursing,Private Pay,3.31,404.87,2024-03-19,,
+10826,106,71,F,Independent Living,Private Pay,2.99,180.88,2025-06-17,,
+10827,106,84,M,Assisted Living,LTC Insurance,4.55,239.71,2025-03-06,,
+10828,106,73,M,Memory Care,Private Pay,2.13,339.65,2024-08-25,,
+10829,106,87,M,Assisted Living,Private Pay,4.03,240.26,2025-06-26,,
+10830,106,95,F,Assisted Living,Medicare,4.04,226.22,2024-09-23,,
+10831,106,91,M,Assisted Living,LTC Insurance,4.24,225.17,2024-10-18,,
+10832,106,72,F,Skilled Nursing,Medicare,4.46,413.36,2024-06-28,,
+10833,106,77,F,Independent Living,Private Pay,3.27,167.27,2025-01-13,,
+10834,106,88,M,Independent Living,Medicaid,2.34,164.23,2025-01-16,,
+10835,106,76,F,Assisted Living,Private Pay,1.64,219.66,2025-05-26,,
+10836,106,71,M,Skilled Nursing,LTC Insurance,1.92,449.53,2025-06-03,,
+10837,106,95,F,Assisted Living,Private Pay,2.24,260.7,2025-08-10,,
+10838,106,96,F,Memory Care,Medicaid,3.49,328.89,2025-05-05,,
+10839,106,76,M,Independent Living,Medicare,1.29,172.81,2024-08-13,,
+10840,106,86,M,Assisted Living,Private Pay,3.51,244.6,2024-08-15,,
+10841,106,94,M,Independent Living,Private Pay,2.8,174.5,2024-03-30,,
+10842,106,86,M,Independent Living,Private Pay,3.04,155.21,2025-01-04,,
+10843,106,78,M,Independent Living,Medicaid,2.59,153.83,2024-12-19,,
+10844,106,84,M,Assisted Living,Private Pay,1.52,251.05,2025-03-30,,
+10845,106,92,F,Memory Care,Private Pay,4.52,341.18,2025-02-28,,
+10846,106,71,M,Memory Care,Medicare,2.65,316.25,2025-06-21,,
+10847,106,91,M,Independent Living,LTC Insurance,2.55,153.66,2025-10-16,,
+10848,106,89,F,Assisted Living,Medicare,3.24,259.4,2024-07-23,,
+10849,106,82,M,Memory Care,Private Pay,2.05,336.97,2025-08-22,,
+10850,106,74,M,Assisted Living,Medicaid,1.3,218.66,2024-09-25,,
+10851,106,82,M,Skilled Nursing,Medicaid,2.35,443.74,2024-10-21,,
+10852,106,87,M,Independent Living,LTC Insurance,2.08,157.19,2024-10-10,,
+10853,106,90,M,Skilled Nursing,Private Pay,3.2,428.94,2025-03-22,,
+10854,106,89,F,Assisted Living,Medicare,4.15,235.21,2025-08-12,,
+10855,106,68,M,Memory Care,Private Pay,2.43,315.46,2024-05-18,,
+10856,106,80,M,Independent Living,Private Pay,3.49,183.39,2024-02-19,,
+10857,106,69,F,Assisted Living,Medicare,3.05,252.77,2024-07-06,,
+10858,106,77,M,Assisted Living,Private Pay,4.34,255.47,2024-11-04,,
+10859,106,70,F,Memory Care,Medicare,3.82,309.01,2024-05-27,,
+10860,106,91,F,Independent Living,Private Pay,2.95,164.12,2024-06-15,,
+10861,106,93,F,Independent Living,Medicare,1.88,181.57,2025-09-20,,
+10862,106,70,M,Assisted Living,LTC Insurance,4.15,259.78,2025-05-06,,
+10863,106,93,M,Assisted Living,Private Pay,2.79,262.65,2025-06-19,,
+10864,106,90,F,Independent Living,Private Pay,4.13,160.42,2024-05-25,,
+10865,106,69,F,Assisted Living,Private Pay,2.73,252.62,2024-04-24,,
+10866,106,80,F,Independent Living,Medicare,1.35,156.83,2025-11-06,,
+10867,106,68,F,Assisted Living,LTC Insurance,1.44,248.36,2024-04-08,,
+10868,106,95,F,Skilled Nursing,Private Pay,2.62,444.11,2024-01-30,,
+10869,106,75,F,Independent Living,Medicaid,4.62,164.35,2024-06-13,,
+10870,106,93,F,Assisted Living,Private Pay,3.28,219.17,2024-08-10,,
+10871,106,91,F,Skilled Nursing,Private Pay,3.83,468.29,2024-04-11,,
+10872,106,82,F,Skilled Nursing,Medicaid,3.22,437.63,2025-03-26,,
+10873,106,79,F,Independent Living,Private Pay,2.73,169.57,2025-02-21,,
+10874,106,81,M,Memory Care,Private Pay,2.3,296.31,2025-01-04,,
+10875,106,77,M,Assisted Living,Private Pay,2.98,235.73,2025-04-12,,
+10876,106,74,F,Memory Care,Medicaid,3.89,305.42,2025-03-14,,
+10877,106,92,F,Memory Care,LTC Insurance,3.61,328.3,2024-07-02,,
+10878,106,70,F,Skilled Nursing,Medicare,3.33,432.31,2024-03-28,,
+10879,106,85,F,Independent Living,Private Pay,4.72,176.69,2024-06-21,,
+10880,106,73,F,Assisted Living,Private Pay,3.34,262.78,2024-05-05,,
+10881,106,75,M,Memory Care,Medicaid,4.65,333.42,2025-08-30,,
+10882,106,97,M,Memory Care,Medicaid,3.34,316.33,2025-09-09,,
+10883,106,71,M,Skilled Nursing,Medicare,4.66,399.22,2024-09-13,,
+10884,106,71,M,Assisted Living,Medicare,1.31,251.49,2024-03-10,,
+10885,106,79,F,Memory Care,LTC Insurance,4.08,307.56,2024-11-06,,
+10886,106,83,M,Memory Care,Medicare,4.66,334.99,2024-07-25,,
+10887,106,75,F,Memory Care,Medicare,3.85,335.98,2025-07-07,,
+10888,106,80,M,Skilled Nursing,Private Pay,5.07,400.11,2025-04-05,,
+10889,106,68,F,Memory Care,Private Pay,2.02,321.09,2024-11-06,,
+10890,106,89,M,Assisted Living,Private Pay,2.6,252.66,2025-08-05,,
+10891,106,85,F,Memory Care,Medicare,3.59,321.42,2024-06-09,,
+10892,106,79,F,Assisted Living,Medicare,3.42,234.3,2024-10-18,2025-04-24,Rehab Completed
+10893,106,92,M,Independent Living,Private Pay,3.87,154.29,2024-12-15,2025-07-21,Transfer to Acute Hospital
+10894,106,74,F,Assisted Living,Private Pay,2.09,247.49,2024-03-27,2024-05-23,Rehab Completed
+10895,106,81,M,Independent Living,Private Pay,3.57,166.69,2025-06-11,2025-12-22,Rehab Completed
+10896,106,79,F,Assisted Living,LTC Insurance,3.25,232.95,2024-04-10,2025-01-09,Family Relocation
+10897,106,91,F,Assisted Living,Medicare,3.6,225.99,2024-11-02,2025-05-31,Rehab Completed
+10898,106,76,F,Memory Care,Medicare,2.85,305.81,2025-02-15,2025-07-04,Higher Level of Care
+10899,106,85,F,Memory Care,Medicare,3.11,292.26,2025-06-27,2025-12-17,Rehab Completed
+10900,106,92,M,Memory Care,Private Pay,2.98,327.38,2024-11-16,2025-03-22,Transfer to Acute Hospital
+10901,106,95,M,Memory Care,Medicare,1.97,329.73,2024-07-10,2025-04-15,Family Relocation
+10902,106,92,M,Assisted Living,Medicare,3.41,252.89,2025-03-20,2025-05-13,Rehab Completed
+10903,106,88,M,Independent Living,Private Pay,3.96,179.91,2025-02-24,2025-08-30,Family Relocation
+10904,106,72,F,Assisted Living,Private Pay,2.12,245.4,2025-02-19,2025-07-15,Rehab Completed
+10905,106,81,F,Assisted Living,Medicaid,2.95,262.81,2025-03-08,2025-04-19,Rehab Completed
+10906,106,75,F,Independent Living,Medicaid,3.57,158.97,2024-02-13,2024-11-11,Rehab Completed
+10907,106,69,F,Assisted Living,Private Pay,4.44,236.72,2025-01-07,2025-03-18,Deceased
+10908,106,83,F,Independent Living,Medicare,4.56,169.81,2025-06-21,2025-11-20,Higher Level of Care
+10909,106,77,F,Assisted Living,Medicaid,2.39,244.64,2025-02-03,2025-06-27,Rehab Completed
+10910,106,81,F,Independent Living,LTC Insurance,2.67,180.5,2024-02-27,2024-11-28,Transfer to Acute Hospital
+10911,106,88,M,Assisted Living,Private Pay,2.09,230.95,2024-05-28,2024-12-23,Family Relocation
+10912,106,86,M,Independent Living,LTC Insurance,1.33,176.63,2024-02-25,2024-07-20,Transfer to Acute Hospital
+10913,106,95,M,Assisted Living,Medicaid,4.12,224.0,2024-08-30,2025-05-07,Rehab Completed
+10914,106,76,F,Skilled Nursing,LTC Insurance,2.22,456.25,2024-08-29,2025-02-21,Higher Level of Care
+10915,106,95,M,Skilled Nursing,Medicare,4.82,442.03,2024-02-04,2024-07-17,Higher Level of Care
+10916,106,93,M,Assisted Living,Private Pay,2.4,237.41,2024-04-12,2024-07-27,Transfer to Acute Hospital
+10917,106,84,F,Assisted Living,Medicaid,3.86,238.79,2024-01-29,2024-03-19,Family Relocation
+10918,106,76,F,Independent Living,Private Pay,2.33,156.03,2024-06-10,2024-11-08,Family Relocation
+10919,106,92,M,Memory Care,Medicare,5.28,314.89,2024-05-16,2024-10-20,Family Relocation
+10920,106,80,F,Memory Care,Private Pay,3.22,311.48,2025-01-21,2025-06-08,Deceased
+10921,106,73,M,Skilled Nursing,LTC Insurance,2.84,458.58,2024-02-20,2024-10-06,Transfer to Acute Hospital
+10922,106,72,M,Independent Living,LTC Insurance,4.61,157.13,2025-06-22,2025-12-16,Higher Level of Care
+10923,106,73,M,Independent Living,Medicaid,4.61,178.95,2024-09-29,2025-03-19,Transfer to Acute Hospital
+10924,107,93,F,Memory Care,Medicare,2.92,328.19,2025-03-04,,
+10925,107,76,F,Assisted Living,Private Pay,4.71,229.06,2025-04-06,,
+10926,107,81,M,Assisted Living,Medicare,1.51,239.49,2024-11-27,,
+10927,107,89,F,Memory Care,Medicaid,3.42,323.47,2024-03-15,,
+10928,107,96,F,Assisted Living,Private Pay,2.05,259.1,2025-09-12,,
+10929,107,79,F,Independent Living,Medicare,2.29,165.82,2025-01-14,,
+10930,107,85,M,Skilled Nursing,Medicare,2.55,404.16,2025-05-19,,
+10931,107,77,F,Skilled Nursing,Private Pay,4.46,425.15,2024-09-23,,
+10932,107,82,M,Assisted Living,LTC Insurance,4.34,255.82,2025-01-04,,
+10933,107,86,M,Assisted Living,Medicaid,4.19,259.93,2025-06-13,,
+10934,107,90,M,Assisted Living,Private Pay,4.78,252.65,2024-06-03,,
+10935,107,74,M,Independent Living,Private Pay,1.86,168.19,2024-06-16,,
+10936,107,96,M,Assisted Living,LTC Insurance,2.98,238.26,2025-07-28,,
+10937,107,90,F,Assisted Living,Private Pay,4.32,224.07,2024-04-05,,
+10938,107,72,F,Memory Care,Private Pay,4.6,336.75,2025-07-30,,
+10939,107,83,F,Assisted Living,LTC Insurance,3.96,226.61,2024-03-19,,
+10940,107,95,M,Memory Care,Medicare,3.08,305.04,2024-05-04,,
+10941,107,70,M,Assisted Living,LTC Insurance,4.21,225.42,2024-03-24,,
+10942,107,81,F,Memory Care,Medicare,4.16,304.16,2025-11-04,,
+10943,107,86,F,Assisted Living,Private Pay,4.62,233.06,2025-08-05,,
+10944,107,87,M,Independent Living,Private Pay,2.22,178.47,2024-03-13,,
+10945,107,74,F,Independent Living,Private Pay,4.67,180.58,2024-04-01,,
+10946,107,91,F,Memory Care,Private Pay,3.35,326.42,2025-10-31,,
+10947,107,80,F,Independent Living,Medicare,3.85,182.35,2025-09-09,,
+10948,107,78,M,Assisted Living,Private Pay,3.05,240.41,2025-02-01,,
+10949,107,69,F,Assisted Living,Medicare,3.92,254.76,2025-09-20,,
+10950,107,68,F,Assisted Living,Private Pay,3.05,262.01,2024-08-17,,
+10951,107,87,F,Skilled Nursing,Medicare,3.79,413.8,2025-03-23,,
+10952,107,71,F,Skilled Nursing,Medicare,5.44,445.21,2024-11-03,,
+10953,107,68,F,Assisted Living,Private Pay,3.18,259.51,2025-06-09,,
+10954,107,81,M,Assisted Living,Private Pay,3.58,243.93,2024-09-16,,
+10955,107,83,F,Assisted Living,Private Pay,1.26,251.61,2025-04-18,,
+10956,107,68,M,Memory Care,Medicaid,2.2,339.94,2024-10-31,,
+10957,107,88,F,Assisted Living,Private Pay,2.82,254.62,2024-12-15,,
+10958,107,86,F,Independent Living,Private Pay,2.13,174.56,2025-03-20,,
+10959,107,72,M,Independent Living,Private Pay,3.56,167.88,2025-02-18,,
+10960,107,86,M,Assisted Living,Medicaid,2.5,248.64,2025-02-08,,
+10961,107,73,F,Independent Living,Private Pay,1.6,153.95,2024-07-11,,
+10962,107,87,F,Independent Living,Medicare,2.07,179.85,2025-07-05,,
+10963,107,71,F,Independent Living,Medicaid,2.91,154.13,2024-06-19,,
+10964,107,82,F,Memory Care,Private Pay,3.6,338.94,2025-08-22,,
+10965,107,93,M,Independent Living,Medicare,2.61,163.92,2024-04-15,,
+10966,107,90,F,Skilled Nursing,Medicaid,3.98,448.94,2024-10-24,,
+10967,107,85,F,Assisted Living,Medicare,3.81,260.31,2025-05-14,,
+10968,107,80,M,Memory Care,Medicare,3.98,320.89,2024-10-01,,
+10969,107,86,F,Skilled Nursing,Private Pay,5.28,418.27,2025-03-22,,
+10970,107,82,M,Independent Living,Medicaid,2.44,160.73,2024-08-12,,
+10971,107,89,M,Skilled Nursing,Medicaid,4.27,401.07,2024-10-27,,
+10972,107,88,F,Skilled Nursing,Medicaid,4.25,419.35,2025-04-28,,
+10973,107,90,F,Assisted Living,Private Pay,1.51,240.11,2024-06-26,,
+10974,107,92,F,Independent Living,Medicare,2.7,184.6,2024-11-06,,
+10975,107,67,F,Independent Living,Private Pay,2.49,161.63,2024-06-11,,
+10976,107,68,F,Memory Care,LTC Insurance,4.8,308.19,2024-04-26,,
+10977,107,75,M,Independent Living,Private Pay,4.78,178.06,2024-02-17,,
+10978,107,94,M,Skilled Nursing,Medicaid,3.76,444.02,2024-02-21,,
+10979,107,91,F,Memory Care,LTC Insurance,2.3,294.54,2025-09-17,,
+10980,107,70,M,Memory Care,Private Pay,2.5,295.25,2024-07-29,,
+10981,107,81,F,Independent Living,Private Pay,3.94,169.07,2024-04-11,,
+10982,107,71,F,Assisted Living,Private Pay,1.64,227.56,2025-03-01,,
+10983,107,77,M,Assisted Living,Medicaid,2.23,226.2,2024-09-29,,
+10984,107,87,M,Memory Care,Private Pay,4.29,297.23,2025-06-26,,
+10985,107,80,M,Memory Care,Private Pay,3.39,312.41,2025-04-14,,
+10986,107,91,F,Skilled Nursing,Private Pay,1.94,454.94,2024-03-12,,
+10987,107,91,F,Assisted Living,Private Pay,1.79,221.29,2024-02-07,,
+10988,107,87,M,Skilled Nursing,Private Pay,5.43,454.37,2025-06-16,,
+10989,107,89,M,Assisted Living,LTC Insurance,3.19,232.14,2024-11-17,,
+10990,107,83,M,Independent Living,Private Pay,3.4,158.05,2025-02-17,,
+10991,107,86,M,Assisted Living,LTC Insurance,4.04,247.66,2024-12-19,,
+10992,107,69,M,Memory Care,LTC Insurance,2.03,308.0,2024-05-09,,
+10993,107,76,F,Independent Living,Medicare,3.08,177.18,2024-06-12,,
+10994,107,85,M,Independent Living,Medicaid,2.13,179.54,2024-11-07,,
+10995,107,68,M,Skilled Nursing,Private Pay,4.93,411.33,2025-06-03,,
+10996,107,97,M,Independent Living,Medicaid,1.65,162.79,2024-01-06,,
+10997,107,90,F,Assisted Living,Private Pay,4.76,243.8,2025-10-04,,
+10998,107,92,M,Assisted Living,Private Pay,4.13,244.12,2024-05-23,,
+10999,107,77,M,Assisted Living,Private Pay,3.06,227.15,2025-01-04,,
+11000,107,93,F,Independent Living,Medicaid,2.68,156.34,2025-03-11,,
+11001,107,78,M,Assisted Living,Private Pay,3.64,236.53,2025-07-26,,
+11002,107,87,M,Skilled Nursing,Medicare,3.42,425.72,2025-05-16,,
+11003,107,71,F,Memory Care,Private Pay,3.65,315.26,2025-06-09,,
+11004,107,68,F,Memory Care,Private Pay,4.59,343.91,2025-01-13,,
+11005,107,70,F,Assisted Living,Private Pay,2.53,231.48,2025-06-19,,
+11006,107,78,F,Independent Living,Private Pay,2.29,168.68,2024-05-26,,
+11007,107,96,F,Memory Care,Private Pay,5.12,340.67,2024-08-08,,
+11008,107,70,M,Memory Care,Medicare,3.87,292.28,2024-02-15,,
+11009,107,81,F,Assisted Living,Private Pay,4.44,253.44,2025-05-01,,
+11010,107,81,M,Memory Care,Medicare,4.64,327.6,2024-06-01,,
+11011,107,86,M,Independent Living,Medicare,2.67,160.75,2025-02-08,,
+11012,107,95,F,Assisted Living,LTC Insurance,2.8,230.93,2024-03-31,,
+11013,107,92,F,Memory Care,Medicare,4.68,306.49,2025-10-22,,
+11014,107,97,F,Assisted Living,Private Pay,3.43,244.31,2024-02-24,,
+11015,107,67,F,Memory Care,Medicare,2.33,343.44,2024-07-03,,
+11016,107,93,F,Assisted Living,Private Pay,3.74,258.18,2025-03-30,,
+11017,107,79,M,Memory Care,Medicare,4.02,317.25,2024-01-24,,
+11018,107,94,F,Assisted Living,Private Pay,3.1,235.61,2024-04-03,,
+11019,107,76,F,Skilled Nursing,Medicare,2.42,410.99,2024-04-01,,
+11020,107,72,F,Assisted Living,Private Pay,1.41,261.46,2024-07-04,,
+11021,107,70,M,Memory Care,Private Pay,3.05,312.62,2024-11-27,,
+11022,107,70,F,Assisted Living,Medicaid,1.39,229.25,2025-09-03,,
+11023,107,79,M,Assisted Living,Medicaid,4.62,230.57,2024-11-21,,
+11024,107,67,M,Assisted Living,Private Pay,2.67,228.99,2024-01-20,,
+11025,107,70,M,Assisted Living,Medicare,2.09,243.32,2024-05-08,,
+11026,107,94,M,Assisted Living,Private Pay,3.49,227.63,2024-05-25,,
+11027,107,74,M,Assisted Living,Private Pay,3.14,237.47,2025-07-22,,
+11028,107,97,F,Independent Living,Medicaid,4.19,162.52,2024-06-20,,
+11029,107,75,M,Independent Living,LTC Insurance,3.35,179.77,2025-01-24,,
+11030,107,93,F,Memory Care,Private Pay,3.74,290.98,2025-06-30,,
+11031,107,70,M,Assisted Living,Private Pay,4.19,250.92,2024-10-13,,
+11032,107,92,M,Independent Living,Medicare,2.35,174.83,2024-12-16,,
+11033,107,75,F,Skilled Nursing,Medicaid,2.79,469.05,2024-12-15,,
+11034,107,67,M,Assisted Living,Medicare,4.49,224.52,2024-01-03,,
+11035,107,72,M,Independent Living,Private Pay,2.69,181.52,2025-05-15,,
+11036,107,87,M,Assisted Living,Medicaid,3.54,242.6,2025-03-31,2025-06-26,Deceased
+11037,107,72,F,Memory Care,Private Pay,4.92,336.12,2024-01-09,2024-04-05,Transfer to Acute Hospital
+11038,107,67,M,Assisted Living,Private Pay,3.93,248.94,2025-01-01,2025-05-03,Higher Level of Care
+11039,107,82,M,Memory Care,Private Pay,5.38,290.47,2025-05-19,2025-09-27,Rehab Completed
+11040,107,83,F,Independent Living,Private Pay,2.98,170.75,2024-06-28,2024-08-24,Rehab Completed
+11041,107,94,M,Independent Living,LTC Insurance,2.02,169.85,2024-10-07,2025-02-06,Deceased
+11042,107,67,M,Memory Care,LTC Insurance,5.28,326.05,2024-02-23,2024-08-30,Higher Level of Care
+11043,107,81,M,Assisted Living,Medicare,2.98,241.65,2024-02-14,2024-07-01,Rehab Completed
+11044,107,79,F,Assisted Living,Private Pay,1.9,222.2,2024-01-26,2024-06-13,Deceased
+11045,107,69,M,Independent Living,Private Pay,3.45,156.48,2025-05-06,2025-12-30,Family Relocation
+11046,107,82,F,Memory Care,Private Pay,2.76,308.37,2024-02-25,2024-09-06,Higher Level of Care
+11047,107,91,M,Memory Care,Medicare,2.24,314.6,2024-05-07,2024-07-13,Deceased
+11048,107,69,M,Assisted Living,Medicaid,4.02,221.32,2025-03-28,2025-05-19,Family Relocation
+11049,107,84,F,Independent Living,Medicare,1.39,180.1,2025-02-15,2025-04-29,Higher Level of Care
+11050,107,86,F,Memory Care,Medicaid,1.94,310.91,2025-03-14,2025-05-28,Family Relocation
+11051,107,73,M,Assisted Living,Private Pay,1.59,219.1,2024-03-10,2024-07-11,Rehab Completed
+11052,107,86,M,Assisted Living,Medicare,2.8,229.41,2024-02-15,2024-04-09,Rehab Completed
+11053,107,78,M,Assisted Living,Medicare,2.32,258.08,2024-05-29,2024-09-05,Rehab Completed
+11054,107,83,F,Assisted Living,LTC Insurance,3.31,248.84,2024-02-28,2024-07-22,Higher Level of Care
+11055,107,73,M,Assisted Living,Private Pay,3.51,227.54,2024-03-11,2024-09-25,Family Relocation
+11056,107,85,M,Assisted Living,Private Pay,3.24,233.54,2024-11-02,2025-06-28,Rehab Completed
+11057,107,82,F,Skilled Nursing,LTC Insurance,2.69,390.9,2024-08-16,2025-01-04,Family Relocation
+11058,107,93,F,Assisted Living,Medicaid,2.39,251.59,2024-07-29,2025-03-14,Higher Level of Care
+11059,107,67,M,Assisted Living,Private Pay,3.2,224.91,2025-03-26,2025-07-27,Deceased
+11060,107,73,F,Independent Living,Private Pay,2.22,160.31,2024-09-25,2025-01-16,Higher Level of Care
+11061,107,93,F,Independent Living,Private Pay,2.14,156.62,2024-05-20,2024-12-24,Transfer to Acute Hospital
+11062,107,92,F,Assisted Living,Private Pay,2.54,226.2,2025-06-23,2025-12-28,Rehab Completed
+11063,107,79,F,Memory Care,Private Pay,4.4,307.03,2025-03-15,2025-08-11,Higher Level of Care
+11064,107,71,M,Memory Care,Private Pay,3.08,291.44,2024-10-13,2025-01-09,Deceased
+11065,107,82,M,Independent Living,Private Pay,4.05,172.73,2024-06-20,2025-03-31,Higher Level of Care
+11066,107,77,M,Assisted Living,Medicare,3.76,242.01,2025-05-09,2025-12-15,Rehab Completed
+11067,107,87,M,Assisted Living,Medicaid,1.33,228.35,2024-07-26,2025-04-07,Transfer to Acute Hospital
+11068,107,72,M,Assisted Living,Private Pay,4.57,235.25,2024-03-27,2024-06-27,Rehab Completed
+11069,107,83,M,Independent Living,Private Pay,3.44,166.81,2025-04-23,2025-12-17,Transfer to Acute Hospital
+11070,107,72,F,Assisted Living,Private Pay,2.79,230.41,2024-03-18,2024-10-11,Rehab Completed
+11071,107,70,M,Memory Care,LTC Insurance,2.33,309.52,2025-07-13,2025-11-16,Rehab Completed
+11072,107,91,M,Assisted Living,Medicaid,3.66,230.8,2024-05-21,2024-10-25,Higher Level of Care
+11073,107,79,F,Memory Care,Medicaid,5.3,336.71,2024-01-13,2024-10-04,Deceased
+11074,107,90,F,Memory Care,Private Pay,4.6,316.24,2025-06-12,2025-12-16,Transfer to Acute Hospital
+11075,107,91,F,Assisted Living,Private Pay,4.59,237.2,2025-03-25,2025-12-04,Rehab Completed
+11076,107,97,M,Assisted Living,Private Pay,3.86,240.87,2024-12-29,2025-07-14,Transfer to Acute Hospital
+11077,107,76,M,Memory Care,Medicare,3.07,289.67,2024-02-02,2024-05-07,Deceased
+11078,107,96,M,Assisted Living,Medicaid,3.39,257.26,2025-01-25,2025-06-02,Rehab Completed
+11079,108,85,F,Independent Living,Private Pay,4.66,173.48,2024-11-07,,
+11080,108,72,F,Independent Living,Medicare,1.32,175.05,2025-05-15,,
+11081,108,97,F,Independent Living,Private Pay,2.59,159.9,2024-10-25,,
+11082,108,67,M,Assisted Living,Private Pay,1.82,256.94,2025-02-24,,
+11083,108,84,F,Independent Living,Private Pay,2.71,176.75,2025-02-02,,
+11084,108,80,M,Independent Living,Private Pay,4.14,174.29,2024-06-11,,
+11085,108,88,M,Assisted Living,Medicare,2.85,227.56,2024-05-26,,
+11086,108,92,M,Independent Living,Private Pay,2.09,163.76,2025-08-05,,
+11087,108,90,M,Assisted Living,Medicare,1.53,247.41,2025-04-12,,
+11088,108,76,M,Memory Care,Medicaid,3.31,336.8,2024-06-28,,
+11089,108,90,F,Assisted Living,LTC Insurance,2.76,235.73,2025-11-05,,
+11090,108,89,M,Memory Care,Private Pay,5.3,302.42,2024-06-10,,
+11091,108,88,M,Skilled Nursing,Medicare,5.2,446.3,2024-08-10,,
+11092,108,70,M,Assisted Living,Medicaid,4.78,221.97,2024-04-17,,
+11093,108,73,M,Assisted Living,Private Pay,3.02,239.19,2024-03-15,,
+11094,108,94,F,Assisted Living,Medicaid,1.9,220.24,2024-09-13,,
+11095,108,88,F,Memory Care,Private Pay,4.6,316.85,2024-03-10,,
+11096,108,97,F,Assisted Living,Private Pay,2.78,239.57,2024-10-12,,
+11097,108,70,F,Independent Living,Private Pay,1.84,157.34,2025-02-04,,
+11098,108,88,F,Independent Living,Medicaid,2.18,167.26,2024-07-01,,
+11099,108,84,F,Memory Care,LTC Insurance,2.68,329.34,2025-10-12,,
+11100,108,68,F,Assisted Living,Private Pay,3.35,220.72,2025-01-21,,
+11101,108,74,F,Skilled Nursing,Private Pay,2.62,391.88,2024-01-29,,
+11102,108,88,F,Assisted Living,Private Pay,1.43,261.36,2024-04-08,,
+11103,108,83,F,Memory Care,Private Pay,2.29,307.57,2025-07-29,,
+11104,108,79,F,Assisted Living,LTC Insurance,4.58,223.94,2024-08-06,,
+11105,108,79,M,Assisted Living,Private Pay,3.55,219.08,2024-08-05,,
+11106,108,75,F,Independent Living,Medicare,3.54,165.02,2024-03-09,,
+11107,108,82,F,Assisted Living,Medicaid,4.74,223.1,2025-07-03,,
+11108,108,77,M,Assisted Living,Private Pay,4.73,249.64,2024-05-16,,
+11109,108,89,F,Independent Living,Medicaid,2.34,180.15,2025-05-08,,
+11110,108,85,F,Assisted Living,Medicare,2.82,241.37,2024-08-26,,
+11111,108,95,F,Independent Living,Medicare,1.65,160.86,2025-03-14,,
+11112,108,78,F,Assisted Living,Private Pay,3.0,227.57,2025-01-19,,
+11113,108,90,F,Assisted Living,Private Pay,3.35,260.78,2024-12-02,,
+11114,108,91,M,Assisted Living,Medicare,1.34,253.9,2025-02-28,,
+11115,108,90,F,Memory Care,Private Pay,3.09,302.57,2025-07-06,,
+11116,108,74,M,Skilled Nursing,Medicare,4.79,446.16,2024-08-15,,
+11117,108,87,F,Assisted Living,Private Pay,1.22,257.39,2024-03-12,,
+11118,108,97,F,Independent Living,LTC Insurance,1.94,156.33,2025-08-29,,
+11119,108,90,F,Independent Living,Private Pay,2.88,158.6,2024-07-21,,
+11120,108,76,F,Assisted Living,Medicare,2.23,238.57,2025-10-12,,
+11121,108,69,F,Assisted Living,Medicaid,4.62,234.61,2025-01-21,,
+11122,108,86,F,Assisted Living,Private Pay,3.85,252.5,2025-05-08,,
+11123,108,69,F,Memory Care,Private Pay,4.63,342.58,2025-09-01,,
+11124,108,79,M,Assisted Living,Private Pay,2.87,238.8,2025-01-19,,
+11125,108,82,F,Independent Living,Private Pay,1.9,182.17,2024-01-05,,
+11126,108,78,M,Memory Care,Medicaid,3.67,342.82,2025-02-08,,
+11127,108,85,M,Assisted Living,Private Pay,1.46,258.07,2024-05-07,,
+11128,108,91,M,Skilled Nursing,Private Pay,3.47,410.97,2024-12-22,,
+11129,108,68,F,Assisted Living,Private Pay,3.54,259.92,2024-09-09,,
+11130,108,78,F,Assisted Living,LTC Insurance,3.47,248.75,2025-10-22,,
+11131,108,88,F,Assisted Living,Private Pay,1.73,229.6,2025-08-15,,
+11132,108,87,F,Independent Living,Medicaid,3.76,165.5,2025-08-23,,
+11133,108,80,M,Assisted Living,Private Pay,1.8,237.61,2024-11-05,,
+11134,108,91,F,Assisted Living,Medicaid,4.36,251.04,2024-04-01,,
+11135,108,78,M,Assisted Living,Medicaid,4.13,230.56,2024-08-02,,
+11136,108,72,M,Memory Care,Private Pay,4.84,288.39,2024-03-12,,
+11137,108,90,F,Assisted Living,Medicare,2.75,226.43,2024-07-09,,
+11138,108,97,F,Independent Living,Private Pay,1.6,171.23,2024-08-05,,
+11139,108,92,M,Independent Living,Medicaid,3.93,161.58,2025-02-22,,
+11140,108,94,M,Assisted Living,Medicare,3.49,222.11,2024-03-28,,
+11141,108,67,F,Independent Living,Private Pay,3.31,168.43,2024-04-13,,
+11142,108,67,F,Independent Living,Medicaid,3.6,178.19,2024-02-12,,
+11143,108,79,M,Independent Living,Medicaid,3.37,184.39,2024-09-29,,
+11144,108,80,M,Assisted Living,Private Pay,2.41,249.0,2024-12-17,,
+11145,108,88,M,Memory Care,LTC Insurance,3.33,324.28,2024-12-30,,
+11146,108,94,F,Memory Care,Private Pay,4.41,331.02,2024-05-22,,
+11147,108,75,M,Assisted Living,Medicaid,4.62,252.1,2024-09-11,,
+11148,108,94,F,Assisted Living,Medicare,2.91,237.0,2024-07-11,,
+11149,108,93,M,Skilled Nursing,LTC Insurance,3.06,441.18,2024-02-16,,
+11150,108,82,M,Memory Care,Private Pay,3.34,324.38,2024-03-24,,
+11151,108,96,M,Assisted Living,LTC Insurance,2.91,247.94,2024-04-12,,
+11152,108,71,F,Assisted Living,Private Pay,4.33,257.67,2025-05-31,,
+11153,108,76,F,Independent Living,Medicaid,4.2,184.68,2025-04-23,,
+11154,108,82,F,Skilled Nursing,LTC Insurance,4.29,409.82,2024-08-04,,
+11155,108,69,F,Memory Care,Medicare,2.28,346.81,2024-01-30,,
+11156,108,79,M,Skilled Nursing,Private Pay,4.66,408.19,2024-09-20,,
+11157,108,88,F,Skilled Nursing,Medicare,2.39,433.26,2025-05-18,2025-07-27,Higher Level of Care
+11158,108,89,M,Assisted Living,Private Pay,3.87,250.92,2025-03-23,2025-08-13,Rehab Completed
+11159,108,90,M,Independent Living,Private Pay,3.33,159.35,2024-04-28,2024-11-26,Higher Level of Care
+11160,108,68,F,Assisted Living,Private Pay,3.32,227.03,2025-02-01,2025-09-29,Higher Level of Care
+11161,108,74,M,Assisted Living,Medicare,1.58,218.96,2025-04-16,2025-10-18,Higher Level of Care
+11162,108,81,F,Memory Care,Medicare,2.43,304.99,2024-02-05,2024-08-10,Transfer to Acute Hospital
+11163,108,85,M,Assisted Living,Medicaid,2.92,255.55,2025-05-21,2025-11-10,Rehab Completed
+11164,108,94,M,Independent Living,Medicaid,3.84,178.86,2024-02-23,2024-06-17,Family Relocation
+11165,108,94,M,Skilled Nursing,Medicare,2.47,392.32,2025-02-05,2025-08-20,Family Relocation
+11166,108,83,F,Memory Care,Private Pay,4.52,304.93,2024-07-18,2025-02-28,Rehab Completed
+11167,108,81,F,Memory Care,Medicaid,4.26,322.29,2025-03-28,2025-12-21,Higher Level of Care
+11168,108,90,M,Independent Living,Medicaid,3.54,164.81,2024-04-14,2024-07-22,Deceased
+11169,108,68,M,Memory Care,Private Pay,2.25,345.68,2024-07-02,2024-08-21,Deceased
+11170,108,87,F,Assisted Living,LTC Insurance,3.8,229.49,2024-05-01,2024-09-25,Transfer to Acute Hospital
+11171,108,89,M,Memory Care,Private Pay,5.47,327.81,2024-04-01,2024-12-18,Rehab Completed
+11172,108,69,M,Assisted Living,Private Pay,1.64,247.19,2025-06-05,2025-10-22,Family Relocation
+11173,108,92,M,Assisted Living,Medicaid,3.33,235.69,2025-03-20,2025-09-12,Rehab Completed
+11174,108,92,M,Independent Living,LTC Insurance,3.14,166.16,2024-01-21,2024-09-02,Higher Level of Care
+11175,108,84,F,Independent Living,Medicaid,3.77,178.22,2024-05-07,2024-09-14,Rehab Completed
+11176,108,77,F,Independent Living,Private Pay,1.64,157.49,2024-07-30,2024-11-13,Family Relocation
+11177,108,76,M,Independent Living,Private Pay,2.51,170.52,2025-03-09,2025-04-02,Rehab Completed
+11178,108,85,F,Memory Care,Private Pay,3.67,306.73,2024-12-26,2025-10-07,Family Relocation
+11179,108,76,F,Independent Living,Private Pay,4.28,160.2,2024-05-17,2024-09-28,Transfer to Acute Hospital
+11180,108,84,M,Memory Care,Private Pay,2.82,310.79,2024-06-16,2025-01-30,Rehab Completed
+11181,108,71,F,Memory Care,LTC Insurance,3.83,292.46,2024-10-02,2025-02-01,Family Relocation
+11182,108,92,F,Assisted Living,Private Pay,2.76,219.71,2024-09-10,2024-11-12,Rehab Completed
+11183,108,77,F,Memory Care,Private Pay,4.2,309.67,2024-12-07,2025-05-19,Higher Level of Care
+11184,108,74,M,Assisted Living,Private Pay,2.56,223.24,2024-05-06,2024-08-27,Family Relocation
+11185,108,70,F,Assisted Living,Medicaid,3.1,249.83,2024-10-15,2025-03-26,Rehab Completed
+11186,108,79,M,Independent Living,LTC Insurance,1.85,178.72,2025-06-28,2025-12-15,Family Relocation
+11187,109,71,M,Independent Living,Medicare,3.57,157.92,2025-08-04,,
+11188,109,78,M,Independent Living,Medicaid,3.75,161.26,2025-09-15,,
+11189,109,78,M,Memory Care,Private Pay,4.77,317.88,2024-10-09,,
+11190,109,96,M,Assisted Living,Medicaid,4.13,232.18,2024-03-30,,
+11191,109,69,F,Assisted Living,Private Pay,3.48,221.97,2024-09-02,,
+11192,109,90,M,Independent Living,Private Pay,2.23,182.59,2024-01-11,,
+11193,109,71,F,Memory Care,LTC Insurance,3.63,318.63,2025-06-29,,
+11194,109,96,M,Assisted Living,Medicare,4.19,218.88,2025-03-11,,
+11195,109,97,F,Assisted Living,Medicaid,4.51,263.16,2025-06-24,,
+11196,109,88,F,Assisted Living,LTC Insurance,4.55,252.65,2024-08-18,,
+11197,109,83,M,Independent Living,Medicaid,2.47,155.05,2025-05-22,,
+11198,109,77,F,Independent Living,LTC Insurance,4.49,161.28,2025-07-06,,
+11199,109,75,M,Assisted Living,Medicare,1.97,251.5,2025-08-05,,
+11200,109,96,M,Independent Living,Private Pay,4.65,169.61,2024-02-06,,
+11201,109,68,M,Skilled Nursing,Medicaid,3.18,439.72,2024-12-02,,
+11202,109,95,F,Assisted Living,Private Pay,3.8,236.5,2024-01-10,,
+11203,109,83,M,Assisted Living,Private Pay,3.05,225.41,2024-05-06,,
+11204,109,75,M,Independent Living,Medicaid,2.01,165.84,2024-11-02,,
+11205,109,92,M,Assisted Living,Private Pay,2.17,262.73,2025-11-03,,
+11206,109,80,F,Independent Living,Private Pay,1.22,181.15,2024-07-22,,
+11207,109,79,F,Independent Living,Private Pay,2.72,163.83,2024-02-02,,
+11208,109,97,M,Memory Care,LTC Insurance,4.29,303.96,2025-03-07,,
+11209,109,89,M,Assisted Living,Medicaid,1.66,252.09,2025-02-13,,
+11210,109,92,F,Independent Living,LTC Insurance,1.28,158.33,2025-05-27,,
+11211,109,88,F,Memory Care,Private Pay,4.89,313.61,2025-09-03,,
+11212,109,82,F,Assisted Living,Private Pay,1.5,237.7,2025-09-24,,
+11213,109,75,M,Memory Care,Private Pay,4.66,339.2,2024-09-10,,
+11214,109,92,F,Independent Living,Medicaid,1.57,176.35,2025-09-17,,
+11215,109,87,M,Independent Living,Medicaid,3.48,160.64,2024-05-15,,
+11216,109,96,F,Independent Living,LTC Insurance,1.73,154.0,2024-07-23,,
+11217,109,83,F,Memory Care,Private Pay,3.0,325.6,2024-08-24,,
+11218,109,83,M,Assisted Living,Medicare,2.74,220.86,2024-04-22,,
+11219,109,89,F,Assisted Living,LTC Insurance,2.71,232.83,2024-02-18,,
+11220,109,90,F,Independent Living,Private Pay,2.36,162.39,2024-10-13,,
+11221,109,82,F,Assisted Living,Private Pay,2.51,232.14,2024-04-09,,
+11222,109,71,M,Memory Care,Medicaid,3.09,331.96,2025-01-05,,
+11223,109,85,F,Independent Living,Private Pay,2.58,181.26,2024-05-13,,
+11224,109,95,F,Independent Living,LTC Insurance,3.56,159.42,2025-04-01,,
+11225,109,77,F,Independent Living,Medicare,2.29,168.32,2024-07-25,,
+11226,109,84,M,Independent Living,Private Pay,3.76,181.4,2025-07-27,,
+11227,109,89,M,Skilled Nursing,Private Pay,2.32,425.4,2025-05-09,,
+11228,109,92,M,Assisted Living,LTC Insurance,1.28,245.3,2024-05-12,,
+11229,109,92,M,Independent Living,Medicare,4.7,159.41,2025-02-11,,
+11230,109,69,M,Memory Care,Medicaid,2.5,332.52,2025-01-28,,
+11231,109,72,F,Assisted Living,Private Pay,1.21,244.09,2025-08-29,,
+11232,109,81,M,Skilled Nursing,Medicaid,3.71,448.1,2024-09-22,,
+11233,109,75,F,Memory Care,Private Pay,3.89,298.38,2024-02-16,,
+11234,109,97,F,Assisted Living,Medicare,4.38,259.95,2024-10-03,,
+11235,109,93,M,Assisted Living,Private Pay,1.96,223.74,2025-10-26,,
+11236,109,77,M,Assisted Living,LTC Insurance,1.5,250.05,2025-07-16,,
+11237,109,86,F,Memory Care,Private Pay,2.96,346.33,2025-10-02,,
+11238,109,97,F,Memory Care,Private Pay,2.91,303.38,2024-01-17,,
+11239,109,97,F,Memory Care,Medicare,4.25,339.54,2025-10-11,,
+11240,109,75,F,Memory Care,Private Pay,2.63,325.4,2025-02-08,,
+11241,109,80,M,Assisted Living,Medicaid,2.53,258.83,2024-04-05,,
+11242,109,94,M,Independent Living,Private Pay,1.83,171.31,2024-07-03,,
+11243,109,72,F,Independent Living,Private Pay,4.14,175.0,2024-07-11,,
+11244,109,81,F,Independent Living,Private Pay,4.47,183.87,2024-04-12,,
+11245,109,86,F,Memory Care,Medicaid,2.26,310.92,2024-04-22,,
+11246,109,68,F,Memory Care,Medicare,2.38,333.66,2024-10-01,,
+11247,109,92,M,Skilled Nursing,Medicare,5.38,467.02,2024-04-18,,
+11248,109,71,F,Memory Care,Private Pay,3.63,321.45,2025-03-30,,
+11249,109,74,F,Assisted Living,Medicare,1.4,249.45,2025-10-04,,
+11250,109,84,F,Independent Living,Private Pay,2.27,169.49,2025-03-01,,
+11251,109,74,M,Independent Living,Private Pay,2.74,158.07,2025-11-02,,
+11252,109,79,M,Independent Living,Medicaid,3.67,175.86,2024-04-25,,
+11253,109,70,M,Independent Living,Private Pay,4.64,162.28,2024-03-19,,
+11254,109,96,F,Independent Living,LTC Insurance,1.51,154.81,2024-06-03,,
+11255,109,72,M,Assisted Living,Private Pay,3.65,225.26,2024-11-04,,
+11256,109,96,F,Assisted Living,Private Pay,3.0,235.03,2024-09-28,,
+11257,109,71,M,Memory Care,Medicaid,4.7,296.93,2024-05-31,,
+11258,109,82,M,Assisted Living,Medicaid,4.13,223.6,2025-03-13,,
+11259,109,71,M,Independent Living,Private Pay,1.85,165.52,2024-11-22,,
+11260,109,80,F,Assisted Living,Medicare,3.37,246.97,2024-05-21,,
+11261,109,84,M,Assisted Living,Medicare,3.12,242.32,2024-08-23,,
+11262,109,83,F,Independent Living,Medicaid,3.28,175.19,2024-08-12,,
+11263,109,94,F,Independent Living,Private Pay,1.26,170.96,2024-05-16,,
+11264,109,94,M,Independent Living,Private Pay,4.26,177.86,2024-05-22,,
+11265,109,84,F,Assisted Living,Medicaid,4.7,259.31,2024-09-05,,
+11266,109,71,M,Memory Care,Private Pay,2.32,329.28,2024-05-26,,
+11267,109,80,F,Memory Care,Medicare,3.24,329.61,2025-11-09,,
+11268,109,72,F,Assisted Living,Medicare,1.31,234.86,2024-03-21,,
+11269,109,93,F,Independent Living,Medicare,2.7,177.45,2025-04-26,,
+11270,109,76,F,Memory Care,Medicare,3.59,330.86,2025-03-30,,
+11271,109,95,F,Assisted Living,Private Pay,3.51,245.53,2024-06-26,,
+11272,109,88,M,Independent Living,Medicaid,4.61,167.69,2024-09-21,,
+11273,109,72,F,Memory Care,Private Pay,2.88,293.72,2025-01-21,,
+11274,109,68,F,Memory Care,Private Pay,2.69,299.12,2025-07-26,,
+11275,109,77,F,Memory Care,Medicare,4.25,312.16,2025-01-24,,
+11276,109,80,M,Independent Living,Private Pay,1.9,156.85,2024-03-20,,
+11277,109,67,F,Assisted Living,Medicaid,2.06,225.82,2024-04-19,,
+11278,109,96,F,Independent Living,Private Pay,2.31,170.75,2025-10-15,,
+11279,109,85,F,Assisted Living,Private Pay,3.23,243.72,2025-05-10,,
+11280,109,76,M,Independent Living,Private Pay,1.23,164.63,2024-10-16,,
+11281,109,79,M,Assisted Living,Private Pay,3.81,262.03,2024-04-09,,
+11282,109,70,M,Assisted Living,Medicaid,3.01,253.16,2024-01-25,,
+11283,109,68,F,Assisted Living,Medicaid,2.24,225.32,2025-04-19,,
+11284,109,89,F,Skilled Nursing,Private Pay,2.73,407.81,2025-10-31,,
+11285,109,97,M,Memory Care,Private Pay,3.71,346.75,2025-09-15,,
+11286,109,76,F,Assisted Living,Private Pay,2.5,256.77,2025-03-17,,
+11287,109,79,M,Skilled Nursing,Medicaid,2.76,470.16,2024-03-17,2024-06-27,Family Relocation
+11288,109,91,F,Independent Living,Private Pay,4.33,170.6,2024-03-30,2025-01-03,Transfer to Acute Hospital
+11289,109,75,M,Skilled Nursing,Private Pay,3.98,418.8,2024-03-13,2024-07-06,Rehab Completed
+11290,109,81,M,Skilled Nursing,Medicaid,4.24,401.81,2024-05-06,2025-02-03,Transfer to Acute Hospital
+11291,109,96,M,Assisted Living,Medicaid,3.65,238.23,2025-06-08,2025-12-09,Rehab Completed
+11292,109,95,F,Assisted Living,Private Pay,4.77,220.46,2024-02-28,2024-07-26,Rehab Completed
+11293,109,79,M,Assisted Living,Private Pay,4.27,228.51,2025-04-18,2025-06-28,Transfer to Acute Hospital
+11294,109,70,M,Independent Living,Private Pay,4.5,182.37,2025-03-19,2025-07-23,Transfer to Acute Hospital
+11295,109,73,M,Assisted Living,Medicare,3.73,239.81,2024-10-12,2025-06-25,Transfer to Acute Hospital
+11296,109,85,M,Independent Living,Private Pay,1.31,172.29,2025-01-24,2025-03-20,Higher Level of Care
+11297,109,67,F,Independent Living,Private Pay,4.63,174.88,2024-10-03,2025-03-05,Rehab Completed
+11298,109,94,F,Assisted Living,Private Pay,3.76,257.45,2025-06-21,2025-11-01,Rehab Completed
+11299,109,77,F,Independent Living,LTC Insurance,4.67,162.76,2024-07-22,2025-02-09,Transfer to Acute Hospital
+11300,109,96,F,Skilled Nursing,Private Pay,4.39,421.65,2024-01-11,2024-05-15,Family Relocation
+11301,109,97,F,Assisted Living,LTC Insurance,3.84,255.4,2024-11-20,2024-12-21,Higher Level of Care
+11302,109,92,F,Assisted Living,Private Pay,4.69,236.7,2025-06-17,2025-07-12,Deceased
+11303,109,85,M,Assisted Living,Medicare,1.55,228.31,2024-07-11,2025-03-07,Higher Level of Care
+11304,109,73,M,Independent Living,Private Pay,4.7,171.53,2024-01-15,2024-08-15,Rehab Completed
+11305,109,89,M,Assisted Living,Medicaid,3.0,263.16,2025-02-27,2025-10-19,Transfer to Acute Hospital
+11306,109,70,M,Assisted Living,Medicaid,4.53,239.04,2025-01-17,2025-05-11,Family Relocation
+11307,109,89,F,Assisted Living,Medicaid,3.65,246.86,2024-04-11,2024-06-18,Rehab Completed
+11308,109,82,F,Assisted Living,Private Pay,3.9,246.4,2025-07-11,2025-09-24,Transfer to Acute Hospital
+11309,109,73,F,Memory Care,Medicaid,2.7,315.08,2025-01-25,2025-04-17,Higher Level of Care
+11310,109,81,M,Assisted Living,Medicaid,2.69,255.18,2025-02-09,2025-03-08,Higher Level of Care
+11311,109,76,M,Assisted Living,Medicare,4.22,254.05,2025-02-28,2025-07-25,Deceased
+11312,109,92,M,Independent Living,Private Pay,2.55,179.05,2024-11-21,2025-06-04,Deceased
+11313,109,73,M,Assisted Living,LTC Insurance,3.42,236.11,2024-02-22,2024-10-22,Deceased
+11314,109,95,M,Skilled Nursing,Private Pay,3.05,403.24,2024-08-24,2024-11-06,Transfer to Acute Hospital
+11315,109,75,M,Memory Care,Medicare,4.91,297.67,2024-11-26,2025-04-03,Rehab Completed
+11316,109,71,F,Independent Living,Medicaid,1.3,175.63,2024-03-21,2024-10-26,Higher Level of Care
+11317,109,91,F,Skilled Nursing,Medicare,3.19,409.73,2024-08-15,2025-02-07,Transfer to Acute Hospital
+11318,109,79,F,Memory Care,Medicaid,4.67,327.13,2024-10-08,2024-12-13,Family Relocation
+11319,109,70,M,Independent Living,LTC Insurance,1.59,162.31,2024-07-03,2024-09-12,Transfer to Acute Hospital
+11320,109,70,M,Skilled Nursing,Private Pay,3.67,392.35,2024-03-16,2024-12-14,Rehab Completed
+11321,109,96,F,Assisted Living,Private Pay,2.82,225.74,2024-11-01,2024-11-30,Family Relocation
+11322,109,78,M,Independent Living,Private Pay,2.94,172.7,2025-07-13,2025-08-08,Transfer to Acute Hospital
+11323,109,67,F,Skilled Nursing,Private Pay,3.83,431.94,2024-06-05,2024-10-17,Rehab Completed
+11324,109,69,F,Independent Living,Private Pay,3.82,182.91,2024-10-01,2025-03-14,Rehab Completed
+11325,110,76,M,Assisted Living,Medicare,2.88,254.67,2025-03-22,,
+11326,110,73,M,Skilled Nursing,Private Pay,4.37,461.41,2024-10-14,,
+11327,110,85,M,Independent Living,Medicaid,2.32,178.35,2025-05-14,,
+11328,110,90,M,Skilled Nursing,Private Pay,2.88,416.04,2024-04-20,,
+11329,110,78,F,Assisted Living,Medicare,4.43,255.13,2025-04-05,,
+11330,110,75,M,Skilled Nursing,LTC Insurance,4.01,414.02,2025-10-22,,
+11331,110,92,F,Assisted Living,Private Pay,2.36,253.86,2025-01-01,,
+11332,110,78,M,Independent Living,Medicare,1.72,163.31,2024-01-10,,
+11333,110,73,F,Memory Care,Medicaid,3.58,335.14,2024-08-26,,
+11334,110,83,F,Assisted Living,Medicare,1.98,243.6,2025-09-14,,
+11335,110,88,F,Assisted Living,Medicare,3.92,232.74,2024-11-23,,
+11336,110,82,F,Independent Living,Medicaid,1.37,162.05,2024-05-02,,
+11337,110,85,F,Assisted Living,Medicare,2.58,244.29,2024-10-18,,
+11338,110,67,F,Assisted Living,Medicaid,4.48,231.25,2025-02-16,,
+11339,110,68,F,Skilled Nursing,LTC Insurance,3.11,391.9,2025-04-26,,
+11340,110,76,F,Memory Care,Private Pay,2.89,332.69,2025-02-13,,
+11341,110,86,M,Assisted Living,Private Pay,1.37,231.88,2025-04-10,,
+11342,110,70,F,Memory Care,LTC Insurance,4.94,343.53,2024-04-15,,
+11343,110,71,F,Independent Living,Medicaid,1.58,163.57,2025-03-22,,
+11344,110,95,F,Independent Living,Private Pay,4.12,179.04,2025-07-04,,
+11345,110,75,M,Skilled Nursing,Medicaid,5.08,394.04,2024-02-19,,
+11346,110,86,F,Independent Living,Private Pay,4.05,165.35,2024-06-23,,
+11347,110,77,M,Assisted Living,Private Pay,4.3,252.17,2025-02-27,,
+11348,110,74,M,Memory Care,Medicare,3.98,327.25,2024-10-14,,
+11349,110,69,M,Memory Care,Medicare,2.85,305.75,2024-03-25,,
+11350,110,88,F,Assisted Living,Medicaid,3.53,256.76,2024-03-20,,
+11351,110,67,F,Skilled Nursing,Private Pay,4.31,427.96,2025-01-29,,
+11352,110,93,M,Assisted Living,Private Pay,3.33,242.11,2024-11-16,,
+11353,110,94,M,Memory Care,Medicare,3.72,342.14,2024-08-12,,
+11354,110,86,F,Assisted Living,Private Pay,3.05,253.38,2024-07-11,,
+11355,110,76,F,Assisted Living,Private Pay,4.63,244.32,2024-04-14,,
+11356,110,70,M,Assisted Living,Private Pay,2.07,258.47,2024-07-10,,
+11357,110,81,F,Independent Living,Medicare,2.47,157.16,2025-07-17,,
+11358,110,79,M,Assisted Living,Private Pay,3.01,241.23,2024-02-24,,
+11359,110,87,M,Assisted Living,Private Pay,2.58,259.99,2024-07-17,,
+11360,110,75,F,Independent Living,Private Pay,3.11,168.92,2025-03-19,,
+11361,110,97,M,Memory Care,Medicare,2.3,295.08,2024-02-06,,
+11362,110,75,M,Independent Living,Medicare,2.02,172.89,2025-02-18,,
+11363,110,93,F,Assisted Living,Private Pay,4.37,230.53,2024-07-29,,
+11364,110,76,F,Memory Care,Private Pay,4.44,305.26,2024-01-04,,
+11365,110,86,F,Independent Living,LTC Insurance,2.92,163.02,2024-09-01,,
+11366,110,72,M,Assisted Living,Private Pay,2.4,238.88,2024-01-14,,
+11367,110,75,M,Assisted Living,Private Pay,4.37,226.17,2024-01-10,,
+11368,110,82,F,Skilled Nursing,Medicare,5.04,428.31,2024-02-16,,
+11369,110,93,F,Assisted Living,LTC Insurance,2.02,241.02,2024-05-30,,
+11370,110,77,M,Independent Living,Medicaid,2.83,176.49,2025-07-12,,
+11371,110,81,M,Memory Care,Private Pay,1.95,309.07,2024-12-07,,
+11372,110,90,F,Independent Living,Medicare,3.5,158.09,2025-02-24,,
+11373,110,82,M,Memory Care,Private Pay,2.01,322.32,2025-03-17,,
+11374,110,96,M,Independent Living,Private Pay,4.64,173.47,2024-10-07,,
+11375,110,72,M,Skilled Nursing,Medicaid,2.86,444.79,2024-12-05,,
+11376,110,75,M,Assisted Living,LTC Insurance,2.31,220.39,2025-06-16,,
+11377,110,92,M,Memory Care,Private Pay,3.54,345.32,2024-12-21,,
+11378,110,96,M,Independent Living,Private Pay,3.67,168.07,2024-06-02,,
+11379,110,76,F,Assisted Living,Medicare,2.95,221.44,2024-10-28,,
+11380,110,93,F,Assisted Living,Private Pay,3.34,220.93,2024-11-09,,
+11381,110,67,F,Assisted Living,Medicare,1.38,224.7,2024-10-17,,
+11382,110,71,F,Skilled Nursing,Medicaid,5.49,406.3,2025-08-22,,
+11383,110,96,M,Assisted Living,Private Pay,2.48,254.79,2025-10-14,,
+11384,110,70,M,Assisted Living,LTC Insurance,4.41,259.64,2025-09-03,,
+11385,110,95,M,Independent Living,Private Pay,2.36,171.58,2024-07-23,,
+11386,110,76,M,Independent Living,Medicare,2.3,162.77,2025-10-05,,
+11387,110,95,M,Assisted Living,Private Pay,4.2,222.84,2025-06-23,,
+11388,110,88,M,Memory Care,Medicare,4.47,315.89,2025-03-13,,
+11389,110,67,F,Assisted Living,Private Pay,4.49,219.73,2025-03-07,,
+11390,110,76,F,Memory Care,Medicare,4.73,322.48,2025-01-17,,
+11391,110,95,F,Assisted Living,LTC Insurance,2.26,252.28,2025-02-06,,
+11392,110,92,F,Assisted Living,Private Pay,3.95,241.68,2024-02-25,,
+11393,110,87,M,Independent Living,Medicaid,1.59,172.08,2024-10-24,,
+11394,110,70,F,Memory Care,Medicaid,4.57,328.02,2024-02-24,,
+11395,110,97,F,Assisted Living,Medicare,2.98,228.53,2025-10-17,,
+11396,110,96,F,Assisted Living,Private Pay,1.22,240.2,2024-07-24,,
+11397,110,95,F,Independent Living,Private Pay,1.64,156.49,2024-07-28,,
+11398,110,81,M,Assisted Living,Medicaid,2.61,259.9,2024-11-03,,
+11399,110,74,M,Assisted Living,Private Pay,4.23,242.96,2025-09-19,,
+11400,110,80,F,Memory Care,Medicare,2.43,289.58,2024-05-25,,
+11401,110,84,F,Independent Living,Medicaid,1.92,168.51,2024-10-23,,
+11402,110,88,M,Skilled Nursing,Medicare,2.89,421.39,2024-04-19,,
+11403,110,67,F,Assisted Living,Private Pay,2.22,223.91,2025-02-02,,
+11404,110,87,M,Assisted Living,Private Pay,4.42,246.23,2024-02-13,,
+11405,110,90,M,Skilled Nursing,Medicare,3.55,391.33,2024-06-11,,
+11406,110,73,F,Assisted Living,Medicaid,2.46,250.08,2025-02-03,,
+11407,110,87,M,Independent Living,Private Pay,3.79,164.09,2024-05-23,,
+11408,110,96,M,Memory Care,Medicare,3.32,342.26,2025-10-22,,
+11409,110,88,M,Assisted Living,Medicare,1.85,250.18,2025-06-03,,
+11410,110,97,F,Independent Living,Private Pay,3.29,171.77,2025-02-17,,
+11411,110,72,M,Independent Living,Medicaid,2.03,174.31,2025-05-26,,
+11412,110,91,F,Assisted Living,Private Pay,4.11,251.26,2024-08-30,,
+11413,110,95,F,Skilled Nursing,Private Pay,3.28,468.27,2024-03-06,,
+11414,110,94,F,Assisted Living,Private Pay,3.9,238.26,2025-01-18,,
+11415,110,89,F,Skilled Nursing,Private Pay,3.52,401.23,2025-10-14,,
+11416,110,88,M,Independent Living,Medicare,2.23,159.76,2024-06-14,,
+11417,110,73,F,Memory Care,Medicaid,2.21,289.73,2024-04-08,,
+11418,110,67,F,Independent Living,Private Pay,2.49,166.24,2025-07-13,,
+11419,110,97,F,Assisted Living,Medicare,4.48,247.23,2025-05-23,,
+11420,110,82,F,Memory Care,Medicare,3.7,309.3,2025-07-26,,
+11421,110,87,F,Memory Care,Private Pay,3.25,292.47,2024-03-21,,
+11422,110,70,M,Memory Care,Private Pay,3.7,291.33,2025-07-07,,
+11423,110,76,F,Independent Living,Medicaid,4.52,161.33,2025-01-01,,
+11424,110,76,M,Skilled Nursing,Private Pay,2.17,436.51,2025-06-14,,
+11425,110,89,F,Assisted Living,Private Pay,4.41,244.57,2024-09-26,,
+11426,110,73,F,Independent Living,Private Pay,2.4,177.42,2024-05-22,,
+11427,110,96,F,Assisted Living,Medicaid,3.93,259.29,2024-03-04,,
+11428,110,85,M,Assisted Living,Medicaid,4.46,249.94,2024-02-06,,
+11429,110,86,M,Skilled Nursing,LTC Insurance,4.56,464.76,2025-07-18,,
+11430,110,68,M,Skilled Nursing,Private Pay,2.27,430.23,2024-08-18,,
+11431,110,94,F,Assisted Living,Private Pay,4.36,228.72,2024-02-26,,
+11432,110,84,M,Memory Care,Medicaid,4.09,310.65,2024-01-19,,
+11433,110,89,F,Independent Living,Medicaid,1.65,175.44,2025-07-16,,
+11434,110,86,M,Independent Living,Private Pay,4.74,164.98,2024-07-17,,
+11435,110,74,F,Assisted Living,Private Pay,1.53,219.0,2025-02-26,,
+11436,110,90,F,Skilled Nursing,Private Pay,2.8,395.14,2024-02-28,,
+11437,110,77,M,Assisted Living,Private Pay,2.46,247.81,2024-09-07,,
+11438,110,88,F,Independent Living,Private Pay,1.64,155.86,2024-09-13,,
+11439,110,78,M,Assisted Living,Medicaid,4.43,256.89,2025-03-30,,
+11440,110,76,M,Skilled Nursing,Medicaid,5.03,410.09,2024-09-30,,
+11441,110,68,M,Memory Care,Medicare,3.15,312.5,2025-09-28,,
+11442,110,71,F,Assisted Living,Private Pay,4.23,241.81,2024-11-08,,
+11443,110,92,M,Independent Living,Medicaid,1.71,184.11,2025-03-26,,
+11444,110,93,M,Skilled Nursing,Private Pay,2.02,412.78,2025-01-28,,
+11445,110,75,M,Memory Care,Private Pay,4.98,310.91,2024-01-20,,
+11446,110,73,F,Assisted Living,Private Pay,2.57,248.02,2025-06-29,,
+11447,110,91,M,Memory Care,Private Pay,3.15,289.83,2025-09-15,,
+11448,110,92,M,Skilled Nursing,LTC Insurance,4.61,407.88,2024-01-29,2024-08-14,Transfer to Acute Hospital
+11449,110,91,M,Memory Care,LTC Insurance,2.11,294.73,2025-02-01,2025-07-22,Transfer to Acute Hospital
+11450,110,90,F,Independent Living,Private Pay,4.77,160.92,2024-01-16,2024-07-01,Rehab Completed
+11451,110,85,F,Memory Care,Private Pay,3.32,324.56,2025-01-05,2025-06-15,Higher Level of Care
+11452,110,77,M,Independent Living,Medicare,4.21,180.02,2025-03-30,2025-12-15,Transfer to Acute Hospital
+11453,110,87,M,Independent Living,Private Pay,4.24,160.28,2024-02-29,2024-05-03,Higher Level of Care
+11454,110,75,F,Skilled Nursing,Private Pay,4.66,412.64,2025-05-21,2025-08-18,Family Relocation
+11455,110,74,F,Skilled Nursing,Medicare,2.31,393.67,2025-06-02,2025-12-12,Rehab Completed
+11456,110,75,F,Independent Living,Medicaid,4.71,153.96,2024-12-27,2025-02-11,Rehab Completed
+11457,110,83,M,Independent Living,Private Pay,1.48,159.85,2025-01-15,2025-09-08,Family Relocation
+11458,110,92,F,Independent Living,Private Pay,2.5,184.02,2025-01-18,2025-10-09,Family Relocation
+11459,110,71,M,Assisted Living,Private Pay,4.48,219.69,2024-08-04,2025-02-04,Family Relocation
+11460,110,85,F,Skilled Nursing,Private Pay,2.02,448.56,2025-01-25,2025-03-30,Deceased
+11461,110,87,M,Assisted Living,LTC Insurance,3.17,237.22,2024-05-04,2024-06-23,Transfer to Acute Hospital
+11462,110,85,F,Assisted Living,Private Pay,2.26,229.45,2024-09-05,2025-04-02,Transfer to Acute Hospital
+11463,110,97,M,Memory Care,Private Pay,5.07,309.61,2024-12-26,2025-10-04,Deceased
+11464,110,80,F,Assisted Living,Private Pay,2.03,255.51,2024-05-08,2024-10-04,Family Relocation
+11465,110,77,F,Assisted Living,Medicaid,2.33,222.19,2025-03-07,2025-12-14,Family Relocation
+11466,110,67,M,Skilled Nursing,Medicaid,2.5,424.01,2025-04-26,2025-07-10,Higher Level of Care
+11467,110,69,F,Independent Living,Private Pay,1.68,180.63,2025-02-01,2025-09-29,Rehab Completed
+11468,110,95,M,Memory Care,Private Pay,4.87,308.13,2024-04-20,2024-06-06,Family Relocation
+11469,110,87,F,Skilled Nursing,LTC Insurance,3.52,457.22,2024-10-23,2025-07-18,Family Relocation
+11470,110,85,M,Independent Living,Private Pay,2.53,173.81,2025-01-23,2025-07-30,Rehab Completed
+11471,110,76,M,Skilled Nursing,Private Pay,3.68,394.45,2025-06-14,2025-12-17,Rehab Completed
+11472,110,71,M,Assisted Living,Private Pay,1.35,260.75,2024-08-03,2025-04-04,Rehab Completed
+11473,110,70,M,Independent Living,Private Pay,2.24,168.71,2024-08-17,2024-12-05,Deceased
+11474,110,96,F,Skilled Nursing,Medicaid,2.73,412.83,2024-04-08,2024-08-15,Higher Level of Care
+11475,110,97,F,Independent Living,LTC Insurance,4.41,170.31,2024-07-18,2024-08-14,Higher Level of Care
+11476,110,97,F,Assisted Living,Private Pay,3.26,251.24,2025-06-17,2025-09-13,Rehab Completed
+11477,110,70,F,Memory Care,LTC Insurance,3.5,313.76,2024-09-26,2024-12-03,Deceased
+11478,110,90,M,Skilled Nursing,Medicaid,4.76,448.64,2024-11-30,2025-03-14,Transfer to Acute Hospital
+11479,110,91,M,Assisted Living,Medicare,1.47,249.27,2024-02-09,2024-10-11,Deceased
+11480,110,93,F,Independent Living,Medicare,4.36,154.57,2024-01-09,2024-06-06,Family Relocation
+11481,110,71,F,Memory Care,Private Pay,3.64,299.32,2025-05-23,2025-11-07,Rehab Completed
+11482,110,90,M,Skilled Nursing,Medicaid,2.67,425.26,2025-05-17,2025-09-24,Rehab Completed
+11483,110,74,M,Assisted Living,Medicare,3.5,240.17,2024-07-03,2024-12-27,Higher Level of Care
+11484,110,86,M,Assisted Living,Medicare,2.49,240.02,2024-04-08,2024-08-22,Deceased
+11485,110,74,M,Assisted Living,Private Pay,3.58,223.72,2025-04-20,2025-10-24,Transfer to Acute Hospital
+11486,110,82,F,Memory Care,Medicaid,4.92,339.19,2025-02-25,2025-07-19,Rehab Completed
+11487,110,68,M,Skilled Nursing,Medicaid,3.92,416.39,2024-11-21,2025-07-13,Higher Level of Care
+11488,110,75,F,Assisted Living,LTC Insurance,2.95,228.33,2024-02-16,2024-08-15,Transfer to Acute Hospital
+11489,110,70,F,Assisted Living,Medicaid,4.61,245.93,2024-12-03,2025-03-03,Transfer to Acute Hospital
+11490,110,89,F,Memory Care,Private Pay,3.1,309.07,2024-03-05,2024-04-23,Rehab Completed
+11491,110,79,F,Skilled Nursing,Medicaid,5.0,408.9,2024-06-14,2025-01-15,Transfer to Acute Hospital
+11492,110,67,M,Skilled Nursing,Private Pay,4.62,432.62,2025-05-28,2025-12-15,Rehab Completed
+11493,110,91,M,Assisted Living,Private Pay,3.68,220.06,2024-05-06,2024-12-09,Rehab Completed
+11494,110,83,F,Memory Care,Private Pay,4.5,333.2,2025-03-01,2025-04-04,Higher Level of Care
+11495,111,79,M,Independent Living,Medicare,1.9,172.44,2024-11-15,,
+11496,111,76,M,Assisted Living,Medicaid,2.19,227.6,2024-09-27,,
+11497,111,74,M,Assisted Living,Private Pay,4.68,243.6,2025-05-09,,
+11498,111,74,M,Skilled Nursing,Medicare,3.28,469.85,2025-02-07,,
+11499,111,81,F,Memory Care,Medicaid,2.71,345.74,2025-02-10,,
+11500,111,70,F,Assisted Living,Medicare,3.51,233.39,2025-10-07,,
+11501,111,94,F,Independent Living,Private Pay,4.59,172.05,2024-03-26,,
+11502,111,83,F,Assisted Living,Medicaid,3.8,243.85,2024-08-26,,
+11503,111,76,M,Memory Care,Private Pay,4.57,337.44,2024-02-07,,
+11504,111,94,M,Memory Care,Medicare,1.92,328.96,2025-07-29,,
+11505,111,87,F,Assisted Living,Private Pay,2.05,239.15,2025-05-09,,
+11506,111,69,F,Skilled Nursing,Private Pay,3.25,451.0,2024-06-14,,
+11507,111,70,M,Independent Living,Private Pay,1.34,166.75,2024-06-23,,
+11508,111,80,M,Independent Living,Medicaid,2.64,162.75,2025-03-21,,
+11509,111,75,F,Memory Care,LTC Insurance,3.78,324.53,2025-01-15,,
+11510,111,73,M,Independent Living,Medicare,4.09,183.3,2025-01-15,,
+11511,111,77,F,Assisted Living,Private Pay,4.54,250.7,2024-05-18,,
+11512,111,67,F,Assisted Living,Medicaid,2.34,226.55,2025-04-26,,
+11513,111,89,M,Skilled Nursing,Private Pay,2.58,445.98,2025-07-04,,
+11514,111,81,F,Assisted Living,Private Pay,3.34,221.53,2025-10-13,,
+11515,111,73,M,Assisted Living,Private Pay,2.19,255.2,2025-03-12,,
+11516,111,96,F,Assisted Living,Medicaid,2.12,242.71,2025-11-06,,
+11517,111,90,F,Independent Living,Private Pay,1.98,159.04,2025-07-31,,
+11518,111,87,M,Independent Living,Medicare,3.96,163.8,2025-08-29,,
+11519,111,86,F,Skilled Nursing,Medicaid,4.31,428.38,2024-06-21,,
+11520,111,69,F,Memory Care,LTC Insurance,5.25,324.52,2024-05-26,,
+11521,111,69,M,Assisted Living,Private Pay,4.43,220.88,2025-06-07,,
+11522,111,76,M,Assisted Living,Medicare,3.0,223.79,2025-07-27,,
+11523,111,82,F,Assisted Living,Private Pay,2.48,256.0,2024-11-20,,
+11524,111,97,F,Skilled Nursing,Medicaid,2.5,441.17,2024-10-11,,
+11525,111,82,M,Memory Care,Medicare,4.4,303.06,2024-05-03,,
+11526,111,94,M,Memory Care,Private Pay,3.22,315.75,2024-12-20,,
+11527,111,96,F,Independent Living,Medicare,4.58,165.44,2024-07-02,,
+11528,111,73,M,Independent Living,Private Pay,1.22,163.18,2024-04-06,,
+11529,111,67,M,Skilled Nursing,Medicare,4.08,393.28,2024-10-08,,
+11530,111,89,F,Assisted Living,LTC Insurance,2.11,246.47,2025-08-08,,
+11531,111,86,F,Memory Care,LTC Insurance,4.18,317.18,2025-04-29,,
+11532,111,95,F,Independent Living,Private Pay,3.77,175.57,2024-06-30,,
+11533,111,70,M,Independent Living,Medicaid,1.4,173.43,2024-03-04,,
+11534,111,94,M,Independent Living,Medicare,1.9,172.7,2024-01-18,,
+11535,111,77,M,Memory Care,Medicaid,5.13,298.27,2025-08-23,,
+11536,111,79,F,Assisted Living,LTC Insurance,2.7,248.36,2024-03-03,,
+11537,111,71,F,Independent Living,Medicaid,3.82,156.08,2025-03-30,,
+11538,111,83,M,Assisted Living,Private Pay,2.67,246.92,2024-01-04,,
+11539,111,77,M,Assisted Living,Private Pay,2.88,255.88,2024-03-29,,
+11540,111,72,F,Independent Living,LTC Insurance,3.83,159.27,2025-08-28,,
+11541,111,73,M,Memory Care,Medicaid,4.2,315.41,2024-09-09,,
+11542,111,95,M,Memory Care,Medicare,5.01,332.32,2024-05-15,,
+11543,111,72,F,Independent Living,Medicaid,2.2,171.16,2025-02-27,,
+11544,111,73,M,Memory Care,Private Pay,2.54,305.67,2025-03-26,,
+11545,111,78,F,Independent Living,Private Pay,2.46,173.57,2025-04-05,,
+11546,111,79,M,Independent Living,Medicaid,1.76,171.28,2025-03-20,,
+11547,111,76,M,Assisted Living,Medicare,1.95,249.79,2025-05-30,,
+11548,111,75,F,Independent Living,Medicaid,1.99,161.63,2024-04-28,,
+11549,111,77,F,Assisted Living,Medicare,2.54,235.42,2025-08-25,,
+11550,111,78,M,Assisted Living,Private Pay,4.33,218.9,2025-03-07,,
+11551,111,70,M,Assisted Living,Medicare,1.87,234.53,2024-06-15,,
+11552,111,81,M,Assisted Living,Medicaid,4.11,238.93,2025-08-12,,
+11553,111,74,M,Memory Care,Medicare,2.81,310.28,2024-12-11,,
+11554,111,96,F,Memory Care,Private Pay,5.06,333.25,2025-06-03,,
+11555,111,97,F,Assisted Living,Medicaid,3.28,245.03,2024-06-16,,
+11556,111,97,F,Skilled Nursing,LTC Insurance,4.41,432.42,2025-08-04,,
+11557,111,97,M,Independent Living,Private Pay,1.39,156.28,2024-05-24,,
+11558,111,67,M,Assisted Living,Private Pay,3.57,227.5,2024-06-25,,
+11559,111,94,F,Assisted Living,Private Pay,1.93,222.58,2024-09-07,,
+11560,111,78,M,Memory Care,Medicaid,1.92,297.68,2024-04-12,,
+11561,111,73,F,Assisted Living,Private Pay,4.49,248.4,2025-04-19,,
+11562,111,71,M,Memory Care,Private Pay,3.05,343.39,2025-02-13,,
+11563,111,90,F,Skilled Nursing,Medicaid,5.04,438.24,2025-06-30,,
+11564,111,85,F,Assisted Living,Medicare,1.3,258.09,2024-07-01,,
+11565,111,93,F,Assisted Living,Private Pay,1.21,245.3,2025-02-11,,
+11566,111,73,M,Assisted Living,Private Pay,1.36,232.03,2024-04-05,2024-10-19,Family Relocation
+11567,111,88,F,Independent Living,Private Pay,4.16,154.54,2025-03-07,2025-06-30,Transfer to Acute Hospital
+11568,111,88,M,Assisted Living,Private Pay,3.84,247.83,2025-02-18,2025-03-20,Rehab Completed
+11569,111,87,F,Memory Care,Private Pay,5.36,311.96,2024-02-25,2024-08-22,Rehab Completed
+11570,111,81,M,Assisted Living,Medicaid,3.01,253.42,2024-12-09,2025-07-07,Higher Level of Care
+11571,111,88,M,Assisted Living,Private Pay,1.49,218.86,2024-09-21,2025-01-24,Higher Level of Care
+11572,111,68,M,Assisted Living,Medicare,1.64,240.41,2025-01-10,2025-02-28,Family Relocation
+11573,111,91,M,Assisted Living,Medicare,4.15,242.78,2024-07-02,2024-12-23,Transfer to Acute Hospital
+11574,111,86,F,Assisted Living,Medicare,1.6,251.23,2025-06-28,2025-12-23,Rehab Completed
+11575,111,82,F,Independent Living,Private Pay,2.75,162.06,2025-04-14,2025-09-09,Family Relocation
+11576,111,71,F,Independent Living,Private Pay,3.39,176.14,2024-04-13,2024-11-18,Deceased
+11577,111,76,F,Assisted Living,Medicare,2.72,219.55,2024-09-20,2024-11-23,Deceased
+11578,111,86,F,Assisted Living,LTC Insurance,3.05,256.69,2024-09-06,2024-10-25,Family Relocation
+11579,111,90,F,Memory Care,Private Pay,4.38,299.24,2025-05-28,2025-07-14,Transfer to Acute Hospital
+11580,111,80,M,Memory Care,Private Pay,2.65,334.36,2024-05-12,2024-10-23,Transfer to Acute Hospital
+11581,111,89,M,Independent Living,Private Pay,2.37,155.45,2024-10-21,2025-07-07,Transfer to Acute Hospital
+11582,111,84,M,Assisted Living,Medicare,1.25,233.76,2024-12-20,2025-08-28,Transfer to Acute Hospital
+11583,111,88,F,Independent Living,Medicare,2.6,166.08,2024-03-21,2024-12-19,Deceased
+11584,111,78,F,Independent Living,LTC Insurance,2.29,176.99,2025-04-07,2025-12-26,Rehab Completed
+11585,111,80,F,Assisted Living,Medicare,4.78,219.6,2024-10-17,2025-07-19,Transfer to Acute Hospital
+11586,111,70,M,Assisted Living,LTC Insurance,1.55,228.3,2024-04-23,2024-10-12,Higher Level of Care
+11587,111,73,M,Assisted Living,Private Pay,2.71,245.31,2024-11-23,2025-06-20,Family Relocation
+11588,111,74,F,Assisted Living,Medicare,4.29,240.64,2025-04-20,2025-10-07,Rehab Completed
+11589,111,93,M,Assisted Living,Private Pay,2.4,239.27,2024-06-25,2024-09-07,Family Relocation
+11590,111,87,M,Skilled Nursing,Private Pay,2.0,408.49,2025-05-30,2025-08-03,Family Relocation
+11591,111,74,M,Skilled Nursing,Private Pay,2.5,440.51,2024-04-03,2024-11-02,Higher Level of Care
+11592,111,94,F,Assisted Living,Medicaid,4.49,238.99,2024-09-02,2024-12-24,Deceased
+11593,112,95,F,Assisted Living,Private Pay,1.31,244.34,2025-04-15,,
+11594,112,74,F,Memory Care,Private Pay,4.77,345.6,2025-05-27,,
+11595,112,94,F,Memory Care,Medicaid,5.21,297.68,2025-04-18,,
+11596,112,88,M,Independent Living,Private Pay,2.66,169.74,2025-04-26,,
+11597,112,75,F,Independent Living,Private Pay,4.38,170.3,2025-09-13,,
+11598,112,68,M,Assisted Living,Medicaid,2.25,236.34,2024-02-10,,
+11599,112,87,F,Assisted Living,LTC Insurance,3.54,237.69,2024-05-07,,
+11600,112,93,M,Independent Living,Private Pay,3.29,178.27,2024-06-22,,
+11601,112,96,F,Assisted Living,Private Pay,2.08,240.1,2024-09-27,,
+11602,112,81,M,Assisted Living,Medicare,4.44,240.5,2024-09-07,,
+11603,112,77,M,Assisted Living,Medicare,4.03,249.79,2025-08-04,,
+11604,112,71,M,Assisted Living,Medicaid,3.08,219.71,2025-01-14,,
+11605,112,89,M,Memory Care,Private Pay,2.47,325.64,2025-05-01,,
+11606,112,92,M,Memory Care,Private Pay,4.4,296.93,2024-10-26,,
+11607,112,94,F,Assisted Living,Private Pay,1.96,232.08,2025-08-21,,
+11608,112,90,F,Assisted Living,Medicaid,4.33,241.63,2025-05-03,,
+11609,112,85,M,Skilled Nursing,Medicare,4.97,415.68,2025-01-18,,
+11610,112,72,M,Memory Care,Medicare,5.03,316.69,2025-05-10,,
+11611,112,77,M,Independent Living,LTC Insurance,2.01,159.92,2024-06-02,,
+11612,112,70,F,Assisted Living,Medicaid,3.54,234.47,2025-04-15,,
+11613,112,92,M,Memory Care,Medicaid,4.74,341.2,2024-07-26,,
+11614,112,70,F,Memory Care,Private Pay,5.33,318.19,2024-10-04,,
+11615,112,85,F,Skilled Nursing,Private Pay,3.78,410.13,2024-07-06,,
+11616,112,72,M,Independent Living,Medicaid,1.34,172.55,2025-07-19,,
+11617,112,93,M,Independent Living,Private Pay,4.5,181.86,2024-05-15,,
+11618,112,85,F,Independent Living,Private Pay,3.94,168.41,2024-04-10,,
+11619,112,73,F,Assisted Living,Medicare,2.92,238.28,2025-05-02,,
+11620,112,86,M,Independent Living,Medicare,2.95,171.3,2025-08-18,,
+11621,112,95,M,Memory Care,Private Pay,3.49,326.15,2025-08-26,,
+11622,112,80,M,Skilled Nursing,Private Pay,4.06,429.91,2024-06-29,,
+11623,112,97,F,Assisted Living,Medicare,3.52,230.35,2025-06-28,,
+11624,112,83,M,Assisted Living,Medicare,2.31,238.2,2024-07-05,,
+11625,112,83,M,Independent Living,LTC Insurance,2.89,158.56,2024-03-08,,
+11626,112,94,F,Memory Care,Private Pay,3.5,325.87,2025-07-05,,
+11627,112,74,M,Independent Living,Private Pay,1.97,169.18,2024-11-23,,
+11628,112,86,F,Independent Living,Private Pay,1.96,174.51,2024-11-27,,
+11629,112,72,M,Independent Living,Private Pay,4.27,172.58,2024-06-09,,
+11630,112,87,F,Skilled Nursing,LTC Insurance,4.04,423.87,2024-10-02,,
+11631,112,94,M,Skilled Nursing,Medicare,4.9,420.19,2024-11-09,,
+11632,112,77,M,Memory Care,Medicaid,3.52,313.35,2025-02-06,,
+11633,112,68,M,Independent Living,LTC Insurance,4.69,164.54,2024-05-23,,
+11634,112,89,M,Memory Care,Private Pay,2.63,327.3,2024-09-19,,
+11635,112,80,F,Memory Care,Private Pay,4.75,307.48,2025-07-27,,
+11636,112,81,F,Memory Care,Medicare,4.98,294.59,2024-09-05,,
+11637,112,90,M,Assisted Living,Medicare,3.33,261.06,2024-02-17,,
+11638,112,82,M,Memory Care,LTC Insurance,2.8,346.43,2025-08-23,,
+11639,112,77,F,Independent Living,Private Pay,2.19,165.03,2024-10-18,,
+11640,112,69,F,Assisted Living,LTC Insurance,2.37,253.16,2025-02-27,,
+11641,112,85,M,Skilled Nursing,Medicare,2.62,397.62,2024-09-08,,
+11642,112,75,F,Assisted Living,Medicaid,3.2,255.04,2024-01-23,,
+11643,112,92,M,Memory Care,Private Pay,4.42,331.83,2025-01-04,,
+11644,112,77,F,Memory Care,Private Pay,3.59,315.44,2024-12-07,,
+11645,112,75,F,Memory Care,Medicaid,4.07,343.23,2024-05-23,,
+11646,112,92,F,Assisted Living,Private Pay,2.95,220.69,2025-06-25,,
+11647,112,67,M,Skilled Nursing,Medicare,3.94,470.05,2025-05-31,,
+11648,112,85,F,Memory Care,Medicare,3.1,292.25,2024-03-18,,
+11649,112,84,M,Skilled Nursing,Medicaid,2.47,431.58,2024-03-30,,
+11650,112,91,M,Assisted Living,LTC Insurance,1.46,249.09,2024-10-10,,
+11651,112,90,M,Assisted Living,LTC Insurance,1.75,233.3,2024-07-05,,
+11652,112,90,M,Assisted Living,Medicaid,4.15,237.86,2024-01-22,,
+11653,112,93,M,Assisted Living,Private Pay,2.6,218.93,2024-11-26,,
+11654,112,85,F,Independent Living,Medicaid,3.63,163.69,2025-04-13,,
+11655,112,78,F,Memory Care,Medicare,5.12,330.41,2025-08-13,,
+11656,112,76,F,Independent Living,Private Pay,1.85,154.27,2025-09-08,,
+11657,112,97,F,Memory Care,Medicare,2.15,339.58,2024-08-23,,
+11658,112,75,F,Independent Living,Private Pay,2.04,182.29,2024-12-29,,
+11659,112,81,M,Independent Living,LTC Insurance,1.64,183.17,2024-01-27,,
+11660,112,73,F,Memory Care,Medicaid,3.27,314.62,2025-02-12,,
+11661,112,93,F,Independent Living,Private Pay,1.65,183.84,2025-06-02,,
+11662,112,97,M,Independent Living,Private Pay,2.96,172.41,2024-11-20,,
+11663,112,92,F,Independent Living,LTC Insurance,3.02,168.43,2025-06-04,,
+11664,112,79,M,Skilled Nursing,Private Pay,4.79,422.54,2024-04-12,,
+11665,112,69,M,Assisted Living,Private Pay,2.76,256.4,2024-11-03,2025-03-24,Family Relocation
+11666,112,97,F,Skilled Nursing,Private Pay,2.89,442.26,2024-11-27,2025-01-13,Higher Level of Care
+11667,112,71,M,Assisted Living,Private Pay,1.7,239.53,2024-02-09,2024-04-04,Higher Level of Care
+11668,112,72,F,Assisted Living,Private Pay,2.71,226.35,2025-06-15,2025-09-24,Transfer to Acute Hospital
+11669,112,73,M,Memory Care,Private Pay,3.0,325.13,2024-09-28,2025-04-04,Higher Level of Care
+11670,112,90,F,Independent Living,Medicare,4.34,182.09,2024-02-17,2024-09-21,Family Relocation
+11671,112,95,M,Independent Living,Private Pay,2.0,166.61,2024-03-08,2024-05-28,Transfer to Acute Hospital
+11672,112,71,M,Memory Care,Medicare,4.98,335.98,2024-01-01,2024-07-02,Transfer to Acute Hospital
+11673,112,78,F,Independent Living,Medicare,4.64,174.41,2024-04-08,2025-01-01,Higher Level of Care
+11674,112,92,F,Independent Living,Medicare,4.59,160.52,2024-03-25,2024-06-05,Rehab Completed
+11675,112,90,M,Assisted Living,Private Pay,3.57,233.22,2025-04-18,2025-12-14,Family Relocation
+11676,112,80,F,Memory Care,Private Pay,3.25,296.85,2024-02-05,2024-09-13,Higher Level of Care
+11677,112,93,M,Independent Living,Medicare,4.06,158.53,2024-11-26,2024-12-25,Transfer to Acute Hospital
+11678,112,85,M,Independent Living,Medicaid,2.66,184.57,2025-04-09,2025-09-14,Transfer to Acute Hospital
+11679,112,77,M,Memory Care,Medicare,3.11,340.87,2024-09-18,2025-04-04,Higher Level of Care
+11680,112,77,F,Memory Care,Medicare,4.65,303.78,2025-01-09,2025-09-08,Deceased
+11681,112,93,M,Independent Living,LTC Insurance,1.6,170.71,2024-10-29,2025-01-25,Rehab Completed
+11682,112,97,F,Assisted Living,LTC Insurance,4.32,241.09,2025-02-11,2025-11-23,Rehab Completed
+11683,112,90,F,Memory Care,Private Pay,3.17,323.7,2024-06-04,2024-07-22,Transfer to Acute Hospital
+11684,112,72,M,Memory Care,LTC Insurance,3.25,294.2,2024-06-18,2024-11-04,Transfer to Acute Hospital
+11685,112,97,F,Memory Care,Private Pay,5.39,311.91,2025-02-03,2025-09-30,Transfer to Acute Hospital
+11686,112,69,F,Memory Care,Private Pay,2.8,321.03,2024-11-15,2025-03-25,Family Relocation
+11687,112,71,M,Independent Living,Private Pay,2.93,158.47,2024-09-05,2025-04-17,Family Relocation
+11688,112,78,F,Assisted Living,Private Pay,1.45,261.56,2024-10-09,2025-01-12,Rehab Completed
+11689,112,75,M,Independent Living,Private Pay,3.94,153.79,2024-04-30,2025-02-14,Transfer to Acute Hospital
+11690,112,93,M,Independent Living,Private Pay,1.65,176.74,2025-04-10,2025-07-21,Higher Level of Care
+11691,112,68,M,Skilled Nursing,LTC Insurance,3.27,461.71,2024-04-25,2025-01-12,Family Relocation

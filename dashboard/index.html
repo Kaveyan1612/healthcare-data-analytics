@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senior Living Operations & Clinical Safety Executive Dashboard</title>
+<style>
+  :root {
+    --bg: #0b1120; --card: #111827; --border: #1f2937; --accent: #38bdf8;
+    --green: #10b981; --amber: #f59e0b; --red: #ef4444; --text: #f8fafc; --muted: #94a3b8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); padding: 22px 28px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; }
+  .topbar h1 { font-size: 20px; font-weight: 700; letter-spacing: -0.3px; }
+  .topbar .sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+  .filters { display: flex; gap: 10px; align-items: center; }
+  select { background: var(--card); color: var(--text); border: 1px solid #334155; padding: 7px 12px; border-radius: 6px; font-size: 13px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 18px; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+  .kpi .label { color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .kpi .val { font-size: 23px; font-weight: 700; margin-top: 6px; color: var(--text); }
+  .kpi .hint { font-size: 11.5px; margin-top: 4px; color: var(--green); }
+  .mid-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 18px; }
+  .panel { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+  .panel h2 { font-size: 14.5px; font-weight: 600; margin-bottom: 12px; color: #e2e8f0; display: flex; justify-content: space-between; }
+  .bar-row { display: grid; grid-template-columns: 185px 1fr 56px; align-items: center; gap: 10px; margin-bottom: 7px; font-size: 12.5px; }
+  .bar-track { background: #1e293b; height: 11px; border-radius: 99px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 99px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { text-align: left; color: var(--muted); font-weight: 600; padding: 8px 8px; border-bottom: 1px solid #334155; font-size: 11.5px; text-transform: uppercase; }
+  td { padding: 8px 8px; border-bottom: 1px solid var(--border); }
+  .badge { padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 600; }
+  .b-ok { background: rgba(16,185,129,0.16); color: #34d399; }
+  .b-warn { background: rgba(245,158,11,0.16); color: #fbbf24; }
+  .b-high { background: rgba(239,68,68,0.18); color: #f87171; }
+  .month-bars { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; align-items: end; height: 175px; padding-top: 18px; }
+  .m-col { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
+  .m-stack { width: 100%; max-width: 28px; background: rgba(56,189,248,0.28); border: 1px solid #38bdf8; border-radius: 4px 4px 0 0; position: relative; display: flex; align-items: flex-end; }
+  .m-high { width: 100%; background: #ef4444; }
+  .m-lbl { font-size: 11px; color: var(--muted); }
+  .m-val { font-size: 11px; font-weight: 600; color: #cbd5e1; }
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <div>
+      <h1>Healthcare &amp; Senior Living Operations — Executive BI Dashboard (FY 2025)</h1>
+      <div class="sub">Semantic Star Schema (SQL + Power BI DAX + dbt Marts) &bull; 12 US Communities &bull; Zero-PHI Synthetic Operations Warehouse</div>
+    </div>
+    <div class="filters">
+      <label style="font-size:12.5px;color:var(--muted);">Region Filter:</label>
+      <select id="regionFilter" onchange="renderDashboard()">
+        <option value="ALL">All US Regions (12 Communities)</option>
+        <option value="Pacific">Pacific (CA, WA)</option>
+        <option value="Southeast">Southeast (FL)</option>
+        <option value="South">South (TX)</option>
+        <option value="Northeast">Northeast (NY)</option>
+        <option value="Southwest">Southwest (AZ)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="kpi-grid" id="kpiCards">
+    <div class="kpi"><div class="label">Active Census / Beds</div><div class="val" id="kCensus">1225 / 1395</div><div class="hint">Point-in-time active stays</div></div>
+    <div class="kpi"><div class="label">FY25 Bed-Day Occupancy</div><div class="val" id="kOcc">79.0%</div><div class="hint">Benchmark Target: 85.0%</div></div>
+    <div class="kpi"><div class="label">FY25 Gross Revenue</div><div class="val" id="kRev">$105.19M</div><div class="hint">Across 4 care levels</div></div>
+    <div class="kpi"><div class="label">RevPOR (Per Occ. Day)</div><div class="val" id="kRevpor">$261.55</div><div class="hint">Weighted payer-mix rate</div></div>
+    <div class="kpi"><div class="label">Incident Rate / 1k Days</div><div class="val" id="kInc">2.53</div><div class="hint" style="color:#38bdf8;">1019 total FY25 events</div></div>
+    <div class="kpi"><div class="label">Avg Claim Denial Rate</div><div class="val" id="kDenial">4.81%</div><div class="hint" style="color:#fbbf24;">Payer QA monitoring</div></div>
+  </div>
+
+  <div class="mid-grid">
+    <div class="panel">
+      <h2><span>Community Bed-Day Occupancy % vs Target (85%)</span><span style="color:var(--muted);font-size:12px;">DAX: DIVIDE([Occupied Bed Days], [Available Bed Days])</span></h2>
+      <div id="occBars"></div>
+    </div>
+    <div class="panel">
+      <h2><span>2025 Monthly Clinical Incidents (Blue) &amp; High-Severity (Red)</span><span style="color:var(--muted);font-size:12px;">Window SQL: YTD &amp; MoM</span></h2>
+      <div class="month-bars" id="monthChart"></div>
+      <div style="margin-top:14px;border-top:1px solid var(--border);padding-top:10px;">
+        <div style="font-size:12.5px;font-weight:600;margin-bottom:6px;color:#cbd5e1;">Top Shift &amp; Clinical Risk Hotspots (FY25)</div>
+        <table>
+          <thead><tr><th>Incident Type</th><th>Peak Shift Window</th><th>Events</th><th>Transfer %</th></tr></thead>
+          <tbody id="shiftBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2><span>Community Operational &amp; Clinical Safety Scorecard (dbt Mart Rollup)</span><span style="color:var(--muted);font-size:12px;">Sorted by Bed-Day Occupancy %</span></h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Community</th><th>State</th><th>Region</th><th>Beds</th><th>Active Census</th>
+          <th>FY25 Occupancy</th><th>RevPOR ($/d)</th><th>FY25 Revenue</th>
+          <th>NHPPD</th><th>Incidents / 1k Days</th><th>High-Sev</th><th>Hosp. Transfer %</th>
+        </tr>
+      </thead>
+      <tbody id="facTable"></tbody>
+    </table>
+  </div>
+
+<script>
+const FACILITIES = [{"facility_id": 101, "facility_name": "Sunrise Harbor Senior Living", "state": "CA", "region": "Pacific", "licensed_beds": 140, "current_census": 129, "point_in_time_occ_pct": 92.1, "fy25_bed_day_occ_pct": 87.8, "rev_per_occupied_day_usd": 257.3, "annual_revenue_usd": 11547191.36, "avg_nhppd": 4.1, "avg_denial_pct": 5.49, "total_incidents": 120, "high_sev_incidents": 20, "incidents_per_1000_bed_days": 2.67, "hospital_transfer_rate_pct": 25.0}, {"facility_id": 110, "facility_name": "Palm Coast Assisted Living", "state": "FL", "region": "Southeast", "licensed_beds": 135, "current_census": 123, "point_in_time_occ_pct": 91.1, "fy25_bed_day_occ_pct": 84.9, "rev_per_occupied_day_usd": 268.62, "annual_revenue_usd": 11237877.09, "avg_nhppd": 3.77, "avg_denial_pct": 4.55, "total_incidents": 86, "high_sev_incidents": 21, "incidents_per_1000_bed_days": 2.06, "hospital_transfer_rate_pct": 20.9}, {"facility_id": 103, "facility_name": "Lone Star Memory & Care", "state": "TX", "region": "South", "licensed_beds": 130, "current_census": 112, "point_in_time_occ_pct": 86.2, "fy25_bed_day_occ_pct": 81.8, "rev_per_occupied_day_usd": 253.52, "annual_revenue_usd": 9843050.16, "avg_nhppd": 3.9, "avg_denial_pct": 5.42, "total_incidents": 93, "high_sev_incidents": 18, "incidents_per_1000_bed_days": 2.4, "hospital_transfer_rate_pct": 21.5}, {"facility_id": 107, "facility_name": "Redwood Meadows Senior Living", "state": "CA", "region": "Pacific", "licensed_beds": 125, "current_census": 112, "point_in_time_occ_pct": 89.6, "fy25_bed_day_occ_pct": 80.9, "rev_per_occupied_day_usd": 261.08, "annual_revenue_usd": 9632865.5, "avg_nhppd": 4.08, "avg_denial_pct": 5.17, "total_incidents": 74, "high_sev_incidents": 10, "incidents_per_1000_bed_days": 2.01, "hospital_transfer_rate_pct": 25.7}, {"facility_id": 102, "facility_name": "Cascade Pines Assisted Living", "state": "WA", "region": "Pacific", "licensed_beds": 110, "current_census": 98, "point_in_time_occ_pct": 89.1, "fy25_bed_day_occ_pct": 80.4, "rev_per_occupied_day_usd": 273.04, "annual_revenue_usd": 8808713.76, "avg_nhppd": 4.09, "avg_denial_pct": 4.7, "total_incidents": 103, "high_sev_incidents": 18, "incidents_per_1000_bed_days": 3.19, "hospital_transfer_rate_pct": 28.2}, {"facility_id": 104, "facility_name": "Biscayne Bay Senior Community", "state": "FL", "region": "Southeast", "licensed_beds": 150, "current_census": 140, "point_in_time_occ_pct": 93.3, "fy25_bed_day_occ_pct": 79.6, "rev_per_occupied_day_usd": 267.59, "annual_revenue_usd": 11665908.27, "avg_nhppd": 4.05, "avg_denial_pct": 3.91, "total_incidents": 138, "high_sev_incidents": 27, "incidents_per_1000_bed_days": 3.17, "hospital_transfer_rate_pct": 17.4}, {"facility_id": 108, "facility_name": "Puget Sound Care Center", "state": "WA", "region": "Pacific", "licensed_beds": 95, "current_census": 78, "point_in_time_occ_pct": 82.1, "fy25_bed_day_occ_pct": 77.3, "rev_per_occupied_day_usd": 255.83, "annual_revenue_usd": 6860243.18, "avg_nhppd": 3.86, "avg_denial_pct": 4.34, "total_incidents": 72, "high_sev_incidents": 12, "incidents_per_1000_bed_days": 2.68, "hospital_transfer_rate_pct": 18.1}, {"facility_id": 112, "facility_name": "Sedona Ridge Memory Care", "state": "AZ", "region": "Southwest", "licensed_beds": 85, "current_census": 72, "point_in_time_occ_pct": 84.7, "fy25_bed_day_occ_pct": 76.1, "rev_per_occupied_day_usd": 267.48, "annual_revenue_usd": 6315103.44, "avg_nhppd": 4.16, "avg_denial_pct": 4.63, "total_incidents": 56, "high_sev_incidents": 16, "incidents_per_1000_bed_days": 2.37, "hospital_transfer_rate_pct": 30.4}, {"facility_id": 106, "facility_name": "Sonoran Vista Senior Care", "state": "AZ", "region": "Southwest", "licensed_beds": 100, "current_census": 84, "point_in_time_occ_pct": 84.0, "fy25_bed_day_occ_pct": 74.8, "rev_per_occupied_day_usd": 271.58, "annual_revenue_usd": 7409849.56, "avg_nhppd": 3.95, "avg_denial_pct": 5.08, "total_incidents": 61, "high_sev_incidents": 7, "incidents_per_1000_bed_days": 2.24, "hospital_transfer_rate_pct": 18.0}, {"facility_id": 109, "facility_name": "Hill Country Senior Residence", "state": "TX", "region": "South", "licensed_beds": 115, "current_census": 100, "point_in_time_occ_pct": 87.0, "fy25_bed_day_occ_pct": 74.4, "rev_per_occupied_day_usd": 241.17, "annual_revenue_usd": 7534040.25, "avg_nhppd": 4.05, "avg_denial_pct": 4.27, "total_incidents": 74, "high_sev_incidents": 18, "incidents_per_1000_bed_days": 2.37, "hospital_transfer_rate_pct": 24.3}, {"facility_id": 105, "facility_name": "Hudson Valley Manor", "state": "NY", "region": "Northeast", "licensed_beds": 120, "current_census": 106, "point_in_time_occ_pct": 88.3, "fy25_bed_day_occ_pct": 73.7, "rev_per_occupied_day_usd": 263.23, "annual_revenue_usd": 8495907.17, "avg_nhppd": 3.97, "avg_denial_pct": 5.08, "total_incidents": 72, "high_sev_incidents": 13, "incidents_per_1000_bed_days": 2.23, "hospital_transfer_rate_pct": 11.1}, {"facility_id": 111, "facility_name": "Finger Lakes Senior Gardens", "state": "NY", "region": "Northeast", "licensed_beds": 90, "current_census": 71, "point_in_time_occ_pct": 78.9, "fy25_bed_day_occ_pct": 69.0, "rev_per_occupied_day_usd": 257.71, "annual_revenue_usd": 5842322.36, "avg_nhppd": 4.19, "avg_denial_pct": 5.11, "total_incidents": 70, "high_sev_incidents": 11, "incidents_per_1000_bed_days": 3.09, "hospital_transfer_rate_pct": 15.7}];
+const MONTHLY = [{"year_month": "2025-01", "incidents": 99, "high_severity": 17, "transfers": 21, "ytd_running_incidents": 99, "mom_delta": NaN, "mom_change_pct": NaN}, {"year_month": "2025-02", "incidents": 62, "high_severity": 13, "transfers": 14, "ytd_running_incidents": 161, "mom_delta": -37.0, "mom_change_pct": -37.4}, {"year_month": "2025-03", "incidents": 78, "high_severity": 13, "transfers": 16, "ytd_running_incidents": 239, "mom_delta": 16.0, "mom_change_pct": 25.8}, {"year_month": "2025-04", "incidents": 58, "high_severity": 14, "transfers": 12, "ytd_running_incidents": 297, "mom_delta": -20.0, "mom_change_pct": -25.6}, {"year_month": "2025-05", "incidents": 66, "high_severity": 11, "transfers": 19, "ytd_running_incidents": 363, "mom_delta": 8.0, "mom_change_pct": 13.8}, {"year_month": "2025-06", "incidents": 67, "high_severity": 11, "transfers": 14, "ytd_running_incidents": 430, "mom_delta": 1.0, "mom_change_pct": 1.5}, {"year_month": "2025-07", "incidents": 94, "high_severity": 17, "transfers": 21, "ytd_running_incidents": 524, "mom_delta": 27.0, "mom_change_pct": 40.3}, {"year_month": "2025-08", "incidents": 86, "high_severity": 17, "transfers": 16, "ytd_running_incidents": 610, "mom_delta": -8.0, "mom_change_pct": -8.5}, {"year_month": "2025-09", "incidents": 93, "high_severity": 12, "transfers": 20, "ytd_running_incidents": 703, "mom_delta": 7.0, "mom_change_pct": 8.1}, {"year_month": "2025-10", "incidents": 103, "high_severity": 20, "transfers": 18, "ytd_running_incidents": 806, "mom_delta": 10.0, "mom_change_pct": 10.8}, {"year_month": "2025-11", "incidents": 109, "high_severity": 29, "transfers": 28, "ytd_running_incidents": 915, "mom_delta": 6.0, "mom_change_pct": 5.8}, {"year_month": "2025-12", "incidents": 104, "high_severity": 17, "transfers": 19, "ytd_running_incidents": 1019, "mom_delta": -5.0, "mom_change_pct": -4.6}];
+const SHIFTS = [{"incident_type": "Fall", "shift_window": "Day (07:00-15:00)", "incident_count": 161, "high_sev_count": 28, "transfer_pct": 5.6, "avg_resolution_hrs": 16.6}, {"incident_type": "Fall", "shift_window": "Evening (15:00-23:00)", "incident_count": 151, "high_sev_count": 39, "transfer_pct": 12.6, "avg_resolution_hrs": 16.5}, {"incident_type": "Fall", "shift_window": "Night (23:00-07:00)", "incident_count": 98, "high_sev_count": 18, "transfer_pct": 9.2, "avg_resolution_hrs": 15.6}, {"incident_type": "Medication Error", "shift_window": "Day (07:00-15:00)", "incident_count": 93, "high_sev_count": 19, "transfer_pct": 7.5, "avg_resolution_hrs": 16.7}];
+
+function renderDashboard() {
+  const reg = document.getElementById('regionFilter').value;
+  const rows = reg === 'ALL' ? FACILITIES : FACILITIES.filter(r => r.region === reg);
+
+  const beds = rows.reduce((s, r) => s + r.licensed_beds, 0);
+  const census = rows.reduce((s, r) => s + r.current_census, 0);
+  const avgOcc = (rows.reduce((s, r) => s + r.fy25_bed_day_occ_pct, 0) / rows.length).toFixed(1);
+  const revM = (rows.reduce((s, r) => s + r.annual_revenue_usd, 0) / 1e6).toFixed(2);
+  const avgRevpor = (rows.reduce((s, r) => s + r.rev_per_occupied_day_usd, 0) / rows.length).toFixed(2);
+  const avgIncRate = (rows.reduce((s, r) => s + r.incidents_per_1000_bed_days, 0) / rows.length).toFixed(2);
+  const avgDenial = (rows.reduce((s, r) => s + r.avg_denial_pct, 0) / rows.length).toFixed(2);
+
+  document.getElementById('kCensus').textContent = `${census} / ${beds}`;
+  document.getElementById('kOcc').textContent = `${avgOcc}%`;
+  document.getElementById('kRev').textContent = `$${revM}M`;
+  document.getElementById('kRevpor').textContent = `$${avgRevpor}`;
+  document.getElementById('kInc').textContent = avgIncRate;
+  document.getElementById('kDenial').textContent = `${avgDenial}%`;
+
+  document.getElementById('occBars').innerHTML = rows.map(r => {
+    const col = r.fy25_bed_day_occ_pct >= 85 ? '#10b981' : (r.fy25_bed_day_occ_pct >= 78 ? '#f59e0b' : '#ef4444');
+    const shortName = r.facility_name.replace(' Senior Living','').replace(' Assisted Living','').replace(' Senior Community','');
+    return `<div class="bar-row">
+      <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${shortName} (${r.state})</span>
+      <div class="bar-track"><div class="bar-fill" style="width:${r.fy25_bed_day_occ_pct}%;background:${col};"></div></div>
+      <span style="text-align:right;font-weight:600;">${r.fy25_bed_day_occ_pct}%</span>
+    </div>`;
+  }).join('');
+
+  document.getElementById('facTable').innerHTML = rows.map(r => {
+    const badge = r.fy25_bed_day_occ_pct >= 85 ? 'b-ok' : 'b-warn';
+    const rBadge = r.incidents_per_1000_bed_days >= 2.8 ? 'b-high' : 'b-ok';
+    return `<tr>
+      <td style="font-weight:600;">${r.facility_name}</td>
+      <td>${r.state}</td><td>${r.region}</td><td>${r.licensed_beds}</td><td>${r.current_census}</td>
+      <td><span class="badge ${badge}">${r.fy25_bed_day_occ_pct}%</span></td>
+      <td>$${r.rev_per_occupied_day_usd.toFixed(2)}</td>
+      <td>$${(r.annual_revenue_usd/1e6).toFixed(2)}M</td>
+      <td>${r.avg_nhppd}</td>
+      <td><span class="badge ${rBadge}">${r.incidents_per_1000_bed_days}</span></td>
+      <td>${r.high_sev_incidents}</td>
+      <td>${r.hospital_transfer_rate_pct}%</td>
+    </tr>`;
+  }).join('');
+}
+
+const maxM = Math.max(...MONTHLY.map(m => m.incidents));
+document.getElementById('monthChart').innerHTML = MONTHLY.map(m => {
+  const hPct = Math.round((m.incidents / maxM) * 125);
+  const sevPct = Math.round((m.high_severity / m.incidents) * 100);
+  return `<div class="m-col">
+    <div class="m-val">${m.incidents}</div>
+    <div class="m-stack" style="height:${hPct}px;"><div class="m-high" style="height:${sevPct}%;"></div></div>
+    <div class="m-lbl">${m.year_month.slice(5)}</div>
+  </div>`;
+}).join('');
+
+document.getElementById('shiftBody').innerHTML = SHIFTS.map(s => `<tr>
+  <td>${s.incident_type}</td><td>${s.shift_window}</td><td>${s.incident_count}</td><td>${s.transfer_pct}%</td>
+</tr>`).join('');
+
+renderDashboard();
+</script>
+</body>
+</html>

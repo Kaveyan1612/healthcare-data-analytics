@@ -1,0 +1,13 @@
+facility_id,facility_name,state,region,licensed_beds
+101,Sunrise Harbor Senior Living,CA,Pacific,140
+102,Cascade Pines Assisted Living,WA,Pacific,110
+103,Lone Star Memory & Care,TX,South,130
+104,Biscayne Bay Senior Community,FL,Southeast,150
+105,Hudson Valley Manor,NY,Northeast,120
+106,Sonoran Vista Senior Care,AZ,Southwest,100
+107,Redwood Meadows Senior Living,CA,Pacific,125
+108,Puget Sound Care Center,WA,Pacific,95
+109,Hill Country Senior Residence,TX,South,115
+110,Palm Coast Assisted Living,FL,Southeast,135
+111,Finger Lakes Senior Gardens,NY,Northeast,90
+112,Sedona Ridge Memory Care,AZ,Southwest,85
